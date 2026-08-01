@@ -2,52 +2,92 @@
   "repoe_game_version": "4.5.4.8",
   "sources": {
     "repoe/base_items.json": {
-      "checked_at": "2026-08-01T17:30:56+00:00",
+      "checked_at": "2026-08-01T17:34:29+00:00",
       "etag": "W/\"6a6c200d-77a9a6\"",
-      "fetched_at": "2026-08-01T17:25:29+00:00",
+      "fetched_at": "2026-08-01T17:34:29+00:00",
       "last_modified": "Fri, 31 Jul 2026 04:09:49 GMT",
       "size": 7842214,
       "url": "https://repoe-fork.github.io/poe2/base_items.json"
     },
     "repoe/index.html": {
-      "checked_at": "2026-08-01T17:30:56+00:00",
+      "checked_at": "2026-08-01T17:34:29+00:00",
       "etag": "W/\"6a6c200d-143a\"",
-      "fetched_at": "2026-08-01T17:30:56+00:00",
+      "fetched_at": "2026-08-01T17:34:29+00:00",
       "last_modified": "Fri, 31 Jul 2026 04:09:49 GMT",
       "size": 5178,
       "url": "https://repoe-fork.github.io/poe2/"
     },
     "repoe/item_classes.json": {
-      "checked_at": "2026-08-01T17:30:56+00:00",
+      "checked_at": "2026-08-01T17:34:30+00:00",
       "etag": "W/\"6a6c200d-3dea\"",
-      "fetched_at": "2026-08-01T17:25:30+00:00",
+      "fetched_at": "2026-08-01T17:34:30+00:00",
       "last_modified": "Fri, 31 Jul 2026 04:09:49 GMT",
       "size": 15850,
       "url": "https://repoe-fork.github.io/poe2/item_classes.json"
     },
     "repoe/mods.json": {
-      "checked_at": "2026-08-01T17:30:56+00:00",
+      "checked_at": "2026-08-01T17:34:29+00:00",
       "etag": "W/\"6a6c200e-c4ecf1\"",
-      "fetched_at": "2026-08-01T17:30:28+00:00",
+      "fetched_at": "2026-08-01T17:34:29+00:00",
       "last_modified": "Fri, 31 Jul 2026 04:09:50 GMT",
       "size": 12905713,
       "url": "https://repoe-fork.github.io/poe2/mods.json"
     },
     "repoe/mods_by_base.json": {
-      "checked_at": "2026-08-01T17:30:56+00:00",
+      "checked_at": "2026-08-01T17:34:29+00:00",
       "etag": "W/\"6a6c200e-4dd487\"",
-      "fetched_at": "2026-08-01T17:25:29+00:00",
+      "fetched_at": "2026-08-01T17:34:29+00:00",
       "last_modified": "Fri, 31 Jul 2026 04:09:50 GMT",
       "size": 5100679,
       "url": "https://repoe-fork.github.io/poe2/mods_by_base.json"
     },
     "repoe/tags.json": {
-      "checked_at": "2026-08-01T17:30:56+00:00",
+      "checked_at": "2026-08-01T17:34:30+00:00",
       "etag": "W/\"6a6c200d-6fe9\"",
-      "fetched_at": "2026-08-01T17:25:30+00:00",
+      "fetched_at": "2026-08-01T17:34:30+00:00",
       "last_modified": "Fri, 31 Jul 2026 04:09:49 GMT",
       "size": 28649,
       "url": "https://repoe-fork.github.io/poe2/tags.json"
+    },
+    "trade/filters.json": {
+      "checked_at": "2026-08-01T17:34:31+00:00",
+      "etag": null,
+      "fetched_at": "2026-08-01T17:34:31+00:00",
+      "last_modified": "Sat, 01 Aug 2026 17:12:27 GMT",
+      "size": 9464,
+      "url": "https://www.pathofexile.com/api/trade2/data/filters"
+    },
+    "trade/items.json": {
+      "checked_at": "2026-08-01T17:34:31+00:00",
+      "etag": null,
+      "fetched_at": "2026-08-01T17:34:31+00:00",
+      "last_modified": "Sat, 01 Aug 2026 17:26:29 GMT",
+      "size": 185812,
+      "url": "https://www.pathofexile.com/api/trade2/data/items"
+    },
+    "trade/leagues.json": {
+      "checked_at": "2026-08-01T17:34:31+00:00",
+      "etag": null,
+      "fetched_at": "2026-08-01T17:34:31+00:00",
+      "last_modified": "Sat, 01 Aug 2026 15:49:26 GMT",
+      "size": 246,
+      "url": "https://www.pathofexile.com/api/trade2/data/leagues"
+    },
+    "trade/stats.json": {
+      "checked_at": "2026-08-01T17:34:31+00:00",
+      "etag": null,
+      "fetched_at": "2026-08-01T17:34:31+00:00",
+      "last_modified": "Sat, 01 Aug 2026 17:26:29 GMT",
+      "size": 847671,
+      "url": "https://www.pathofexile.com/api/trade2/data/stats"
+    },
+    "tree/data.json": {
+      "checked_at": "2026-08-01T17:34:30+00:00",
+      "etag": "W/\"3860da87edbfdacfd7e90c75d0e14979cfe11ba14615e6d0e175c7c597b85039\"",
+      "fetched_at": "2026-08-01T17:34:30+00:00",
+      "last_modified": null,
+      "size": 5141380,
+      "url": "https://raw.githubusercontent.com/grindinggear/poe2-skilltree-export/main/data.json"
     }
   }
 }

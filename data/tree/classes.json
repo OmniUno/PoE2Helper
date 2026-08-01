@@ -1,0 +1,206 @@
+{
+  "classes": [
+    {
+      "ascendancies": [],
+      "index": 0,
+      "name": "Marauder"
+    },
+    {
+      "ascendancies": [
+        {
+          "id": "Witch1",
+          "name": "Infernalist"
+        },
+        {
+          "id": "Witch2",
+          "name": "Blood Mage"
+        },
+        {
+          "id": "Witch3",
+          "name": "Lich"
+        },
+        {
+          "id": "Witch3b",
+          "name": "Abyssal Lich"
+        }
+      ],
+      "index": 1,
+      "name": "Witch"
+    },
+    {
+      "ascendancies": [
+        {
+          "id": "Ranger1",
+          "name": "Deadeye"
+        },
+        {
+          "id": "Ranger2",
+          "name": null
+        },
+        {
+          "id": "Ranger3",
+          "name": "Pathfinder"
+        }
+      ],
+      "index": 2,
+      "name": "Ranger"
+    },
+    {
+      "ascendancies": [],
+      "index": 3,
+      "name": "Duelist"
+    },
+    {
+      "ascendancies": [],
+      "index": 4,
+      "name": "Shadow"
+    },
+    {
+      "ascendancies": [],
+      "index": 5,
+      "name": "Templar"
+    },
+    {
+      "ascendancies": [
+        {
+          "id": "Warrior1",
+          "name": "Titan"
+        },
+        {
+          "id": "Warrior2",
+          "name": "Warbringer"
+        },
+        {
+          "id": "Warrior3",
+          "name": "Smith of Kitava"
+        }
+      ],
+      "index": 6,
+      "name": "Warrior"
+    },
+    {
+      "ascendancies": [
+        {
+          "id": "Sorceress1",
+          "name": "Stormweaver"
+        },
+        {
+          "id": "Sorceress2",
+          "name": "Chronomancer"
+        },
+        {
+          "id": "Sorceress3",
+          "name": "Disciple of Varashta"
+        }
+      ],
+      "index": 7,
+      "name": "Sorceress"
+    },
+    {
+      "ascendancies": [
+        {
+          "id": "Huntress1",
+          "name": "Amazon"
+        },
+        {
+          "id": "Huntress2",
+          "name": "Spirit Walker"
+        },
+        {
+          "id": "Huntress3",
+          "name": "Ritualist"
+        }
+      ],
+      "index": 8,
+      "name": "Huntress"
+    },
+    {
+      "ascendancies": [
+        {
+          "id": "Mercenary1",
+          "name": "Tactician"
+        },
+        {
+          "id": "Mercenary2",
+          "name": "Witchhunter"
+        },
+        {
+          "id": "Mercenary3",
+          "name": "Gemling Legionnaire"
+        }
+      ],
+      "index": 9,
+      "name": "Mercenary"
+    },
+    {
+      "ascendancies": [
+        {
+          "id": "Monk1",
+          "name": "Martial Artist"
+        },
+        {
+          "id": "Monk2",
+          "name": "Invoker"
+        },
+        {
+          "id": "Monk3",
+          "name": "Acolyte of Chayula"
+        }
+      ],
+      "index": 10,
+      "name": "Monk"
+    },
+    {
+      "ascendancies": [
+        {
+          "id": "Druid1",
+          "name": "Oracle"
+        },
+        {
+          "id": "Druid2",
+          "name": "Shaman"
+        },
+        {
+          "id": "Druid3",
+          "name": null
+        }
+      ],
+      "index": 11,
+      "name": "Druid"
+    }
+  ],
+  "jewel_slots": [
+    26725,
+    36634,
+    33989,
+    41263,
+    60735,
+    61834,
+    31683,
+    28475,
+    6230,
+    48768,
+    34483,
+    7960,
+    46882,
+    55190,
+    61419,
+    2491,
+    54127,
+    32763,
+    26196,
+    33631,
+    21984,
+    59740,
+    63132,
+    36044,
+    17788,
+    62152,
+    26178,
+    23960,
+    39087,
+    3367,
+    11184
+  ],
+  "tree": "Default"
+}
