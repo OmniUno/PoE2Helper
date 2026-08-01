@@ -1,0 +1,47 @@
+# Build output
+bin/
+obj/
+build/
+dist/
+out/
+target/
+
+# Dependencies
+node_modules/
+packages/
+vendor/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+.DS_Store
+
+# Logs & temp
+*.log
+logs/
+*.tmp
+*.bak
+*.cache
+
+# Local config / secrets
+.env
+.env.local
+*.local.json
+appsettings.Development.json
+secrets.json
