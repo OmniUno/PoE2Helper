@@ -1,0 +1,379 @@
+{
+  "bases": {
+    "Metadata/Items/Belts/BeltDemigods1": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Belts/BeltDemigods1",
+      "implicits": [
+        "ItemFoundRarityIncreaseImplicitDemigodsBelt1"
+      ],
+      "name": "Golden Obi",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "not_for_sale",
+        "demigods",
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Belts/FourBelt1",
+      "implicits": [
+        "BeltImplicitFlaskLifeRecovery1"
+      ],
+      "name": "Rawhide Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt10": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Belts/FourBelt10",
+      "implicits": [
+        "BeltImplicitInstantFlaskRecoveryPercent1"
+      ],
+      "name": "Utility Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt11": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Belts/FourBelt11",
+      "implicits": [
+        "BeltImplicitFlaskPassiveChargeGain1"
+      ],
+      "name": "Fine Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt2": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Belts/FourBelt2",
+      "implicits": [
+        "BeltImplicitFlaskManaRecovery1"
+      ],
+      "name": "Linen Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt3": {
+      "drop_level": 14,
+      "id": "Metadata/Items/Belts/FourBelt3",
+      "implicits": [
+        "BeltImplicitIncreasedFlaskChargesGained1"
+      ],
+      "name": "Wide Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt4": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Belts/FourBelt4",
+      "implicits": [
+        "BeltImplicitIncreasedCharmDuration1"
+      ],
+      "name": "Long Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt5": {
+      "drop_level": 25,
+      "id": "Metadata/Items/Belts/FourBelt5",
+      "implicits": [
+        "BeltImplicitPhysicalDamageReductionRating1"
+      ],
+      "name": "Plate Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt6": {
+      "drop_level": 31,
+      "id": "Metadata/Items/Belts/FourBelt6",
+      "implicits": [
+        "BeltImplicitReducedCharmChargesUsed1"
+      ],
+      "name": "Ornate Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt7": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Belts/FourBelt7",
+      "implicits": [
+        "BeltImplicitReducedFlaskChargesUsed1"
+      ],
+      "name": "Mail Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt8": {
+      "drop_level": 44,
+      "id": "Metadata/Items/Belts/FourBelt8",
+      "implicits": [
+        "BeltImplicitIncreasedCharmChargesGained1"
+      ],
+      "name": "Double Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt9": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Belts/FourBelt9",
+      "implicits": [
+        "BeltImplicitIncreasedStunThreshold1"
+      ],
+      "name": "Heavy Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt9VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Belts/FourBelt9VerisiumUnique1",
+      "implicits": [
+        "BeltImplicitIncreasedStunThreshold1",
+        "WaistgateVerisiumImplicitLifeFlaskToRunicWard1"
+      ],
+      "name": "Runemastered Heavy Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "runeforged",
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt9VerisiumUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Belts/FourBelt9VerisiumUnique2",
+      "implicits": [
+        "BeltImplicitIncreasedStunThreshold1",
+        "WaistgateVerisiumImplicitRunicWardRegeneration1"
+      ],
+      "name": "Runemastered Heavy Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "runeforged",
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt9VerisiumUnique3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Belts/FourBelt9VerisiumUnique3",
+      "implicits": [
+        "BeltImplicitIncreasedStunThreshold1",
+        "WaistgateVerisiumImplicitRunicWardCanOverflow1"
+      ],
+      "name": "Runemastered Heavy Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "runeforged",
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBelt9VerisiumUnique4": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Belts/FourBelt9VerisiumUnique4",
+      "implicits": [
+        "BeltImplicitIncreasedStunThreshold1",
+        "WaistgateVerisiumImplicitFlaskChargeGeneration1"
+      ],
+      "name": "Runemastered Heavy Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "runeforged",
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBeltB1": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Belts/FourBeltB1",
+      "implicits": [
+        "BeltImplicitCharmSlots1",
+        "BeltImplicitBootsSocket1"
+      ],
+      "name": "Stalking Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBeltB2": {
+      "drop_level": 32,
+      "id": "Metadata/Items/Belts/FourBeltB2",
+      "implicits": [
+        "BeltImplicitCharmSlots1",
+        "BeltImplicitCastSpeed1"
+      ],
+      "name": "Invoking Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBeltB3": {
+      "drop_level": 32,
+      "id": "Metadata/Items/Belts/FourBeltB3",
+      "implicits": [
+        "BeltImplicitCharmSlots1",
+        "BeltImplicitStrength1"
+      ],
+      "name": "Sinew Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    },
+    "Metadata/Items/Belts/FourBeltB4": {
+      "drop_level": 32,
+      "id": "Metadata/Items/Belts/FourBeltB4",
+      "implicits": [
+        "BeltImplicitCharmSlots1",
+        "BeltImplicitLightningDamage1"
+      ],
+      "name": "Forking Belt",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        1
+      ],
+      "tags": [
+        "belt",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Belts"
+}

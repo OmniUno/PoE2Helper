@@ -1,0 +1,203 @@
+{
+  "bases": {
+    "Metadata/Items/Quivers/FourQuiver1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Quivers/FourQuiver1",
+      "implicits": [
+        "QuiverImplicitPhysicalDamage1"
+      ],
+      "name": "Broadhead Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver10": {
+      "drop_level": 61,
+      "id": "Metadata/Items/Quivers/FourQuiver10",
+      "implicits": [
+        "QuiverImplicitArrowSpeed1"
+      ],
+      "name": "Volant Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver11": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Quivers/FourQuiver11",
+      "implicits": [
+        "QuiverImplicitCriticalStrikeChance1"
+      ],
+      "name": "Visceral Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver2": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Quivers/FourQuiver2",
+      "implicits": [
+        "QuiverImplicitFireDamage1"
+      ],
+      "name": "Fire Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Quivers/FourQuiver3",
+      "implicits": [
+        "QuiverImplicitLifeGainPerTarget1"
+      ],
+      "name": "Sacral Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver4": {
+      "drop_level": 24,
+      "id": "Metadata/Items/Quivers/FourQuiver4",
+      "implicits": [
+        "QuiverImplicitIncreasedAccuracy1"
+      ],
+      "name": "Two-Point Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Quivers/FourQuiver5",
+      "implicits": [
+        "QuiverImplicitStunThresholdReduction1"
+      ],
+      "name": "Blunt Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver6": {
+      "drop_level": 39,
+      "id": "Metadata/Items/Quivers/FourQuiver6",
+      "implicits": [
+        "QuiverImplicitChanceToPoison1"
+      ],
+      "name": "Toxic Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver7": {
+      "drop_level": 44,
+      "id": "Metadata/Items/Quivers/FourQuiver7",
+      "implicits": [
+        "QuiverImplicitChanceToBleed1"
+      ],
+      "name": "Serrated Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver8": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Quivers/FourQuiver8",
+      "implicits": [
+        "QuiverImplicitIncreasedAttackSpeed1"
+      ],
+      "name": "Primed Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    },
+    "Metadata/Items/Quivers/FourQuiver9": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Quivers/FourQuiver9",
+      "implicits": [
+        "QuiverImplicitArrowAdditionalPierce1"
+      ],
+      "name": "Penetrating Quiver",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "quiver",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Quivers"
+}

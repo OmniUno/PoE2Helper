@@ -1,0 +1,1148 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+      "implicits": [],
+      "name": "Crude Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 9,
+        "physical_damage_min": 6,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10",
+      "implicits": [],
+      "name": "Tribal Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 57,
+        "physical_damage_min": 38,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 89,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+      "implicits": [],
+      "name": "Greatbow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 650,
+        "physical_damage_max": 82,
+        "physical_damage_min": 40,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 92,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 92
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+      "implicits": [],
+      "name": "Double Limb Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 63,
+        "physical_damage_min": 42,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 99,
+        "intelligence": 0,
+        "level": 56,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+      "implicits": [],
+      "name": "Heavy Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 75,
+        "physical_damage_min": 45,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 114,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2",
+      "implicits": [],
+      "name": "Shortbow",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 14,
+        "physical_damage_min": 7,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 12,
+        "intelligence": 0,
+        "level": 5,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+      "implicits": [],
+      "name": "Snakewood Shortbow",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 54,
+        "physical_damage_min": 29,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 80,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+      "implicits": [],
+      "name": "Ironwood Shortbow",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 41,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 134,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3",
+      "implicits": [
+        "BowImplicitLocalChanceToChain1"
+      ],
+      "name": "Warden Bow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 20,
+        "physical_damage_min": 12,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 23,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Cruel",
+      "implicits": [
+        "BowImplicitLocalChanceToChain1"
+      ],
+      "name": "Protector Bow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 53,
+        "physical_damage_min": 35,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 86,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame",
+      "implicits": [
+        "BowImplicitLocalChanceToChain1"
+      ],
+      "name": "Guardian Bow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 88,
+        "physical_damage_min": 53,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 163,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4",
+      "implicits": [],
+      "name": "Recurve Bow",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 31,
+        "physical_damage_min": 15,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5",
+      "implicits": [],
+      "name": "Composite Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 31,
+        "physical_damage_min": 19,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 22,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+      "implicits": [],
+      "name": "Rider Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 61,
+        "physical_damage_min": 36,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+      "implicits": [],
+      "name": "Cavalry Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 82,
+        "physical_damage_min": 49,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 149,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6",
+      "implicits": [
+        "BowImplicitAdditionalArrows1"
+      ],
+      "name": "Dualstring Bow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 35,
+        "physical_damage_min": 19,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 52,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Cruel",
+      "implicits": [
+        "BowImplicitAdditionalArrows1"
+      ],
+      "name": "Twin Bow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 60,
+        "physical_damage_min": 32,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 96,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame",
+      "implicits": [
+        "BowImplicitAdditionalArrows1"
+      ],
+      "name": "Gemini Bow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 72,
+        "physical_damage_min": 39,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 163,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7",
+      "implicits": [
+        "BowImplicitBaseChaosDamage1"
+      ],
+      "name": "Cultist Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 36,
+        "physical_damage_min": 22,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 60,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Cruel",
+      "implicits": [
+        "BowImplicitBaseChaosDamage2"
+      ],
+      "name": "Adherent Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 59,
+        "physical_damage_min": 35,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 104,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame",
+      "implicits": [
+        "BowImplicitBaseChaosDamage3"
+      ],
+      "name": "Fanatic Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 79,
+        "physical_damage_min": 47,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 163,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8": {
+      "drop_level": 39,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8",
+      "implicits": [],
+      "name": "Zealot Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 47,
+        "physical_damage_min": 31,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 70,
+        "intelligence": 0,
+        "level": 39,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+      "implicits": [],
+      "name": "Militant Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 46,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 109,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame",
+      "implicits": [],
+      "name": "Warmonger Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 84,
+        "physical_damage_min": 56,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 163,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9",
+      "implicits": [
+        "BowImplicitProjectileAttackRange1"
+      ],
+      "name": "Artillery Bow",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 72,
+        "physical_damage_min": 39,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 80,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame",
+      "implicits": [
+        "BowImplicitProjectileAttackRange1"
+      ],
+      "name": "Obliterator Bow",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 115,
+        "physical_damage_min": 62,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 163,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowUnique1": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowUnique1",
+      "implicits": [],
+      "name": "Heartwood Shortbow",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 41,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 134,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium1",
+      "implicits": [
+        "BowImplicitChaosDamage1"
+      ],
+      "name": "Runeforged Crude Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 62,
+        "physical_damage_min": 42,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 97,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium2a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium2a",
+      "implicits": [],
+      "name": "Runeforged Shortbow",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 56,
+        "physical_damage_min": 30,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 68,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium2b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium2b",
+      "implicits": [
+        "QuillRainVerisiumImplicitForkExtraProjectile"
+      ],
+      "name": "Runeforged Shortbow",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 81,
+        "physical_damage_min": 44,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 97,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium3": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium3",
+      "implicits": [
+        "BowImplicitLocalChanceToChain1"
+      ],
+      "name": "Runeforged Warden Bow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 63,
+        "physical_damage_min": 38,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 72,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium4": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium4",
+      "implicits": [],
+      "name": "Runeforged Recurve Bow",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 84,
+        "physical_damage_min": 41,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 72,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium5": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium5",
+      "implicits": [],
+      "name": "Runeforged Composite Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 88,
+        "physical_damage_min": 53,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 97,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium6": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium6",
+      "implicits": [
+        "BowImplicitAdditionalArrows1"
+      ],
+      "name": "Runeforged Dualstring Bow",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 650,
+        "physical_damage_max": 83,
+        "physical_damage_min": 45,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 97,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium8": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium8",
+      "implicits": [
+        "BowImplicitBaseChaosDamage1"
+      ],
+      "name": "Runeforged Zealot Bow",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 67,
+        "physical_damage_min": 44,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 97,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "runeforged",
+        "bow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Bows"
+}

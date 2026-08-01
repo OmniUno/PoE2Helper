@@ -1,0 +1,5863 @@
+{
+  "bases": {
+    "Metadata/Items/Armours/Boots/BootsDemigods1": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Boots/BootsDemigods1",
+      "implicits": [
+        "AllResistancesImplictBootsDemigods1"
+      ],
+      "name": "Golden Caligae",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "not_for_sale",
+        "demigods",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDemigod": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDemigod",
+      "implicits": [],
+      "name": "Golden Greaves",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex1",
+      "implicits": [],
+      "name": "Rawhide Boots",
+      "properties": {
+        "evasion": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex1Verisium",
+      "implicits": [],
+      "name": "Runeforged Rawhide Boots",
+      "properties": {
+        "evasion": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex2": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex2",
+      "implicits": [],
+      "name": "Laced Boots",
+      "properties": {
+        "evasion": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 17,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+      "implicits": [],
+      "name": "Bound Boots",
+      "properties": {
+        "evasion": {
+          "max": 157,
+          "min": 157
+        }
+      },
+      "requirements": {
+        "dexterity": 60,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex2Endgame",
+      "implicits": [],
+      "name": "Cinched Boots",
+      "properties": {
+        "evasion": {
+          "max": 222,
+          "min": 222
+        }
+      },
+      "requirements": {
+        "dexterity": 86,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Cinched Boots",
+      "properties": {
+        "evasion": {
+          "max": 209,
+          "min": 209
+        }
+      },
+      "requirements": {
+        "dexterity": 86,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Cinched Boots",
+      "properties": {
+        "evasion": {
+          "max": 178,
+          "min": 178
+        }
+      },
+      "requirements": {
+        "dexterity": 86,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex2Verisium": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex2Verisium",
+      "implicits": [],
+      "name": "Runeforged Laced Boots",
+      "properties": {
+        "evasion": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 17,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex2VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Laced Boots",
+      "properties": {
+        "evasion": {
+          "max": 54,
+          "min": 54
+        }
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex3",
+      "implicits": [],
+      "name": "Embossed Boots",
+      "properties": {
+        "evasion": {
+          "max": 63,
+          "min": 63
+        }
+      },
+      "requirements": {
+        "dexterity": 23,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex3Cruel",
+      "implicits": [],
+      "name": "Sleek Boots",
+      "properties": {
+        "evasion": {
+          "max": 177,
+          "min": 177
+        }
+      },
+      "requirements": {
+        "dexterity": 68,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex3Verisium",
+      "implicits": [],
+      "name": "Runeforged Embossed Boots",
+      "properties": {
+        "evasion": {
+          "max": 63,
+          "min": 63
+        }
+      },
+      "requirements": {
+        "dexterity": 23,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex3VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Embossed Boots",
+      "properties": {
+        "evasion": {
+          "max": 94,
+          "min": 94
+        }
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex4": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex4",
+      "implicits": [],
+      "name": "Steeltoe Boots",
+      "properties": {
+        "evasion": {
+          "max": 102,
+          "min": 102
+        }
+      },
+      "requirements": {
+        "dexterity": 39,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex4Cruel",
+      "implicits": [],
+      "name": "Studded Boots",
+      "properties": {
+        "evasion": {
+          "max": 186,
+          "min": 186
+        }
+      },
+      "requirements": {
+        "dexterity": 72,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Studded Boots",
+      "properties": {
+        "evasion": {
+          "max": 179,
+          "min": 179
+        }
+      },
+      "requirements": {
+        "dexterity": 72,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex4Endgame",
+      "implicits": [],
+      "name": "Cavalry Boots",
+      "properties": {
+        "evasion": {
+          "max": 233,
+          "min": 233
+        }
+      },
+      "requirements": {
+        "dexterity": 93,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Cavalry Boots",
+      "properties": {
+        "evasion": {
+          "max": 146,
+          "min": 146
+        }
+      },
+      "requirements": {
+        "dexterity": 93,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex4Verisium": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex4Verisium",
+      "implicits": [],
+      "name": "Runeforged Steeltoe Boots",
+      "properties": {
+        "evasion": {
+          "max": 102,
+          "min": 102
+        }
+      },
+      "requirements": {
+        "dexterity": 39,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex4VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Steeltoe Boots",
+      "properties": {
+        "evasion": {
+          "max": 113,
+          "min": 113
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex5",
+      "implicits": [],
+      "name": "Lizardscale Boots",
+      "properties": {
+        "evasion": {
+          "max": 118,
+          "min": 118
+        }
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex5Cruel",
+      "implicits": [],
+      "name": "Serpentscale Boots",
+      "properties": {
+        "evasion": {
+          "max": 203,
+          "min": 203
+        }
+      },
+      "requirements": {
+        "dexterity": 78,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Serpentscale Boots",
+      "properties": {
+        "evasion": {
+          "max": 170,
+          "min": 170
+        }
+      },
+      "requirements": {
+        "dexterity": 78,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+      "implicits": [],
+      "name": "Dragonscale Boots",
+      "properties": {
+        "evasion": {
+          "max": 244,
+          "min": 244
+        }
+      },
+      "requirements": {
+        "dexterity": 101,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Dragonscale Boots",
+      "properties": {
+        "evasion": {
+          "max": 222,
+          "min": 222
+        }
+      },
+      "requirements": {
+        "dexterity": 101,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex5Verisium",
+      "implicits": [],
+      "name": "Runeforged Lizardscale Boots",
+      "properties": {
+        "evasion": {
+          "max": 118,
+          "min": 118
+        }
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex5VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Lizardscale Boots",
+      "properties": {
+        "evasion": {
+          "max": 99,
+          "min": 99
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex6",
+      "implicits": [],
+      "name": "Flared Boots",
+      "properties": {
+        "evasion": {
+          "max": 157,
+          "min": 157
+        }
+      },
+      "requirements": {
+        "dexterity": 60,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex6Endgame",
+      "implicits": [],
+      "name": "Drakeskin Boots",
+      "properties": {
+        "evasion": {
+          "max": 255,
+          "min": 255
+        }
+      },
+      "requirements": {
+        "dexterity": 108,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Drakeskin Boots",
+      "properties": {
+        "evasion": {
+          "max": 124,
+          "min": 124
+        }
+      },
+      "requirements": {
+        "dexterity": 108,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex6Verisium",
+      "implicits": [],
+      "name": "Runeforged Flared Boots",
+      "properties": {
+        "evasion": {
+          "max": 157,
+          "min": 157
+        }
+      },
+      "requirements": {
+        "dexterity": 60,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex7",
+      "implicits": [],
+      "name": "Leatherplate Boots",
+      "properties": {
+        "evasion": {
+          "max": 180,
+          "min": 180
+        }
+      },
+      "requirements": {
+        "dexterity": 69,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex7Verisium",
+      "implicits": [],
+      "name": "Runeforged Leatherplate Boots",
+      "properties": {},
+      "requirements": {
+        "dexterity": 69,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex8",
+      "implicits": [],
+      "name": "Embroidered Boots",
+      "properties": {
+        "evasion": {
+          "max": 222,
+          "min": 222
+        }
+      },
+      "requirements": {
+        "dexterity": 86,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDex8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDex8Verisium",
+      "implicits": [],
+      "name": "Runeforged Embroidered Boots",
+      "properties": {},
+      "requirements": {
+        "dexterity": 86,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt1": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+      "implicits": [],
+      "name": "Frayed Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        },
+        "evasion": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 7,
+        "intelligence": 7,
+        "level": 5,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt1Cruel",
+      "implicits": [],
+      "name": "Wayfarer Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 28,
+          "min": 28
+        },
+        "evasion": {
+          "max": 86,
+          "min": 86
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 34,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt1Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt1Endgame",
+      "implicits": [],
+      "name": "Wanderer Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        },
+        "evasion": {
+          "max": 122,
+          "min": 122
+        }
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt1EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt1EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Wanderer Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 35,
+          "min": 35
+        },
+        "evasion": {
+          "max": 115,
+          "min": 115
+        }
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt1Verisium": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Frayed Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        },
+        "evasion": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 7,
+        "intelligence": 7,
+        "level": 5,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt2": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+      "implicits": [],
+      "name": "Threaded Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        },
+        "evasion": {
+          "max": 35,
+          "min": 35
+        }
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 14,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt2Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt2Cruel",
+      "implicits": [],
+      "name": "Silverbuckled Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 31,
+          "min": 31
+        },
+        "evasion": {
+          "max": 97,
+          "min": 97
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 38,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+      "implicits": [],
+      "name": "Charmed Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        },
+        "evasion": {
+          "max": 128,
+          "min": 128
+        }
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 51,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt2EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Charmed Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        },
+        "evasion": {
+          "max": 81,
+          "min": 81
+        }
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 51,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt2Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Threaded Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        },
+        "evasion": {
+          "max": 35,
+          "min": 35
+        }
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 14,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt2VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Threaded Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "evasion": {
+          "max": 55,
+          "min": 55
+        }
+      },
+      "requirements": {
+        "dexterity": 29,
+        "intelligence": 29,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt3": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt3",
+      "implicits": [],
+      "name": "Hunting Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        },
+        "evasion": {
+          "max": 65,
+          "min": 65
+        }
+      },
+      "requirements": {
+        "dexterity": 26,
+        "intelligence": 26,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt3Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt3Cruel",
+      "implicits": [],
+      "name": "Treerunner Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        },
+        "evasion": {
+          "max": 111,
+          "min": 111
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 44,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt3CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt3CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Treerunner Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        },
+        "evasion": {
+          "max": 98,
+          "min": 98
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 44,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt3Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt3Endgame",
+      "implicits": [],
+      "name": "Quickslip Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 41,
+          "min": 41
+        },
+        "evasion": {
+          "max": 134,
+          "min": 134
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 56,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt3EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Quickslip Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 40,
+          "min": 40
+        },
+        "evasion": {
+          "max": 132,
+          "min": 132
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 56,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt3Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Hunting Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        },
+        "evasion": {
+          "max": 65,
+          "min": 65
+        }
+      },
+      "requirements": {
+        "dexterity": 26,
+        "intelligence": 26,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt3VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Hunting Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        },
+        "evasion": {
+          "max": 70,
+          "min": 70
+        }
+      },
+      "requirements": {
+        "dexterity": 30,
+        "intelligence": 30,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt4": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+      "implicits": [],
+      "name": "Steelpoint Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 28,
+          "min": 28
+        },
+        "evasion": {
+          "max": 86,
+          "min": 86
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 34,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt4Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt4Endgame",
+      "implicits": [],
+      "name": "Daggerfoot Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 43,
+          "min": 43
+        },
+        "evasion": {
+          "max": 140,
+          "min": 140
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 59,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt4EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Daggerfoot Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 17,
+          "min": 17
+        },
+        "evasion": {
+          "max": 56,
+          "min": 56
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 59,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt4Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Steelpoint Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 28,
+          "min": 28
+        },
+        "evasion": {
+          "max": 86,
+          "min": 86
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 34,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt5": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt5",
+      "implicits": [],
+      "name": "Velour Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 31,
+          "min": 31
+        },
+        "evasion": {
+          "max": 99,
+          "min": 99
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 38,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt5Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Velour Shoes",
+      "properties": {},
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 38,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt5VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Velour Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        },
+        "evasion": {
+          "max": 85,
+          "min": 85
+        }
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt6": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+      "implicits": [],
+      "name": "Bladed Shoes",
+      "properties": {
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        },
+        "evasion": {
+          "max": 122,
+          "min": 122
+        }
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsDexInt6Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsDexInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Bladed Shoes",
+      "properties": {},
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt1",
+      "implicits": [],
+      "name": "Straw Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 14,
+          "min": 14
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Straw Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 14,
+          "min": 14
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt1VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Straw Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 45,
+          "min": 45
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 51,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt2": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt2",
+      "implicits": [],
+      "name": "Wrapped Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt2Cruel",
+      "implicits": [],
+      "name": "Laced Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 51,
+          "min": 51
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 60,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt2Endgame",
+      "implicits": [],
+      "name": "Bound Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 86,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Bound Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 64,
+          "min": 64
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 86,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt2Verisium": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Wrapped Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt2VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Wrapped Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 41,
+          "min": 41
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 51,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt3",
+      "implicits": [],
+      "name": "Lattice Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt3Cruel",
+      "implicits": [],
+      "name": "Bangled Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 56,
+          "min": 56
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 68,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Lattice Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt3VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Lattice Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 51,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt4": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt4",
+      "implicits": [],
+      "name": "Silk Slippers",
+      "properties": {
+        "energy_shield": {
+          "max": 36,
+          "min": 36
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 27,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+      "implicits": [],
+      "name": "Elegant Slippers",
+      "properties": {
+        "energy_shield": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 72,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Elegant Slippers",
+      "properties": {
+        "energy_shield": {
+          "max": 51,
+          "min": 51
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 72,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt4Endgame",
+      "implicits": [],
+      "name": "Luxurious Slippers",
+      "properties": {
+        "energy_shield": {
+          "max": 73,
+          "min": 73
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 93,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Luxurious Slippers",
+      "properties": {
+        "energy_shield": {
+          "max": 45,
+          "min": 45
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 93,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt4Verisium": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Silk Slippers",
+      "properties": {
+        "energy_shield": {
+          "max": 36,
+          "min": 36
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 27,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Silk Slippers",
+      "properties": {
+        "energy_shield": {
+          "max": 36,
+          "min": 36
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 51,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt5",
+      "implicits": [],
+      "name": "Feathered Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 41,
+          "min": 41
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 45,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt5Cruel",
+      "implicits": [],
+      "name": "Dunerunner Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 63,
+          "min": 63
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 78,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Dunerunner Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 78,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt5Endgame",
+      "implicits": [],
+      "name": "Sandsworn Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 78,
+          "min": 78
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 101,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Sandsworn Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 69,
+          "min": 69
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 101,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Feathered Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 41,
+          "min": 41
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 45,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt5VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Feathered Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 33,
+          "min": 33
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt6",
+      "implicits": [],
+      "name": "Flax Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 51,
+          "min": 51
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 60,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt6Endgame",
+      "implicits": [],
+      "name": "Sekhema Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 83,
+          "min": 83
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 108,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Sekhema Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 108,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Flax Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 51,
+          "min": 51
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 60,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt7",
+      "implicits": [],
+      "name": "Studded Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 57,
+          "min": 57
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 69,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt7Verisium",
+      "implicits": [],
+      "name": "Runeforged Studded Sandals",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 69,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt8",
+      "implicits": [],
+      "name": "Elaborate Sandals",
+      "properties": {
+        "energy_shield": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 86,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsInt8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsInt8Verisium",
+      "implicits": [],
+      "name": "Runeforged Elaborate Sandals",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 86,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr1",
+      "implicits": [],
+      "name": "Rough Greaves",
+      "properties": {
+        "armour": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr1Verisium",
+      "implicits": [],
+      "name": "Runeforged Rough Greaves",
+      "properties": {
+        "armour": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr1VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium2"
+      ],
+      "name": "Runemastered Rough Greaves",
+      "properties": {
+        "armour": {
+          "max": 150,
+          "min": 150
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 51
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr2": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr2",
+      "implicits": [],
+      "name": "Iron Greaves",
+      "properties": {
+        "armour": {
+          "max": 57,
+          "min": 57
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 17
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr2Cruel",
+      "implicits": [],
+      "name": "Plated Greaves",
+      "properties": {
+        "armour": {
+          "max": 174,
+          "min": 174
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 60
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr2Endgame",
+      "implicits": [],
+      "name": "Bulwark Greaves",
+      "properties": {
+        "armour": {
+          "max": 244,
+          "min": 244
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 86
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Bulwark Greaves",
+      "properties": {
+        "armour": {
+          "max": 229,
+          "min": 229
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 86
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr2Verisium": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr2Verisium",
+      "implicits": [],
+      "name": "Runeforged Iron Greaves",
+      "properties": {
+        "armour": {
+          "max": 57,
+          "min": 57
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 17
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr2VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Iron Greaves",
+      "properties": {
+        "armour": {
+          "max": 120,
+          "min": 120
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 51
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr3",
+      "implicits": [],
+      "name": "Bronze Greaves",
+      "properties": {
+        "armour": {
+          "max": 74,
+          "min": 74
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 23
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+      "implicits": [],
+      "name": "Lionheart Greaves",
+      "properties": {
+        "armour": {
+          "max": 195,
+          "min": 195
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 68
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr3Verisium",
+      "implicits": [],
+      "name": "Runeforged Bronze Greaves",
+      "properties": {
+        "armour": {
+          "max": 74,
+          "min": 74
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 23
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr3VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Bronze Greaves",
+      "properties": {
+        "armour": {
+          "max": 135,
+          "min": 135
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 51
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr4": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr4",
+      "implicits": [],
+      "name": "Trimmed Greaves",
+      "properties": {
+        "armour": {
+          "max": 112,
+          "min": 112
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 27,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+      "implicits": [],
+      "name": "Elegant Greaves",
+      "properties": {
+        "armour": {
+          "max": 206,
+          "min": 206
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 72
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Elegant Greaves",
+      "properties": {
+        "armour": {
+          "max": 189,
+          "min": 189
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 72
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+      "implicits": [],
+      "name": "Ornate Greaves",
+      "properties": {
+        "armour": {
+          "max": 256,
+          "min": 256
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 93
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Ornate Greaves",
+      "properties": {
+        "armour": {
+          "max": 161,
+          "min": 161
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 93
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr4Verisium": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr4Verisium",
+      "implicits": [],
+      "name": "Runeforged Trimmed Greaves",
+      "properties": {
+        "armour": {
+          "max": 112,
+          "min": 112
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 27,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr4VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr4VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Trimmed Greaves",
+      "properties": {
+        "armour": {
+          "max": 79,
+          "min": 79
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 54
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr5",
+      "implicits": [],
+      "name": "Stone Greaves",
+      "properties": {
+        "armour": {
+          "max": 133,
+          "min": 133
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 45
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr5Cruel",
+      "implicits": [],
+      "name": "Carved Greaves",
+      "properties": {
+        "armour": {
+          "max": 223,
+          "min": 223
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 78
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Carved Greaves",
+      "properties": {
+        "armour": {
+          "max": 178,
+          "min": 178
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 78
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr5Endgame",
+      "implicits": [],
+      "name": "Vaal Greaves",
+      "properties": {
+        "armour": {
+          "max": 268,
+          "min": 268
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 101
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Vaal Greaves",
+      "properties": {
+        "armour": {
+          "max": 253,
+          "min": 253
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 101
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr5Verisium",
+      "implicits": [],
+      "name": "Runeforged Stone Greaves",
+      "properties": {
+        "armour": {
+          "max": 133,
+          "min": 133
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 45
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr5VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Stone Greaves",
+      "properties": {
+        "armour": {
+          "max": 157,
+          "min": 157
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 73
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr6",
+      "implicits": [],
+      "name": "Reefsteel Greaves",
+      "properties": {
+        "armour": {
+          "max": 174,
+          "min": 174
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 60
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr6Endgame",
+      "implicits": [],
+      "name": "Tasalian Greaves",
+      "properties": {
+        "armour": {
+          "max": 280,
+          "min": 280
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 108
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Tasalian Greaves",
+      "properties": {
+        "armour": {
+          "max": 127,
+          "min": 127
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 108
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr6Verisium",
+      "implicits": [],
+      "name": "Runeforged Reefsteel Greaves",
+      "properties": {
+        "armour": {
+          "max": 174,
+          "min": 174
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 60
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr7",
+      "implicits": [],
+      "name": "Monument Greaves",
+      "properties": {
+        "armour": {
+          "max": 199,
+          "min": 199
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 69
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr7Verisium",
+      "implicits": [],
+      "name": "Runeforged Monument Greaves",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 69
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr8",
+      "implicits": [],
+      "name": "Totemic Greaves",
+      "properties": {
+        "armour": {
+          "max": 244,
+          "min": 244
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 86
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStr8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStr8Verisium",
+      "implicits": [],
+      "name": "Runeforged Totemic Greaves",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 86
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex1": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex1",
+      "implicits": [],
+      "name": "Mail Sabatons",
+      "properties": {
+        "armour": {
+          "max": 22,
+          "min": 22
+        },
+        "evasion": {
+          "max": 17,
+          "min": 17
+        }
+      },
+      "requirements": {
+        "dexterity": 7,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 7
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex1Cruel",
+      "implicits": [],
+      "name": "Soldiering Sabatons",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "evasion": {
+          "max": 86,
+          "min": 86
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex1Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex1Endgame",
+      "implicits": [],
+      "name": "Veteran Sabatons",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "evasion": {
+          "max": 122,
+          "min": 122
+        }
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 47
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex1EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex1EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Veteran Sabatons",
+      "properties": {
+        "armour": {
+          "max": 133,
+          "min": 133
+        },
+        "evasion": {
+          "max": 121,
+          "min": 121
+        }
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 47
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex1Verisium": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex1Verisium",
+      "implicits": [],
+      "name": "Runeforged Mail Sabatons",
+      "properties": {
+        "armour": {
+          "max": 22,
+          "min": 22
+        },
+        "evasion": {
+          "max": 17,
+          "min": 17
+        }
+      },
+      "requirements": {
+        "dexterity": 7,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 7
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex1VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Mail Sabatons",
+      "properties": {
+        "armour": {
+          "max": 50,
+          "min": 50
+        },
+        "evasion": {
+          "max": 44,
+          "min": 44
+        }
+      },
+      "requirements": {
+        "dexterity": 29,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 29
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex2": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+      "implicits": [],
+      "name": "Braced Sabatons",
+      "properties": {
+        "armour": {
+          "max": 41,
+          "min": 41
+        },
+        "evasion": {
+          "max": 35,
+          "min": 35
+        }
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 14
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+      "implicits": [],
+      "name": "Goldwork Sabatons",
+      "properties": {
+        "armour": {
+          "max": 107,
+          "min": 107
+        },
+        "evasion": {
+          "max": 97,
+          "min": 97
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex2Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex2Endgame",
+      "implicits": [],
+      "name": "Noble Sabatons",
+      "properties": {
+        "armour": {
+          "max": 141,
+          "min": 141
+        },
+        "evasion": {
+          "max": 128,
+          "min": 128
+        }
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 51
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex2EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Noble Sabatons",
+      "properties": {
+        "armour": {
+          "max": 95,
+          "min": 95
+        },
+        "evasion": {
+          "max": 87,
+          "min": 87
+        }
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 51
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex2Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex2Verisium",
+      "implicits": [],
+      "name": "Runeforged Braced Sabatons",
+      "properties": {
+        "armour": {
+          "max": 41,
+          "min": 41
+        },
+        "evasion": {
+          "max": 35,
+          "min": 35
+        }
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 14
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex2VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Braced Sabatons",
+      "properties": {
+        "armour": {
+          "max": 66,
+          "min": 66
+        },
+        "evasion": {
+          "max": 59,
+          "min": 59
+        }
+      },
+      "requirements": {
+        "dexterity": 29,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 29
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex3": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+      "implicits": [],
+      "name": "Stacked Sabatons",
+      "properties": {
+        "armour": {
+          "max": 73,
+          "min": 73
+        },
+        "evasion": {
+          "max": 65,
+          "min": 65
+        }
+      },
+      "requirements": {
+        "dexterity": 26,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 26
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+      "implicits": [],
+      "name": "Bastion Sabatons",
+      "properties": {
+        "armour": {
+          "max": 123,
+          "min": 123
+        },
+        "evasion": {
+          "max": 111,
+          "min": 111
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex3CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Bastion Sabatons",
+      "properties": {
+        "armour": {
+          "max": 118,
+          "min": 118
+        },
+        "evasion": {
+          "max": 107,
+          "min": 107
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+      "implicits": [],
+      "name": "Fortress Sabatons",
+      "properties": {
+        "armour": {
+          "max": 147,
+          "min": 147
+        },
+        "evasion": {
+          "max": 134,
+          "min": 134
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex3EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Fortress Sabatons",
+      "properties": {
+        "armour": {
+          "max": 129,
+          "min": 129
+        },
+        "evasion": {
+          "max": 117,
+          "min": 117
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex3Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3Verisium",
+      "implicits": [],
+      "name": "Runeforged Stacked Sabatons",
+      "properties": {
+        "armour": {
+          "max": 73,
+          "min": 73
+        },
+        "evasion": {
+          "max": 65,
+          "min": 65
+        }
+      },
+      "requirements": {
+        "dexterity": 26,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 26
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex3VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex3VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium2"
+      ],
+      "name": "Runemastered Stacked Sabatons",
+      "properties": {
+        "armour": {
+          "max": 173,
+          "min": 173
+        },
+        "evasion": {
+          "max": 155,
+          "min": 155
+        }
+      },
+      "requirements": {
+        "dexterity": 30,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 30
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex4": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex4",
+      "implicits": [],
+      "name": "Covered Sabatons",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "evasion": {
+          "max": 86,
+          "min": 86
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex4Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex4Endgame",
+      "implicits": [],
+      "name": "Blacksteel Sabatons",
+      "properties": {
+        "armour": {
+          "max": 154,
+          "min": 154
+        },
+        "evasion": {
+          "max": 140,
+          "min": 140
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex4EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Blacksteel Sabatons",
+      "properties": {
+        "armour": {
+          "max": 64,
+          "min": 64
+        },
+        "evasion": {
+          "max": 59,
+          "min": 59
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex4Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex4Verisium",
+      "implicits": [],
+      "name": "Runeforged Covered Sabatons",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "evasion": {
+          "max": 86,
+          "min": 86
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex4VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Covered Sabatons",
+      "properties": {
+        "armour": {
+          "max": 69,
+          "min": 69
+        },
+        "evasion": {
+          "max": 63,
+          "min": 63
+        }
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex5": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex5",
+      "implicits": [],
+      "name": "Flexile Sabatons",
+      "properties": {
+        "armour": {
+          "max": 109,
+          "min": 109
+        },
+        "evasion": {
+          "max": 99,
+          "min": 99
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex5Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex5Verisium",
+      "implicits": [],
+      "name": "Runeforged Flexile Sabatons",
+      "properties": {},
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex6": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex6",
+      "implicits": [],
+      "name": "Bold Sabatons",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "evasion": {
+          "max": 122,
+          "min": 122
+        }
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 47
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDex6Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDex6Verisium",
+      "implicits": [],
+      "name": "Runeforged Bold Sabatons",
+      "properties": {},
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 47
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDexInt1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDexInt1",
+      "implicits": [],
+      "name": "Grand Cuisses",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        },
+        "evasion": {
+          "max": 81,
+          "min": 81
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 34,
+        "level": 65,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDexInt1Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDexInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Grand Cuisses",
+      "properties": {
+        "armour": {
+          "max": 67,
+          "min": 67
+        },
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "evasion": {
+          "max": 61,
+          "min": 61
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 34,
+        "level": 65,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrDexInt1VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrDexInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Grand Cuisses",
+      "properties": {
+        "armour": {
+          "max": 45,
+          "min": 45
+        },
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        },
+        "evasion": {
+          "max": 41,
+          "min": 41
+        }
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 34,
+        "level": 65,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt1": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt1",
+      "implicits": [],
+      "name": "Padded Leggings",
+      "properties": {
+        "armour": {
+          "max": 20,
+          "min": 20
+        },
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 7,
+        "level": 5,
+        "strength": 7
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+      "implicits": [],
+      "name": "Adherent Leggings",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "energy_shield": {
+          "max": 28,
+          "min": 28
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 34,
+        "level": 45,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt1Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt1Endgame",
+      "implicits": [],
+      "name": "Faithful Leggings",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 47
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt1EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt1EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Faithful Leggings",
+      "properties": {
+        "armour": {
+          "max": 126,
+          "min": 126
+        },
+        "energy_shield": {
+          "max": 35,
+          "min": 35
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 47
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt1Verisium": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Padded Leggings",
+      "properties": {
+        "armour": {
+          "max": 20,
+          "min": 20
+        },
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 7,
+        "level": 5,
+        "strength": 7
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt2": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+      "implicits": [],
+      "name": "Secured Leggings",
+      "properties": {
+        "armour": {
+          "max": 41,
+          "min": 41
+        },
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 14,
+        "level": 16,
+        "strength": 14
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt2Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt2Cruel",
+      "implicits": [],
+      "name": "Bound Leggings",
+      "properties": {
+        "armour": {
+          "max": 107,
+          "min": 107
+        },
+        "energy_shield": {
+          "max": 31,
+          "min": 31
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 51,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+      "implicits": [],
+      "name": "Apostle Leggings",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 51,
+        "level": 70,
+        "strength": 51
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt2EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Apostle Leggings",
+      "properties": {
+        "armour": {
+          "max": 88,
+          "min": 88
+        },
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 51,
+        "level": 70,
+        "strength": 51
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt2Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Secured Leggings",
+      "properties": {
+        "armour": {
+          "max": 41,
+          "min": 41
+        },
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 14,
+        "level": 16,
+        "strength": 14
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt2VerisiumUnique1",
+      "implicits": [
+        "BootsImplicitMovementSpeedVerisium1"
+      ],
+      "name": "Runemastered Secured Leggings",
+      "properties": {
+        "armour": {
+          "max": 58,
+          "min": 58
+        },
+        "energy_shield": {
+          "max": 17,
+          "min": 17
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 29,
+        "level": 38,
+        "strength": 29
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt3": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt3",
+      "implicits": [],
+      "name": "Pelt Leggings",
+      "properties": {
+        "armour": {
+          "max": 73,
+          "min": 73
+        },
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 26,
+        "level": 33,
+        "strength": 26
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "vaal_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+      "implicits": [],
+      "name": "Shamanistic Leggings",
+      "properties": {
+        "armour": {
+          "max": 123,
+          "min": 123
+        },
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 44,
+        "level": 59,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt3CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt3CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Shamanistic Leggings",
+      "properties": {
+        "armour": {
+          "max": 113,
+          "min": 113
+        },
+        "energy_shield": {
+          "max": 32,
+          "min": 32
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 44,
+        "level": 59,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+      "implicits": [],
+      "name": "Warlock Leggings",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 56,
+        "level": 75,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt3EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Warlock Leggings",
+      "properties": {
+        "armour": {
+          "max": 139,
+          "min": 139
+        },
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 56,
+        "level": 75,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt3Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Pelt Leggings",
+      "properties": {
+        "armour": {
+          "max": 73,
+          "min": 73
+        },
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 26,
+        "level": 33,
+        "strength": 26
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt4": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt4",
+      "implicits": [],
+      "name": "Weaver Leggings",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "energy_shield": {
+          "max": 28,
+          "min": 28
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 34,
+        "level": 45,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt4Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt4Endgame",
+      "implicits": [],
+      "name": "Cryptic Leggings",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 59,
+        "level": 80,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt4EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Cryptic Leggings",
+      "properties": {
+        "armour": {
+          "max": 59,
+          "min": 59
+        },
+        "energy_shield": {
+          "max": 16,
+          "min": 16
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 59,
+        "level": 80,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt4Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Weaver Leggings",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "energy_shield": {
+          "max": 28,
+          "min": 28
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 34,
+        "level": 45,
+        "strength": 34
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt5": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt5",
+      "implicits": [],
+      "name": "Gilt Leggings",
+      "properties": {
+        "armour": {
+          "max": 109,
+          "min": 109
+        },
+        "energy_shield": {
+          "max": 31,
+          "min": 31
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 52,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt5Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Gilt Leggings",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 52,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt6": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt6",
+      "implicits": [],
+      "name": "Pious Leggings",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 47
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrInt6Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Pious Leggings",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 47,
+        "level": 65,
+        "strength": 47
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrIntUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrIntUnique1",
+      "implicits": [],
+      "name": "Ancient Leggings",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 56,
+        "level": 65,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "boots",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Boots/FourBootsStrIntVerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Boots/FourBootsStrIntVerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Ancient Leggings",
+      "properties": {
+        "armour": {
+          "max": 107,
+          "min": 107
+        },
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 56,
+        "level": 65,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "boots",
+        "armour",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Boots"
+}

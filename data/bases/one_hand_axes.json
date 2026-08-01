@@ -1,0 +1,651 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1",
+      "implicits": [],
+      "name": "Dull Hatchet",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 10,
+        "physical_damage_min": 4,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe10": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe10",
+      "implicits": [
+        "AxeImplicitDamageTaken1"
+      ],
+      "name": "Fury Cleaver",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 62,
+        "physical_damage_min": 30,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 67
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe11",
+      "implicits": [],
+      "name": "Battle Axe",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 65,
+        "physical_damage_min": 28,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 29,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 72
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe12": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe12",
+      "implicits": [],
+      "name": "Profane Cleaver",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 26,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 30,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 75
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe13",
+      "implicits": [],
+      "name": "Dread Hatchet",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 79,
+        "physical_damage_min": 34,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1Endgame",
+      "implicits": [],
+      "name": "[DNT] Callous Hatchet",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 81,
+        "physical_damage_min": 35,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2",
+      "implicits": [
+        "AxeImplicitRageOnHit1"
+      ],
+      "name": "Hook Axe",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 14,
+        "physical_damage_min": 5,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 4,
+        "strength": 9
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2Endgame",
+      "implicits": [],
+      "name": "[DNT] Catcher Axe",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 86,
+        "physical_damage_min": 37,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3",
+      "implicits": [],
+      "name": "Bearded Axe",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 21,
+        "physical_damage_min": 8,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 9,
+        "intelligence": 0,
+        "level": 10,
+        "strength": 17
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3Endgame",
+      "implicits": [],
+      "name": "[DNT] Aged Axe",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 91,
+        "physical_damage_min": 39,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe4",
+      "implicits": [
+        "AxeImplicitAccuracyUnaffectedByDistance1"
+      ],
+      "name": "Extended Cleaver",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 25,
+        "physical_damage_min": 8,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 12,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 25
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe4Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe4Endgame",
+      "implicits": [],
+      "name": "[DNT] Towering Axe",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 91,
+        "physical_damage_min": 39,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe5": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe5",
+      "implicits": [],
+      "name": "Bandit Hatchet",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 31,
+        "physical_damage_min": 13,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 0,
+        "level": 20,
+        "strength": 30
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe5Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe5Endgame",
+      "implicits": [],
+      "name": "[DNT] Vagabond Axe",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 91,
+        "physical_damage_min": 39,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe6": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe6",
+      "implicits": [],
+      "name": "Crescent Axe",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 650,
+        "physical_damage_max": 37,
+        "physical_damage_min": 18,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 17,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 38
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe6Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe6Endgame",
+      "implicits": [],
+      "name": "[DNT] Moonlight Axe",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 91,
+        "physical_damage_min": 39,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe7",
+      "implicits": [],
+      "name": "Carving Hatchet",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 44,
+        "physical_damage_min": 19,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 20,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 47
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe7Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe7Endgame",
+      "implicits": [],
+      "name": "[DNT] Hacking Hatchet",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 89,
+        "physical_damage_min": 38,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe8": {
+      "drop_level": 37,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe8",
+      "implicits": [
+        "AxeImplicitManaGainedFromEnemyDeath1"
+      ],
+      "name": "Sacrificial Axe",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 42,
+        "physical_damage_min": 20,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 0,
+        "level": 37,
+        "strength": 52
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe8Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe8Endgame",
+      "implicits": [],
+      "name": "[DNT] Ritualistic Axe",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 91,
+        "physical_damage_min": 39,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe9",
+      "implicits": [],
+      "name": "Boarding Hatchet",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 55,
+        "physical_damage_min": 24,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 26,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "axe",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "One Hand Axes"
+}

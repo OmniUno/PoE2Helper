@@ -1,0 +1,1219 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1",
+      "implicits": [],
+      "name": "Wrapped Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 12,
+        "physical_damage_min": 7,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10": {
+      "drop_level": 49,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10",
+      "implicits": [],
+      "name": "Smooth Quarterstaff",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 0,
+        "physical_damage_max": 79,
+        "physical_damage_min": 59,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 68,
+        "intelligence": 28,
+        "level": 49,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame",
+      "implicits": [],
+      "name": "Dreaming Quarterstaff",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 0,
+        "physical_damage_max": 133,
+        "physical_damage_min": 99,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 78,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11",
+      "implicits": [],
+      "name": "Anima Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 79,
+        "physical_damage_min": 47,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 72,
+        "intelligence": 29,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12",
+      "implicits": [],
+      "name": "Graceful Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 87,
+        "physical_damage_min": 47,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 77,
+        "intelligence": 31,
+        "level": 56,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
+      "implicits": [],
+      "name": "Wyrm Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 94,
+        "physical_damage_min": 57,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 89,
+        "intelligence": 36,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2",
+      "implicits": [
+        "QuarterstaffWeaponRange1"
+      ],
+      "name": "Long Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 18,
+        "physical_damage_min": 9,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 9,
+        "intelligence": 0,
+        "level": 4,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Cruel",
+      "implicits": [
+        "QuarterstaffWeaponRange1"
+      ],
+      "name": "Reaching Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 72,
+        "physical_damage_min": 35,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 26,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Endgame",
+      "implicits": [
+        "QuarterstaffWeaponRange1"
+      ],
+      "name": "Striking Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 111,
+        "physical_damage_min": 53,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 77,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3",
+      "implicits": [],
+      "name": "Gothic Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1200,
+        "physical_damage_max": 26,
+        "physical_damage_min": 16,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 18,
+        "intelligence": 9,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel",
+      "implicits": [],
+      "name": "Barbarous Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1200,
+        "physical_damage_max": 71,
+        "physical_damage_min": 42,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 67,
+        "intelligence": 27,
+        "level": 48,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame",
+      "implicits": [],
+      "name": "Sinister Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1200,
+        "physical_damage_max": 91,
+        "physical_damage_min": 55,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 104,
+        "intelligence": 41,
+        "level": 67,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4",
+      "implicits": [
+        "QuarterstaffImplicitBaseLightningDamage1"
+      ],
+      "name": "Crackling Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 22,
+        "physical_damage_min": 5,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 25,
+        "intelligence": 12,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Cruel",
+      "implicits": [
+        "QuarterstaffImplicitBaseLightningDamage2"
+      ],
+      "name": "Arcing Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 55,
+        "physical_damage_min": 14,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 71,
+        "intelligence": 29,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame",
+      "implicits": [
+        "QuarterstaffImplicitBaseLightningDamage3"
+      ],
+      "name": "Bolting Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 97,
+        "physical_damage_min": 24,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 78,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5",
+      "implicits": [],
+      "name": "Crescent Quarterstaff",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 39,
+        "physical_damage_min": 19,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 30,
+        "intelligence": 14,
+        "level": 20,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel",
+      "implicits": [],
+      "name": "Waxing Quarterstaff",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 82,
+        "physical_damage_min": 39,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 75,
+        "intelligence": 30,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame",
+      "implicits": [],
+      "name": "Lunar Quarterstaff",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 103,
+        "physical_damage_min": 50,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 115,
+        "intelligence": 46,
+        "level": 72,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6",
+      "implicits": [],
+      "name": "Steelpoint Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 51,
+        "physical_damage_min": 28,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 18,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7",
+      "implicits": [],
+      "name": "Slicing Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 60,
+        "physical_damage_min": 29,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 20,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel",
+      "implicits": [],
+      "name": "Bladed Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 94,
+        "physical_damage_min": 45,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 81,
+        "intelligence": 33,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame",
+      "implicits": [],
+      "name": "Razor Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 108,
+        "physical_damage_min": 65,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 77,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8": {
+      "drop_level": 37,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8",
+      "implicits": [
+        "QuarterstaffImplicitAdditionalBlock1"
+      ],
+      "name": "Barrier Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 58,
+        "physical_damage_min": 35,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 52,
+        "intelligence": 22,
+        "level": 37,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Cruel": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Cruel",
+      "implicits": [
+        "QuarterstaffImplicitAdditionalBlock1"
+      ],
+      "name": "Guardian Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 86,
+        "physical_damage_min": 52,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 85,
+        "intelligence": 34,
+        "level": 62,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame",
+      "implicits": [
+        "QuarterstaffImplicitAdditionalBlock1"
+      ],
+      "name": "Aegis Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 97,
+        "physical_damage_min": 58,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 79,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9",
+      "implicits": [
+        "QuarterstaffImplicitDazeChance1"
+      ],
+      "name": "Hefty Quarterstaff",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 81,
+        "physical_damage_min": 39,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 26,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9Endgame",
+      "implicits": [
+        "QuarterstaffImplicitDazeChance1"
+      ],
+      "name": "Skullcrusher Quarterstaff",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 122,
+        "physical_damage_min": 59,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1",
+      "implicits": [
+        "QuarterstaffImplicitRunicWard1"
+      ],
+      "name": "Warding Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 85,
+        "physical_damage_min": 51,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique1",
+      "implicits": [
+        "QuarterstaffImplicitRunicWard1"
+      ],
+      "name": "Runemastered Warding Quarterstaff",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 85,
+        "physical_damage_min": 51,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique2",
+      "implicits": [
+        "QuarterstaffImplicitRunicWard1"
+      ],
+      "name": "Runemastered Warding Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 85,
+        "physical_damage_min": 51,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique3",
+      "implicits": [
+        "QuarterstaffImplicitRunicWard1"
+      ],
+      "name": "Runemastered Warding Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 141,
+        "physical_damage_min": 85,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium1",
+      "implicits": [
+        "BloodThornVerisiumImplicitBleedMagnitude1"
+      ],
+      "name": "Runeforged Wrapped Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 155,
+        "physical_damage_min": 93,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 23,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a",
+      "implicits": [
+        "QuarterstaffWeaponRange1"
+      ],
+      "name": "Runeforged Long Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 43,
+        "physical_damage_min": 21,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 23,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b",
+      "implicits": [
+        "QuarterstaffWeaponRange1",
+        "PillarOfCagedGodVerisiumImplicitLocalColdConvert1"
+      ],
+      "name": "Runemastered Long Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 89,
+        "physical_damage_min": 43,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 76,
+        "intelligence": 31,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3a",
+      "implicits": [
+        "QuarterstaffImplicitFireDamageUnique1"
+      ],
+      "name": "Runeforged Gothic Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1200,
+        "physical_damage_max": 134,
+        "physical_damage_min": 80,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 23,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3b",
+      "implicits": [
+        "QuarterstaffImplicitFireDamageUnique1",
+        "SentryFasterVerisiumImplicitFasterIgnite1"
+      ],
+      "name": "Runemastered Gothic Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1200,
+        "physical_damage_max": 196,
+        "physical_damage_min": 118,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 76,
+        "intelligence": 31,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium5": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium5",
+      "implicits": [
+        "QuarterstaffImplicitColdDamageUnique1",
+        "QuarterstaffImplicitLightningDamageUnique1"
+      ],
+      "name": "Runeforged Crescent Quarterstaff",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 162,
+        "physical_damage_min": 78,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 23,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium6": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium6",
+      "implicits": [],
+      "name": "Runeforged Steelpoint Quarterstaff",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 167,
+        "physical_damage_min": 90,
+        "range": 14
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 23,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "warstaff",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Quarterstaves"
+}

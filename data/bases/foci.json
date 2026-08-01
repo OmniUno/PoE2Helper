@@ -1,0 +1,1476 @@
+{
+  "bases": {
+    "Metadata/Items/Armours/Focii/FourFocus1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Focii/FourFocus1",
+      "implicits": [],
+      "name": "Twig Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus10": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Focii/FourFocus10",
+      "implicits": [],
+      "name": "Whorl Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 73,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus10Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Focii/FourFocus10Endgame",
+      "implicits": [],
+      "name": "Tasalian Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 91,
+          "min": 91
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 115,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus10EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Focii/FourFocus10EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Tasalian Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 36,
+          "min": 36
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 115,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus10Verisium": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Focii/FourFocus10Verisium",
+      "implicits": [],
+      "name": "Runeforged Whorl Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 73,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Focii/FourFocus11",
+      "implicits": [],
+      "name": "Elegant Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 74,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus11Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Focii/FourFocus11Verisium",
+      "implicits": [],
+      "name": "Runeforged Elegant Focus",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 74,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus12": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Armours/Focii/FourFocus12",
+      "implicits": [],
+      "name": "Attuned Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 51,
+          "min": 51
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 81,
+        "level": 57,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus12Verisium": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Armours/Focii/FourFocus12Verisium",
+      "implicits": [],
+      "name": "Runeforged Attuned Focus",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 81,
+        "level": 57,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Focii/FourFocus13",
+      "implicits": [],
+      "name": "Magus Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 56,
+          "min": 56
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus13Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Focii/FourFocus13Verisium",
+      "implicits": [],
+      "name": "Runeforged Magus Focus",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Focii/FourFocus1Verisium",
+      "implicits": [],
+      "name": "Runeforged Twig Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Focii/FourFocus1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Twig Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 38,
+          "min": 38
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus2": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Armours/Focii/FourFocus2",
+      "implicits": [],
+      "name": "Woven Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 11,
+        "level": 6,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Focii/FourFocus2Cruel",
+      "implicits": [],
+      "name": "Wreath Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus2Verisium": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Armours/Focii/FourFocus2Verisium",
+      "implicits": [],
+      "name": "Runeforged Woven Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 11,
+        "level": 6,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Focii/FourFocus2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Woven Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus3": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Focii/FourFocus3",
+      "implicits": [],
+      "name": "Antler Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 18,
+          "min": 18
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 10,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Focii/FourFocus3Cruel",
+      "implicits": [],
+      "name": "Staghorn Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 45,
+          "min": 45
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 69,
+        "level": 48,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus3Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Focii/FourFocus3Endgame",
+      "implicits": [],
+      "name": "Druidic Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 62,
+          "min": 62
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus3EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Focii/FourFocus3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Druidic Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 55,
+          "min": 55
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus3Verisium": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Focii/FourFocus3Verisium",
+      "implicits": [],
+      "name": "Runeforged Antler Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 18,
+          "min": 18
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 10,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Focii/FourFocus3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Antler Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Focii/FourFocus4",
+      "implicits": [],
+      "name": "Engraved Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 25,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus4Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Focii/FourFocus4Verisium",
+      "implicits": [],
+      "name": "Runeforged Engraved Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 25,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Focii/FourFocus4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Engraved Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 38,
+          "min": 38
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus5": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Armours/Focii/FourFocus5",
+      "implicits": [],
+      "name": "Tonal Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 33,
+        "level": 22,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus5Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Focii/FourFocus5Cruel",
+      "implicits": [],
+      "name": "Jingling Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 73,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus5Verisium": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Armours/Focii/FourFocus5Verisium",
+      "implicits": [],
+      "name": "Runeforged Tonal Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 33,
+        "level": 22,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus5VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Focii/FourFocus5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Tonal Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus6": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Focii/FourFocus6",
+      "implicits": [],
+      "name": "Crystal Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 29,
+          "min": 29
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus6Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+      "implicits": [],
+      "name": "Arrayed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 49,
+          "min": 49
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 77,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus6CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Focii/FourFocus6CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Arrayed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 43,
+          "min": 43
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 77,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus6Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+      "implicits": [],
+      "name": "Leyline Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 71,
+          "min": 71
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 99,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus6EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Focii/FourFocus6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Leyline Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 99,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus6Verisium": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Focii/FourFocus6Verisium",
+      "implicits": [],
+      "name": "Runeforged Crystal Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 29,
+          "min": 29
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus6VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Focii/FourFocus6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Crystal Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 58,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Focii/FourFocus7",
+      "implicits": [],
+      "name": "Voodoo Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Focii/FourFocus7Cruel",
+      "implicits": [],
+      "name": "Cultist Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 52,
+          "min": 52
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 83,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus7CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Focii/FourFocus7CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Cultist Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 50,
+          "min": 50
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 83,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus7Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Focii/FourFocus7Verisium",
+      "implicits": [],
+      "name": "Runeforged Voodoo Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus7VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Focii/FourFocus7VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Voodoo Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 40,
+          "min": 40
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 78,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus8": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Armours/Focii/FourFocus8",
+      "implicits": [],
+      "name": "Plumed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 36,
+          "min": 36
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 52,
+        "level": 36,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus8Cruel": {
+      "drop_level": 61,
+      "id": "Metadata/Items/Armours/Focii/FourFocus8Cruel",
+      "implicits": [],
+      "name": "Hallowed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 57,
+          "min": 57
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 86,
+        "level": 61,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus8CruelVerisium": {
+      "drop_level": 61,
+      "id": "Metadata/Items/Armours/Focii/FourFocus8CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Hallowed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 43,
+          "min": 43
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 86,
+        "level": 61,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus8Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Focii/FourFocus8Endgame",
+      "implicits": [],
+      "name": "Sacred Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 81,
+          "min": 81
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 107,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus8EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Focii/FourFocus8EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Sacred Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 107,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus8Verisium": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Armours/Focii/FourFocus8Verisium",
+      "implicits": [],
+      "name": "Runeforged Plumed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 36,
+          "min": 36
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 52,
+        "level": 36,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus8VerisiumUnique1": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Focii/FourFocus8VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Plumed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Focii/FourFocus9",
+      "implicits": [],
+      "name": "Runed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "focus",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Focii/FourFocus9Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Focii/FourFocus9Verisium",
+      "implicits": [],
+      "name": "Runeforged Runed Focus",
+      "properties": {
+        "energy_shield": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "focus",
+        "armour",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Foci"
+}

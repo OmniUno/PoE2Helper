@@ -1,0 +1,651 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+      "implicits": [],
+      "name": "Glass Shank",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 10,
+        "physical_damage_min": 3,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10": {
+      "drop_level": 49,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+      "implicits": [],
+      "name": "Kris Knife",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 48,
+        "physical_damage_min": 16,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 49,
+        "intelligence": 49,
+        "level": 49,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+      "implicits": [],
+      "name": "Parrying Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 55,
+        "physical_damage_min": 16,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 51,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12",
+      "implicits": [],
+      "name": "Arcane Dirk",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 52,
+        "physical_damage_min": 22,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 55,
+        "intelligence": 55,
+        "level": 56,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+      "implicits": [],
+      "name": "Cinquedea",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 62,
+        "physical_damage_min": 21,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1Endgame",
+      "implicits": [],
+      "name": "[DNT] Crystalline Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 63,
+        "physical_damage_min": 21,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 67,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2",
+      "implicits": [
+        "DaggerImplicitManaLeechLocal1"
+      ],
+      "name": "Crone Knife",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 15,
+        "physical_damage_min": 4,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 9,
+        "intelligence": 9,
+        "level": 6,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2Endgame",
+      "implicits": [],
+      "name": "[DNT] Hag Knife",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 66,
+        "physical_damage_min": 22,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 72,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+      "implicits": [],
+      "name": "Simple Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 19,
+        "physical_damage_min": 8,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 15,
+        "intelligence": 15,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+      "implicits": [],
+      "name": "[DNT] Prominent Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 23,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 77,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+      "implicits": [],
+      "name": "Skinning Knife",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 1350,
+        "physical_damage_max": 22,
+        "physical_damage_min": 8,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 19,
+        "intelligence": 19,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4Endgame",
+      "implicits": [],
+      "name": "[DNT] Carving Knife",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 23,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 78,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+      "implicits": [
+        "DaggerImplicitColdDamage1"
+      ],
+      "name": "Moon Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 26,
+        "physical_damage_min": 11,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 22,
+        "level": 20,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+      "implicits": [],
+      "name": "[DNT] Crescent Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 23,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 79,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+      "implicits": [],
+      "name": "Engraved Knife",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1350,
+        "physical_damage_max": 34,
+        "physical_damage_min": 11,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 29,
+        "intelligence": 29,
+        "level": 27,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+      "implicits": [],
+      "name": "[DNT] Intricade Knife",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 23,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 77,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+      "implicits": [],
+      "name": "Obsidian Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 39,
+        "physical_damage_min": 13,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 34,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+      "implicits": [],
+      "name": "[DNT] Midnight Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 68,
+        "physical_damage_min": 23,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8": {
+      "drop_level": 39,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+      "implicits": [
+        "DaggerImplicitSpellLifeCostPercent1"
+      ],
+      "name": "Bloodletting Dagger",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 42,
+        "physical_damage_min": 18,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 39,
+        "intelligence": 39,
+        "level": 39,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+      "implicits": [],
+      "name": "[DNT] Ritualistic Dagger",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 23,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 78,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+      "implicits": [
+        "DaggerImplicitBreakArmour1"
+      ],
+      "name": "Mail Breaker",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 1500,
+        "physical_damage_max": 44,
+        "physical_damage_min": 19,
+        "range": 10
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 45,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "dagger",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Daggers"
+}

@@ -1,0 +1,1663 @@
+{
+  "bases": {
+    "Metadata/Items/Armours/Shields/FourShieldDex1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex1",
+      "implicits": [],
+      "name": "Leather Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex10": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex10",
+      "implicits": [],
+      "name": "Pearl Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 116,
+          "min": 116
+        }
+      },
+      "requirements": {
+        "dexterity": 71,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "karui_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex10Verisium": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex10Verisium",
+      "implicits": [],
+      "name": "Runeforged Pearl Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 116,
+          "min": 116
+        }
+      },
+      "requirements": {
+        "dexterity": 71,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex11",
+      "implicits": [],
+      "name": "Ornate Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 120,
+          "min": 120
+        }
+      },
+      "requirements": {
+        "dexterity": 74,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex11Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex11Verisium",
+      "implicits": [],
+      "name": "Runeforged Ornate Buckler",
+      "properties": {
+        "block": 20
+      },
+      "requirements": {
+        "dexterity": 74,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex11VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex11VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Ornate Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 114,
+          "min": 114
+        }
+      },
+      "requirements": {
+        "dexterity": 78,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex12": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex12",
+      "implicits": [],
+      "name": "Array Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 126,
+          "min": 126
+        }
+      },
+      "requirements": {
+        "dexterity": 78,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex12Verisium": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex12Verisium",
+      "implicits": [],
+      "name": "Runeforged Array Buckler",
+      "properties": {
+        "block": 20
+      },
+      "requirements": {
+        "dexterity": 78,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex12VerisiumUnique1": {
+      "drop_level": 60,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex12VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Array Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 103,
+          "min": 103
+        }
+      },
+      "requirements": {
+        "dexterity": 85,
+        "intelligence": 0,
+        "level": 60,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex13",
+      "implicits": [],
+      "name": "Aegis Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 148,
+          "min": 148
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex13Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex13Verisium",
+      "implicits": [],
+      "name": "Runeforged Aegis Buckler",
+      "properties": {
+        "block": 20
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex1Verisium",
+      "implicits": [],
+      "name": "Runeforged Leather Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Leather Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 108,
+          "min": 108
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex2": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex2",
+      "implicits": [],
+      "name": "Wooden Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 18,
+          "min": 18
+        }
+      },
+      "requirements": {
+        "dexterity": 10,
+        "intelligence": 0,
+        "level": 5,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+      "implicits": [],
+      "name": "Oak Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 105,
+          "min": 105
+        }
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex2Verisium": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex2Verisium",
+      "implicits": [],
+      "name": "Runeforged Wooden Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 18,
+          "min": 18
+        }
+      },
+      "requirements": {
+        "dexterity": 10,
+        "intelligence": 0,
+        "level": 5,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Wooden Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 90,
+          "min": 90
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex3": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex3",
+      "implicits": [],
+      "name": "Plated Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 31,
+          "min": 31
+        }
+      },
+      "requirements": {
+        "dexterity": 18,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+      "implicits": [],
+      "name": "Painted Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 111,
+          "min": 111
+        }
+      },
+      "requirements": {
+        "dexterity": 69,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex3Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex3Endgame",
+      "implicits": [],
+      "name": "Ornate Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 148,
+          "min": 148
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex3EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Ornate Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 141,
+          "min": 141
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex3Verisium": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex3Verisium",
+      "implicits": [],
+      "name": "Runeforged Plated Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 31,
+          "min": 31
+        }
+      },
+      "requirements": {
+        "dexterity": 18,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Plated Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 67,
+          "min": 67
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex4",
+      "implicits": [],
+      "name": "Iron Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 25,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex4Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex4Verisium",
+      "implicits": [],
+      "name": "Runeforged Iron Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 25,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Iron Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 45,
+          "min": 45
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex5": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex5",
+      "implicits": [],
+      "name": "Ridged Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 55,
+          "min": 55
+        }
+      },
+      "requirements": {
+        "dexterity": 33,
+        "intelligence": 0,
+        "level": 22,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex5Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex5Cruel",
+      "implicits": [],
+      "name": "Coiled Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 118,
+          "min": 118
+        }
+      },
+      "requirements": {
+        "dexterity": 73,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex5Verisium": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex5Verisium",
+      "implicits": [],
+      "name": "Runeforged Ridged Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 55,
+          "min": 55
+        }
+      },
+      "requirements": {
+        "dexterity": 33,
+        "intelligence": 0,
+        "level": 22,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex5VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Ridged Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 66,
+          "min": 66
+        }
+      },
+      "requirements": {
+        "dexterity": 58,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex6": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex6",
+      "implicits": [],
+      "name": "Spiked Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 64,
+          "min": 64
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex6Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex6Cruel",
+      "implicits": [],
+      "name": "Spikeward Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 124,
+          "min": 124
+        }
+      },
+      "requirements": {
+        "dexterity": 77,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex6CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex6CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Spikeward Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 104,
+          "min": 104
+        }
+      },
+      "requirements": {
+        "dexterity": 77,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex6Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex6Endgame",
+      "implicits": [],
+      "name": "Gutspike Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 163,
+          "min": 163
+        }
+      },
+      "requirements": {
+        "dexterity": 99,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex6EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Gutspike Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 114,
+          "min": 114
+        }
+      },
+      "requirements": {
+        "dexterity": 99,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex6Verisium": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex6Verisium",
+      "implicits": [],
+      "name": "Runeforged Spiked Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 64,
+          "min": 64
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex6VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Spiked Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 61,
+          "min": 61
+        }
+      },
+      "requirements": {
+        "dexterity": 58,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex7",
+      "implicits": [],
+      "name": "Ringed Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 79,
+          "min": 79
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "vaal_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+      "implicits": [],
+      "name": "Jingling Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 135,
+          "min": 135
+        }
+      },
+      "requirements": {
+        "dexterity": 83,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex7CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex7CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Jingling Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 124,
+          "min": 124
+        }
+      },
+      "requirements": {
+        "dexterity": 83,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex7Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex7Verisium",
+      "implicits": [],
+      "name": "Runeforged Ringed Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 79,
+          "min": 79
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "vaal_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex8": {
+      "drop_level": 39,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex8",
+      "implicits": [],
+      "name": "Edged Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 92,
+          "min": 92
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 39,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "vaal_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex8Cruel": {
+      "drop_level": 61,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex8Cruel",
+      "implicits": [],
+      "name": "Bladeguard Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 139,
+          "min": 139
+        }
+      },
+      "requirements": {
+        "dexterity": 86,
+        "intelligence": 0,
+        "level": 61,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex8CruelVerisium": {
+      "drop_level": 61,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex8CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Bladeguard Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 111,
+          "min": 111
+        }
+      },
+      "requirements": {
+        "dexterity": 86,
+        "intelligence": 0,
+        "level": 61,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex8Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex8Endgame",
+      "implicits": [],
+      "name": "Ancient Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 178,
+          "min": 178
+        }
+      },
+      "requirements": {
+        "dexterity": 107,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex8EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex8EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Ancient Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 155,
+          "min": 155
+        }
+      },
+      "requirements": {
+        "dexterity": 107,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex8Verisium": {
+      "drop_level": 39,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex8Verisium",
+      "implicits": [],
+      "name": "Runeforged Edged Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 92,
+          "min": 92
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 39,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "vaal_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex9",
+      "implicits": [],
+      "name": "Laminate Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 105,
+          "min": 105
+        }
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "karui_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex9Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex9Endgame",
+      "implicits": [],
+      "name": "Desert Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 192,
+          "min": 192
+        }
+      },
+      "requirements": {
+        "dexterity": 115,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "karui_basetype",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex9EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex9EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Desert Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 87,
+          "min": 87
+        }
+      },
+      "requirements": {
+        "dexterity": 115,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldDex9Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDex9Verisium",
+      "implicits": [],
+      "name": "Runeforged Laminate Buckler",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 105,
+          "min": 105
+        }
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique3",
+      "implicits": [],
+      "name": "Runemastered Venerable Defender",
+      "properties": {
+        "block": 20,
+        "evasion": {
+          "max": 148,
+          "min": 148
+        }
+      },
+      "requirements": {
+        "dexterity": 107,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "buckler",
+        "shield",
+        "armour",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Bucklers"
+}

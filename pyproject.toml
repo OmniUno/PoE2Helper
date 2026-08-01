@@ -1,0 +1,25 @@
+[project]
+name = "poe2helper"
+version = "0.1.0"
+description = "Path of Exile 2 character management and gear upgrade tooling"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.27",
+    "pydantic>=2.8",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/poe2helper"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

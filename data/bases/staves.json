@@ -1,0 +1,455 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff1",
+      "implicits": [],
+      "name": "Ashen Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff10": {
+      "drop_level": 49,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff10",
+      "implicits": [],
+      "name": "Roaring Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 87,
+        "level": 49,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff11",
+      "implicits": [],
+      "name": "Paralysing Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 92,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12",
+      "implicits": [],
+      "name": "Sanctified Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 99,
+        "level": 56,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+      "implicits": [],
+      "name": "Dark Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14",
+      "implicits": [],
+      "name": "Ravenous Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff2": {
+      "drop_level": 2,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff2",
+      "implicits": [],
+      "name": "Gelid Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 2,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff3": {
+      "drop_level": 2,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff3",
+      "implicits": [],
+      "name": "Voltaic Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 2,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff4": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff4",
+      "implicits": [],
+      "name": "Spriggan Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff5": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff5",
+      "implicits": [],
+      "name": "Pyrophyte Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 31,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff6": {
+      "drop_level": 25,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff6",
+      "implicits": [],
+      "name": "Chiming Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 46,
+        "level": 25,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+      "implicits": [],
+      "name": "Rending Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 60,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_physical_spell_mods",
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff8": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff8",
+      "implicits": [],
+      "name": "Reaping Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 68,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff9",
+      "implicits": [],
+      "name": "Icicle Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 80,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1",
+      "implicits": [],
+      "name": "Permafrost Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique2": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique2",
+      "implicits": [],
+      "name": "[DNT] Cragbreaker Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3",
+      "implicits": [],
+      "name": "Reflecting Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4",
+      "implicits": [],
+      "name": "Perching Staff",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique5": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique5",
+      "implicits": [],
+      "name": "[DNT] Driftwood Oar",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "staff",
+        "twohand",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Staves"
+}

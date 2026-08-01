@@ -1,0 +1,1116 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1",
+      "implicits": [],
+      "name": "Makeshift Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 12,
+        "physical_damage_min": 7,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10",
+      "implicits": [
+        "CrossbowImplicitChanceToPierce1"
+      ],
+      "name": "Piercing Crossbow",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 84,
+        "physical_damage_min": 21,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 49,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 49
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
+      "implicits": [
+        "CrossbowImplicitChanceToPierce1"
+      ],
+      "name": "Elegant Crossbow",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 123,
+        "physical_damage_min": 31,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 89,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow11",
+      "implicits": [
+        "CrossbowImplicitAdditionalBallistaTotem1"
+      ],
+      "name": "Cumbrous Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 19,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 51
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+      "implicits": [],
+      "name": "Dedalian Crossbow",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 99,
+        "physical_damage_min": 25,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 55,
+        "intelligence": 0,
+        "level": 56,
+        "strength": 55
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+      "implicits": [],
+      "name": "Esoteric Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 113,
+        "physical_damage_min": 28,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow14Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow14Endgame",
+      "implicits": [
+        "CannonBowImplicitCannotUseAmmoSkills1"
+      ],
+      "name": "Trarthan Cannon",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 134,
+        "physical_damage_min": 58,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "cannon",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2",
+      "implicits": [
+        "CrossbowImplicitBoltSpeed1"
+      ],
+      "name": "Tense Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 15,
+        "physical_damage_min": 8,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 8,
+        "intelligence": 0,
+        "level": 4,
+        "strength": 8
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Cruel",
+      "implicits": [
+        "CrossbowImplicitBoltSpeed1"
+      ],
+      "name": "Taut Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 79,
+        "physical_damage_min": 20,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 45
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame",
+      "implicits": [
+        "CrossbowImplicitBoltSpeed1"
+      ],
+      "name": "Flexed Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 127,
+        "physical_damage_min": 32,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 89,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
+      "implicits": [],
+      "name": "Sturdy Crossbow",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 26,
+        "physical_damage_min": 11,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 13,
+        "intelligence": 0,
+        "level": 10,
+        "strength": 13
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+      "implicits": [],
+      "name": "Robust Crossbow",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 89,
+        "physical_damage_min": 22,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 48
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+      "implicits": [],
+      "name": "Stout Crossbow",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 119,
+        "physical_damage_min": 30,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 74,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 74
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
+      "implicits": [],
+      "name": "Varnished Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 36,
+        "physical_damage_min": 12,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 19,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 19
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+      "implicits": [],
+      "name": "Painted Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 92,
+        "physical_damage_min": 23,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 50
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame",
+      "implicits": [],
+      "name": "Engraved Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 124,
+        "physical_damage_min": 31,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 82,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 82
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5",
+      "implicits": [
+        "CrossbowImplicitAdditionalAmmo1"
+      ],
+      "name": "Dyad Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 37,
+        "physical_damage_min": 9,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 0,
+        "level": 20,
+        "strength": 22
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Cruel",
+      "implicits": [
+        "CrossbowImplicitAdditionalAmmo1"
+      ],
+      "name": "Twin Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 82,
+        "physical_damage_min": 20,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 53,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 53
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
+      "implicits": [
+        "CrossbowImplicitAdditionalAmmo1"
+      ],
+      "name": "Gemini Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 112,
+        "physical_damage_min": 28,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 89,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6",
+      "implicits": [],
+      "name": "Alloy Crossbow",
+      "properties": {
+        "attack_time": 588,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 50,
+        "physical_damage_min": 12,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 28,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 28
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7",
+      "implicits": [
+        "CrossbowImplicitGrenadeProjectiles1"
+      ],
+      "name": "Bombard Crossbow",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 56,
+        "physical_damage_min": 14,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 34
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Cruel",
+      "implicits": [
+        "CrossbowImplicitGrenadeProjectiles1"
+      ],
+      "name": "Cannonade Crossbow",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 90,
+        "physical_damage_min": 23,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 58,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 58
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
+      "implicits": [
+        "CrossbowImplicitGrenadeProjectiles1"
+      ],
+      "name": "Siege Crossbow",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 115,
+        "physical_damage_min": 29,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 89,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
+      "implicits": [],
+      "name": "Construct Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 72,
+        "physical_damage_min": 18,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 39,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 39
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+      "implicits": [],
+      "name": "Bleak Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 109,
+        "physical_damage_min": 27,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 60,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 60
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
+      "implicits": [],
+      "name": "Desolate Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 132,
+        "physical_damage_min": 33,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 89,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9",
+      "implicits": [],
+      "name": "Blackfire Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 80,
+        "physical_damage_min": 20,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 45
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium1",
+      "implicits": [
+        "CrossbowImplicitColdDamageUnique1"
+      ],
+      "name": "Runeforged Makeshift Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 140,
+        "physical_damage_min": 75,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 39,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 39
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2a",
+      "implicits": [],
+      "name": "Runeforged Tense Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 83,
+        "physical_damage_min": 44,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 39,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 39
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2b",
+      "implicits": [],
+      "name": "Runemastered Tense Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 115,
+        "physical_damage_min": 62,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 54
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3",
+      "implicits": [
+        "CrossbowImplicitLightningDamageUnique1",
+        "GatecrasherVerisiumImplicitLocalLightningConvert1"
+      ],
+      "name": "Runeforged Sturdy Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 276,
+        "physical_damage_min": 31,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 39,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 39
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5a": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5a",
+      "implicits": [],
+      "name": "Runeforged Dyad Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 127,
+        "physical_damage_min": 32,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 40,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 40
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5b": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5b",
+      "implicits": [],
+      "name": "Runemastered Dyad Crossbow",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 171,
+        "physical_damage_min": 43,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium7": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium7",
+      "implicits": [],
+      "name": "Runeforged Bombard Crossbow",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 85,
+        "physical_damage_min": 21,
+        "range": 120
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 54
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "runeforged",
+        "crossbow",
+        "ranged",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Crossbows"
+}

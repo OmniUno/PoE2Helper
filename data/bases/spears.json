@@ -1,0 +1,1206 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear1",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Hardwood Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 9,
+        "physical_damage_min": 5,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Seaglass Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 53,
+        "physical_damage_min": 29,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 71,
+        "intelligence": 50,
+        "level": 51,
+        "strength": 29
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Akoyan Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 72,
+        "physical_damage_min": 39,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 90,
+        "level": 78,
+        "strength": 50
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear11",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Sword Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 56,
+        "physical_damage_min": 30,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 72,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 29
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear12": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear12",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLightningDamage1"
+      ],
+      "name": "Striking Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 91,
+        "physical_damage_min": 23,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 76,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 31
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear13",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Helix Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 68,
+        "physical_damage_min": 37,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 89,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 36
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Ironhead Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 12,
+        "physical_damage_min": 9,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 10,
+        "intelligence": 0,
+        "level": 5,
+        "strength": 0
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2Cruel",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Steelhead Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 44,
+        "physical_damage_min": 33,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 26
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Orichalcum Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 62,
+        "physical_damage_min": 46,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 104,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 41
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLocalChanceToMaim1"
+      ],
+      "name": "Hunting Spear",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 17,
+        "physical_damage_min": 10,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 17,
+        "intelligence": 0,
+        "level": 10,
+        "strength": 9
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Cruel",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLocalChanceToMaim1"
+      ],
+      "name": "Coursing Spear",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 52,
+        "physical_damage_min": 31,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 67,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 27
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLocalChanceToMaim1"
+      ],
+      "name": "Stalking Spear",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 79,
+        "physical_damage_min": 47,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 50
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Winged Spear",
+      "properties": {
+        "attack_time": 588,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 22,
+        "physical_damage_min": 12,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 25,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 12
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Soaring Spear",
+      "properties": {
+        "attack_time": 588,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 65,
+        "physical_damage_min": 35,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 115,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 41
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5": {
+      "drop_level": 21,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLocalProjectileSpeed1"
+      ],
+      "name": "War Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 27,
+        "physical_damage_min": 16,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 0,
+        "level": 21,
+        "strength": 14
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Cruel",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLocalProjectileSpeed1"
+      ],
+      "name": "Swift Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 53,
+        "physical_damage_min": 32,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 71,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 29
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLocalProjectileSpeed1"
+      ],
+      "name": "Flying Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 77,
+        "physical_damage_min": 46,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 50
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Forked Spear",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 38,
+        "physical_damage_min": 13,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 17
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Cruel",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Branched Spear",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 23,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 75,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 30
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Pronged Spear",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 89,
+        "physical_damage_min": 30,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 115,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 46
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitFasterBleed1"
+      ],
+      "name": "Barbed Spear",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 600,
+        "physical_damage_max": 38,
+        "physical_damage_min": 20,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 47,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 20
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7Cruel",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitFasterBleed1"
+      ],
+      "name": "Jagged Spear",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 600,
+        "physical_damage_max": 61,
+        "physical_damage_min": 33,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 81,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 33
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitFasterBleed1"
+      ],
+      "name": "Spiked Spear",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 600,
+        "physical_damage_max": 76,
+        "physical_damage_min": 41,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 50
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitWeaponRange1"
+      ],
+      "name": "Broad Spear",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 48,
+        "physical_damage_min": 32,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 55,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 26
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Cruel": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Cruel",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitWeaponRange1"
+      ],
+      "name": "Massive Spear",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 46,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 80,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 40
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitWeaponRange1"
+      ],
+      "name": "Grand Spear",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 84,
+        "physical_damage_min": 56,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 109,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 68
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitDeflectDamagePrevented1"
+      ],
+      "name": "Crossblade Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 52,
+        "physical_damage_min": 25,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 26
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9Endgame",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitDeflectDamagePrevented1"
+      ],
+      "name": "Guardian Spear",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 79,
+        "physical_damage_min": 38,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 127,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 50
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium1",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Runeforged Hardwood Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 45,
+        "physical_damage_min": 24,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 23
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium2a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium2a",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Runeforged Ironhead Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 54,
+        "physical_damage_min": 40,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 23
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium2b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium2b",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Runemastered Ironhead Spear",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 127,
+        "physical_damage_min": 94,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 76,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 31
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium3": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium3",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLocalChanceToMaim1"
+      ],
+      "name": "Runeforged Hunting Spear",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 108,
+        "physical_damage_min": 65,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 23
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium4": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium4",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLightningDamageUnique1"
+      ],
+      "name": "Runeforged Winged Spear",
+      "properties": {
+        "attack_time": 588,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 125,
+        "physical_damage_min": 0,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 23
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium5": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium5",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitLocalProjectileSpeed1"
+      ],
+      "name": "Runeforged War Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 98,
+        "physical_damage_min": 59,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 23
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium6": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium6",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1"
+      ],
+      "name": "Runeforged Forked Spear",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 57,
+        "physical_damage_min": 8,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 76,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 31
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium7": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium7",
+      "implicits": [
+        "SpearImplicitDisplaySpearThrow1",
+        "SpearImplicitFasterBleed1",
+        "SaithaVerisiumImplicitLocalFireConvert1"
+      ],
+      "name": "Runeforged Barbed Spear",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 600,
+        "physical_damage_max": 145,
+        "physical_damage_min": 78,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 76,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 31
+      },
+      "size": [
+        1,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "runeforged",
+        "spear",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Spears"
+}

@@ -1,0 +1,182 @@
+{
+  "bases": {
+    "Metadata/Items/Jewels/JewelDex": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelDex",
+      "implicits": [],
+      "name": "Emerald",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "dexjewel",
+        "default"
+      ]
+    },
+    "Metadata/Items/Jewels/JewelDiamond": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelDiamond",
+      "implicits": [],
+      "name": "Diamond",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "not_for_sale",
+        "strjewel",
+        "dexjewel",
+        "intjewel",
+        "default"
+      ]
+    },
+    "Metadata/Items/Jewels/JewelInt": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelInt",
+      "implicits": [],
+      "name": "Sapphire",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "intjewel",
+        "default"
+      ]
+    },
+    "Metadata/Items/Jewels/JewelRadiusDex": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelRadiusDex",
+      "implicits": [
+        "JewelRadiusImplicit"
+      ],
+      "name": "Time-Lost Emerald",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "not_for_sale",
+        "dex_radius_jewel",
+        "radius_jewel",
+        "default"
+      ]
+    },
+    "Metadata/Items/Jewels/JewelRadiusDiamond": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelRadiusDiamond",
+      "implicits": [
+        "JewelRadiusImplicit"
+      ],
+      "name": "Time-Lost Diamond",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "not_for_sale",
+        "str_radius_jewel",
+        "dex_radius_jewel",
+        "int_radius_jewel",
+        "radius_jewel",
+        "default"
+      ]
+    },
+    "Metadata/Items/Jewels/JewelRadiusInt": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelRadiusInt",
+      "implicits": [
+        "JewelRadiusImplicit"
+      ],
+      "name": "Time-Lost Sapphire",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "not_for_sale",
+        "int_radius_jewel",
+        "radius_jewel",
+        "default"
+      ]
+    },
+    "Metadata/Items/Jewels/JewelRadiusStr": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelRadiusStr",
+      "implicits": [
+        "JewelRadiusImplicit"
+      ],
+      "name": "Time-Lost Ruby",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "not_for_sale",
+        "str_radius_jewel",
+        "radius_jewel",
+        "default"
+      ]
+    },
+    "Metadata/Items/Jewels/JewelStr": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelStr",
+      "implicits": [],
+      "name": "Ruby",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "strjewel",
+        "default"
+      ]
+    },
+    "Metadata/Items/Jewels/JewelTimeless": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Jewels/JewelTimeless",
+      "implicits": [],
+      "name": "Timeless Jewel",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "jewel",
+        "intjewel",
+        "dexjewel",
+        "strjewel",
+        "not_for_sale",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Jewels"
+}

@@ -1,0 +1,7831 @@
+{
+  "item_class": "Two Hand Maces",
+  "mods": {
+    "CorruptionLocalAddedChaosDamageTwoHand1": {
+      "affix": "corrupted",
+      "group": "LocalChaosDamage",
+      "id": "CorruptionLocalAddedChaosDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_chaos_damage",
+          "max": 16,
+          "min": 10
+        },
+        {
+          "id": "local_maximum_added_chaos_damage",
+          "max": 25,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "attack"
+      ],
+      "text": "Adds (10-16) to (17-25) [Chaos] damage"
+    },
+    "CorruptionLocalAddedColdDamageTwoHand1": {
+      "affix": "corrupted",
+      "group": "ColdDamage",
+      "id": "CorruptionLocalAddedColdDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 17,
+          "min": 11
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 26,
+          "min": 18
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (11-17) to (18-26) [Cold|Cold] Damage"
+    },
+    "CorruptionLocalAddedFireDamageTwoHand1": {
+      "affix": "corrupted",
+      "group": "FireDamage",
+      "id": "CorruptionLocalAddedFireDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 20,
+          "min": 13
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 31,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (13-20) to (21-31) [Fire|Fire] Damage"
+    },
+    "CorruptionLocalAddedLightningDamageTwoHand1": {
+      "affix": "corrupted",
+      "group": "LightningDamage",
+      "id": "CorruptionLocalAddedLightningDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 3,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 61,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-3) to (41-61) [Lightning|Lightning] Damage"
+    },
+    "CorruptionLocalChanceToBleed1": {
+      "affix": "corrupted",
+      "group": "LocalChanceToBleed",
+      "id": "CorruptionLocalChanceToBleed1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_chance_to_bleed_on_hit_%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "bleed",
+        "physical",
+        "attack",
+        "ailment"
+      ],
+      "text": "(10-15)% chance to cause [Bleeding|Bleeding] on [HitDamage|Hit]"
+    },
+    "CorruptionLocalCriticalStrikeMultiplier1": {
+      "affix": "corrupted",
+      "group": "CriticalStrikeMultiplier",
+      "id": "CorruptionLocalCriticalStrikeMultiplier1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 10,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "+(5-10)% to [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "CorruptionLocalIncreasedAttackSpeed1": {
+      "affix": "corrupted",
+      "group": "IncreasedAttackSpeed",
+      "id": "CorruptionLocalIncreasedAttackSpeed1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 8,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(6-8)% increased [Attack] Speed"
+    },
+    "CorruptionLocalIncreasedPhysicalDamagePercent1": {
+      "affix": "corrupted",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "CorruptionLocalIncreasedPhysicalDamagePercent1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(15-25)% increased [Physical] Damage"
+    },
+    "CorruptionLocalRageOnHit1": {
+      "affix": "corrupted",
+      "group": "RageOnHit",
+      "id": "CorruptionLocalRageOnHit1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_gain_X_rage_on_hit",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [],
+      "text": "Grants 1 [Rage|Rage] on [HitDamage|Hit]"
+    },
+    "CorruptionLocalStunDamageIncrease1": {
+      "affix": "corrupted",
+      "group": "StunDamageIncrease",
+      "id": "CorruptionLocalStunDamageIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [],
+      "text": "Causes (20-30)% increased [Stun|Stun] Buildup"
+    },
+    "CorruptionLocalWeaponRangeIncrease1": {
+      "affix": "corrupted",
+      "group": "MeleeWeaponAndUnarmedRange",
+      "id": "CorruptionLocalWeaponRangeIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_+%_weapon_range",
+          "max": 20,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "(10-20)% increased [Melee] [Strike] Range with this weapon"
+    },
+    "CorruptionReducedLocalAttributeRequirements1": {
+      "affix": "corrupted",
+      "group": "LocalAttributeRequirements",
+      "id": "CorruptionReducedLocalAttributeRequirements1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -10,
+          "min": -20
+        }
+      ],
+      "tags": [],
+      "text": "(20-10)% reduced [Attributes|Attribute] Requirements"
+    },
+    "CorruptionUpgradeJewelChaosResist1": {
+      "affix": "unique",
+      "group": "ChaosResistance",
+      "id": "CorruptionUpgradeJewelChaosResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 13,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "upgraded_corruption_mod",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(10-13)% to [Resistances|Chaos Resistance]"
+    },
+    "CorruptionUpgradeJewelColdResist1": {
+      "affix": "unique",
+      "group": "ColdResistance",
+      "id": "CorruptionUpgradeJewelColdResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Cold Resistance]"
+    },
+    "CorruptionUpgradeJewelDexterity1": {
+      "affix": "unique",
+      "group": "Dexterity",
+      "id": "CorruptionUpgradeJewelDexterity1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Dexterity|Dexterity]"
+    },
+    "CorruptionUpgradeJewelFireResist1": {
+      "affix": "unique",
+      "group": "FireResistance",
+      "id": "CorruptionUpgradeJewelFireResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Fire Resistance]"
+    },
+    "CorruptionUpgradeJewelIntelligence1": {
+      "affix": "unique",
+      "group": "Intelligence",
+      "id": "CorruptionUpgradeJewelIntelligence1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Intelligence|Intelligence]"
+    },
+    "CorruptionUpgradeJewelLightningResist1": {
+      "affix": "unique",
+      "group": "LightningResistance",
+      "id": "CorruptionUpgradeJewelLightningResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Lightning Resistance]"
+    },
+    "CorruptionUpgradeJewelStrength1": {
+      "affix": "unique",
+      "group": "Strength",
+      "id": "CorruptionUpgradeJewelStrength1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Strength|Strength]"
+    },
+    "CorruptionUpgradeLocalAddedChaosDamageTwoHand1": {
+      "affix": "unique",
+      "group": "LocalChaosDamage",
+      "id": "CorruptionUpgradeLocalAddedChaosDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_chaos_damage",
+          "max": 46,
+          "min": 40
+        },
+        {
+          "id": "local_maximum_added_chaos_damage",
+          "max": 75,
+          "min": 67
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "upgraded_corruption_mod",
+        "damage",
+        "chaos",
+        "attack"
+      ],
+      "text": "Adds (40-46) to (67-75) [Chaos] damage"
+    },
+    "CorruptionUpgradeLocalAddedColdDamageTwoHand1": {
+      "affix": "unique",
+      "group": "ColdDamage",
+      "id": "CorruptionUpgradeLocalAddedColdDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 57,
+          "min": 51
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 96,
+          "min": 88
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "upgraded_corruption_mod",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (51-57) to (88-96) [Cold|Cold] Damage"
+    },
+    "CorruptionUpgradeLocalAddedFireDamageTwoHand1": {
+      "affix": "unique",
+      "group": "FireDamage",
+      "id": "CorruptionUpgradeLocalAddedFireDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 80,
+          "min": 73
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 101,
+          "min": 91
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "upgraded_corruption_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (73-80) to (91-101) [Fire|Fire] Damage"
+    },
+    "CorruptionUpgradeLocalAddedLightningDamageTwoHand1": {
+      "affix": "unique",
+      "group": "LightningDamage",
+      "id": "CorruptionUpgradeLocalAddedLightningDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 3,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 141,
+          "min": 131
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "upgraded_corruption_mod",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-3) to (131-141) [Lightning|Lightning] Damage"
+    },
+    "CorruptionUpgradeLocalChanceToBleed1": {
+      "affix": "unique",
+      "group": "LocalChanceToBleed",
+      "id": "CorruptionUpgradeLocalChanceToBleed1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_chance_to_bleed_on_hit_%",
+          "max": 50,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "bleed",
+        "upgraded_corruption_mod",
+        "physical",
+        "attack",
+        "ailment"
+      ],
+      "text": "(25-50)% chance to cause [Bleeding|Bleeding] on [HitDamage|Hit]"
+    },
+    "CorruptionUpgradeLocalCriticalStrikeMultiplier1": {
+      "affix": "unique",
+      "group": "CriticalStrikeMultiplier",
+      "id": "CorruptionUpgradeLocalCriticalStrikeMultiplier1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "+(15-25)% to [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "CorruptionUpgradeLocalIncreasedAttackSpeed1": {
+      "affix": "unique",
+      "group": "IncreasedAttackSpeed",
+      "id": "CorruptionUpgradeLocalIncreasedAttackSpeed1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 16,
+          "min": 12
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attack",
+        "speed"
+      ],
+      "text": "(12-16)% increased [Attack] Speed"
+    },
+    "CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1": {
+      "affix": "unique",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "CorruptionUpgradeLocalIncreasedPhysicalDamagePercent1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 60,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "upgraded_corruption_mod",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(40-60)% increased [Physical] Damage"
+    },
+    "CorruptionUpgradeLocalRageOnHit1": {
+      "affix": "unique",
+      "group": "RageOnHit",
+      "id": "CorruptionUpgradeLocalRageOnHit1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_gain_X_rage_on_hit",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod"
+      ],
+      "text": "Grants (4-6) [Rage|Rage] on [HitDamage|Hit]"
+    },
+    "CorruptionUpgradeLocalStunDamageIncrease1": {
+      "affix": "unique",
+      "group": "StunDamageIncrease",
+      "id": "CorruptionUpgradeLocalStunDamageIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 75,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod"
+      ],
+      "text": "Causes (50-75)% increased [Stun|Stun] Buildup"
+    },
+    "CorruptionUpgradeLocalWeaponRangeIncrease1": {
+      "affix": "unique",
+      "group": "MeleeWeaponAndUnarmedRange",
+      "id": "CorruptionUpgradeLocalWeaponRangeIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_+%_weapon_range",
+          "max": 40,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attack"
+      ],
+      "text": "(20-40)% increased [Melee] [Strike] Range with this weapon"
+    },
+    "CorruptionUpgradeReducedLocalAttributeRequirements1": {
+      "affix": "unique",
+      "group": "LocalAttributeRequirements",
+      "id": "CorruptionUpgradeReducedLocalAttributeRequirements1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -30,
+          "min": -50
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod"
+      ],
+      "text": "(50-30)% reduced [Attributes|Attribute] Requirements"
+    },
+    "CorruptionUpgradeWeaponElementalDamageTwoHand1": {
+      "affix": "unique",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "id": "CorruptionUpgradeWeaponElementalDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 150,
+          "min": 120
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "upgraded_corruption_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "text": "(120-150)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"
+    },
+    "CorruptionWeaponElementalDamageTwoHand1": {
+      "affix": "corrupted",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "id": "CorruptionWeaponElementalDamageTwoHand1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 50,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "text": "(40-50)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"
+    },
+    "GlobalMeleeSkillGemLevelTwoHandWeapon2": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalMeleeSkillGemLevelTwoHandWeapon2",
+      "name": "of Dueling",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+2 to Level of all [Melee|Melee] Skills"
+    },
+    "GlobalMeleeSkillGemLevelTwoHandWeapon3": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalMeleeSkillGemLevelTwoHandWeapon3",
+      "name": "of Conflict",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "max": 3,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+3 to Level of all [Melee|Melee] Skills"
+    },
+    "GlobalMeleeSkillGemLevelTwoHandWeapon4": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalMeleeSkillGemLevelTwoHandWeapon4",
+      "name": "of Battle",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "max": 4,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+4 to Level of all [Melee|Melee] Skills"
+    },
+    "GlobalMeleeSkillGemLevelTwoHandWeapon5": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalMeleeSkillGemLevelTwoHandWeapon5",
+      "name": "of War",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "melee_skill_gem_level_+",
+          "max": 5,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+5 to Level of all [Melee|Melee] Skills"
+    },
+    "LifeGainPerTargetLocal1": {
+      "affix": "suffix",
+      "group": "LifeGainPerTarget",
+      "id": "LifeGainPerTargetLocal1",
+      "name": "of Rejuvenation",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_life_gain_per_target",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "attack"
+      ],
+      "text": "Grants 2 Life per Enemy [HitDamage|Hit]"
+    },
+    "LifeGainPerTargetLocal2": {
+      "affix": "suffix",
+      "group": "LifeGainPerTarget",
+      "id": "LifeGainPerTargetLocal2",
+      "name": "of Restoration",
+      "required_level": 20,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_life_gain_per_target",
+          "max": 3,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "attack"
+      ],
+      "text": "Grants 3 Life per Enemy [HitDamage|Hit]"
+    },
+    "LifeGainPerTargetLocal3": {
+      "affix": "suffix",
+      "group": "LifeGainPerTarget",
+      "id": "LifeGainPerTargetLocal3",
+      "name": "of Regrowth",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_life_gain_per_target",
+          "max": 4,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "attack"
+      ],
+      "text": "Grants 4 Life per Enemy [HitDamage|Hit]"
+    },
+    "LifeGainPerTargetLocal4": {
+      "affix": "suffix",
+      "group": "LifeGainPerTarget",
+      "id": "LifeGainPerTargetLocal4",
+      "name": "of Nourishment",
+      "required_level": 40,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_life_gain_per_target",
+          "max": 5,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "attack"
+      ],
+      "text": "Grants 5 Life per Enemy [HitDamage|Hit]"
+    },
+    "LifeGainedFromEnemyDeath1": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath1",
+      "name": "of Success",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (4-6) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath2": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath2",
+      "name": "of Victory",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 9,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (7-9) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath3": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath3",
+      "name": "of Triumph",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 18,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (10-18) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath4": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath4",
+      "name": "of Conquest",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 28,
+          "min": 19
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (19-28) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath5": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath5",
+      "name": "of Vanquishing",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 40,
+          "min": 29
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (29-40) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath6": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath6",
+      "name": "of Valour",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 53,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (41-53) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath7": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath7",
+      "name": "of Glory",
+      "required_level": 66,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 68,
+          "min": 54
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (54-68) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath8": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath8",
+      "name": "of Legend",
+      "required_level": 77,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 84,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (69-84) Life per enemy killed"
+    },
+    "LifeLeechLocal2": {
+      "affix": "suffix",
+      "group": "LifeLeech",
+      "id": "LifeLeechLocal2",
+      "name": "of the Locust",
+      "required_level": 21,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "max": 690,
+          "min": 600
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ],
+      "text": "[LifeLeech|Leeches] (6-6.9)% of [Physical|Physical] Damage as Life"
+    },
+    "LifeLeechLocal3": {
+      "affix": "suffix",
+      "group": "LifeLeech",
+      "id": "LifeLeechLocal3",
+      "name": "of the Remora",
+      "required_level": 38,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "max": 790,
+          "min": 700
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ],
+      "text": "[LifeLeech|Leeches] (7-7.9)% of [Physical|Physical] Damage as Life"
+    },
+    "LifeLeechLocal4": {
+      "affix": "suffix",
+      "group": "LifeLeech",
+      "id": "LifeLeechLocal4",
+      "name": "of the Lamprey",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "max": 890,
+          "min": 800
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ],
+      "text": "[LifeLeech|Leeches] (8-8.9)% of [Physical|Physical] Damage as Life"
+    },
+    "LifeLeechLocal5": {
+      "affix": "suffix",
+      "group": "LifeLeech",
+      "id": "LifeLeechLocal5",
+      "name": "of the Vampire",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_life_leech_from_physical_damage_permyriad",
+          "max": 990,
+          "min": 900
+        }
+      ],
+      "tags": [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ],
+      "text": "[LifeLeech|Leeches] (9-9.9)% of [Physical|Physical] Damage as Life"
+    },
+    "LocalAddedColdDamageTwoHand1": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand1",
+      "name": "Frosted",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 3,
+          "min": 2
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (2-3) to (4-6) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand10": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand10",
+      "name": "Crystalising",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 124,
+          "min": 112
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 189,
+          "min": 168
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (112-124) to (168-189) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand2": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand2",
+      "name": "Chilled",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 8,
+          "min": 5
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 14,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (5-8) to (9-14) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand3": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand3",
+      "name": "Icy",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 14,
+          "min": 10
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 23,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (10-14) to (15-23) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand4": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand4",
+      "name": "Frigid",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 23,
+          "min": 16
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 35,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (16-23) to (25-35) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand5": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand5",
+      "name": "Freezing",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 30,
+          "min": 25
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 46,
+          "min": 38
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (25-30) to (38-46) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand6": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand6",
+      "name": "Frozen",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 43,
+          "min": 32
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 66,
+          "min": 49
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (32-43) to (49-66) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand7": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand7",
+      "name": "Glaciated",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 57,
+          "min": 46
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 88,
+          "min": 70
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (46-57) to (70-88) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand8": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand8",
+      "name": "Polar",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 80,
+          "min": 60
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 121,
+          "min": 92
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (60-80) to (92-121) [Cold|Cold] Damage"
+    },
+    "LocalAddedColdDamageTwoHand9": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "LocalAddedColdDamageTwoHand9",
+      "name": "Entombing",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_cold_damage",
+          "max": 107,
+          "min": 84
+        },
+        {
+          "id": "local_maximum_added_cold_damage",
+          "max": 161,
+          "min": 126
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (84-107) to (126-161) [Cold|Cold] Damage"
+    },
+    "LocalAddedFireDamageTwoHand1": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand1",
+      "name": "Heated",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 4,
+          "min": 2
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 7,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (2-4) to (5-7) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand10": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand10",
+      "name": "Carbonising",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 156,
+          "min": 135
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 236,
+          "min": 205
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (135-156) to (205-236) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand2": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand2",
+      "name": "Smouldering",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 9,
+          "min": 6
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 16,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (6-9) to (10-16) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand3": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand3",
+      "name": "Smoking",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 17,
+          "min": 11
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 28,
+          "min": 19
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (11-17) to (19-28) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand4": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand4",
+      "name": "Burning",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 27,
+          "min": 19
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 42,
+          "min": 30
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (19-27) to (30-42) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand5": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand5",
+      "name": "Flaming",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 37,
+          "min": 30
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 56,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (30-37) to (45-56) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand6": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand6",
+      "name": "Scorching",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 53,
+          "min": 39
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 80,
+          "min": 59
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (39-53) to (59-80) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand7": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand7",
+      "name": "Incinerating",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 70,
+          "min": 56
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 107,
+          "min": 84
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (56-70) to (84-107) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand8_": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand8_",
+      "name": "Blasting",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 97,
+          "min": 73
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 149,
+          "min": 112
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (73-97) to (112-149) [Fire|Fire] Damage"
+    },
+    "LocalAddedFireDamageTwoHand9": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "LocalAddedFireDamageTwoHand9",
+      "name": "Cremating",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_fire_damage",
+          "max": 130,
+          "min": 102
+        },
+        {
+          "id": "local_maximum_added_fire_damage",
+          "max": 198,
+          "min": 155
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (102-130) to (155-198) [Fire|Fire] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand10": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand10",
+      "name": "Vapourising",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 19,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 358,
+          "min": 310
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-19) to (310-358) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand1_": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand1_",
+      "name": "Humming",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 10,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds 1 to (7-10) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand2": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand2",
+      "name": "Buzzing",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 2,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 27,
+          "min": 19
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-2) to (19-27) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand3": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand3",
+      "name": "Snapping",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 3,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 43,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-3) to (31-43) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand4": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand4",
+      "name": "Crackling",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 4,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 76,
+          "min": 53
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-4) to (53-76) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand5": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand5",
+      "name": "Sparking",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 4,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 88,
+          "min": 80
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-4) to (80-88) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand6": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand6",
+      "name": "Arcing",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 6,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 122,
+          "min": 93
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-6) to (93-122) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand7": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand7",
+      "name": "Shocking",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 8,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 162,
+          "min": 128
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-8) to (128-162) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand8": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand8",
+      "name": "Discharging",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 13,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 231,
+          "min": 168
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-13) to (168-231) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedLightningDamageTwoHand9": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "LocalAddedLightningDamageTwoHand9",
+      "name": "Electrocuting",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "one_hand_weapon",
+          "weight": 0
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_lightning_damage",
+          "max": 16,
+          "min": 1
+        },
+        {
+          "id": "local_maximum_added_lightning_damage",
+          "max": 300,
+          "min": 239
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-16) to (239-300) [Lightning|Lightning] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand1": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand1",
+      "name": "Glinting",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 3,
+          "min": 2
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 7,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (2-3) to (5-7) [Physical|Physical] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand2": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand2",
+      "name": "Burnished",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 8,
+          "min": 5
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (5-8) to (10-15) [Physical|Physical] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand3": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand3",
+      "name": "Polished",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 12,
+          "min": 8
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 22,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (8-12) to (15-22) [Physical|Physical] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand4": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand4",
+      "name": "Honed",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 17,
+          "min": 11
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (11-17) to (20-30) [Physical|Physical] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand5": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand5",
+      "name": "Gleaming",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 21,
+          "min": 14
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 37,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (14-21) to (25-37) [Physical|Physical] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand6": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand6",
+      "name": "Annealed",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 29,
+          "min": 19
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 49,
+          "min": 33
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (19-29) to (33-49) [Physical|Physical] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand7": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand7",
+      "name": "Razor-sharp",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 35,
+          "min": 23
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 59,
+          "min": 39
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (23-35) to (39-59) [Physical|Physical] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand8": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand8",
+      "name": "Tempered",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 44,
+          "min": 29
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 75,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (29-44) to (50-75) [Physical|Physical] Damage"
+    },
+    "LocalAddedPhysicalDamageTwoHand9": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "LocalAddedPhysicalDamageTwoHand9",
+      "name": "Flaring",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_minimum_added_physical_damage",
+          "max": 55,
+          "min": 37
+        },
+        {
+          "id": "local_maximum_added_physical_damage",
+          "max": 94,
+          "min": 63
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (37-55) to (63-94) [Physical|Physical] Damage"
+    },
+    "LocalCriticalMultiplier1": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "LocalCriticalMultiplier1",
+      "name": "of Ire",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 11,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "+(10-11)% to [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "LocalCriticalMultiplier2": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "LocalCriticalMultiplier2",
+      "name": "of Anger",
+      "required_level": 21,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 13,
+          "min": 12
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "+(12-13)% to [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "LocalCriticalMultiplier3": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "LocalCriticalMultiplier3",
+      "name": "of Rage",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "+(14-16)% to [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "LocalCriticalMultiplier4": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "LocalCriticalMultiplier4",
+      "name": "of Fury",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 19,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "+(17-19)% to [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "LocalCriticalMultiplier5": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "LocalCriticalMultiplier5",
+      "name": "of Ferocity",
+      "required_level": 59,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 22,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "+(20-22)% to [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "LocalCriticalMultiplier6": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "LocalCriticalMultiplier6",
+      "name": "of Destruction",
+      "required_level": 73,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_multiplier_+",
+          "max": 25,
+          "min": 23
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "+(23-25)% to [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "LocalCriticalStrikeChance1": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "LocalCriticalStrikeChance1",
+      "name": "of Menace",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "max": 150,
+          "min": 101
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "+(1.01-1.5)% to [Critical|Critical Hit] Chance"
+    },
+    "LocalCriticalStrikeChance2": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "LocalCriticalStrikeChance2",
+      "name": "of Havoc",
+      "required_level": 20,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "max": 210,
+          "min": 151
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "+(1.51-2.1)% to [Critical|Critical Hit] Chance"
+    },
+    "LocalCriticalStrikeChance3": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "LocalCriticalStrikeChance3",
+      "name": "of Disaster",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "max": 270,
+          "min": 211
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "+(2.11-2.7)% to [Critical|Critical Hit] Chance"
+    },
+    "LocalCriticalStrikeChance4": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "LocalCriticalStrikeChance4",
+      "name": "of Calamity",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "max": 380,
+          "min": 311
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "+(3.11-3.8)% to [Critical|Critical Hit] Chance"
+    },
+    "LocalCriticalStrikeChance5": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "LocalCriticalStrikeChance5",
+      "name": "of Ruin",
+      "required_level": 59,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "max": 440,
+          "min": 381
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "+(3.81-4.4)% to [Critical|Critical Hit] Chance"
+    },
+    "LocalCriticalStrikeChance6": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "LocalCriticalStrikeChance6",
+      "name": "of Unmaking",
+      "required_level": 73,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_critical_strike_chance",
+          "max": 500,
+          "min": 441
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "+(4.41-5)% to [Critical|Critical Hit] Chance"
+    },
+    "LocalIncreasedAccuracy1": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy1",
+      "name": "Precise",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 32,
+          "min": 11
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(11-32) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAccuracy2": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy2",
+      "name": "Reliable",
+      "required_level": 13,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 60,
+          "min": 33
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(33-60) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAccuracy3": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy3",
+      "name": "Focused",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 84,
+          "min": 61
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(61-84) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAccuracy4": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy4",
+      "name": "Deliberate",
+      "required_level": 26,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 123,
+          "min": 85
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(85-123) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAccuracy5": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy5",
+      "name": "Consistent",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 167,
+          "min": 124
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(124-167) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAccuracy6": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy6",
+      "name": "Steady",
+      "required_level": 48,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 236,
+          "min": 168
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(168-236) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAccuracy7": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy7",
+      "name": "Hunter's",
+      "required_level": 58,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 346,
+          "min": 237
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(237-346) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAccuracy8": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy8",
+      "name": "Ranger's",
+      "required_level": 67,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 450,
+          "min": 347
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(347-450) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAccuracy9_": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "LocalIncreasedAccuracy9_",
+      "name": "Amazon's",
+      "required_level": 76,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_accuracy_rating",
+          "max": 550,
+          "min": 451
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(451-550) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedAttackSpeed1": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "LocalIncreasedAttackSpeed1",
+      "name": "of Skill",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 7,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(5-7)% increased [Attack] Speed"
+    },
+    "LocalIncreasedAttackSpeed2": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "LocalIncreasedAttackSpeed2",
+      "name": "of Ease",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 10,
+          "min": 8
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(8-10)% increased [Attack] Speed"
+    },
+    "LocalIncreasedAttackSpeed3": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "LocalIncreasedAttackSpeed3",
+      "name": "of Mastery",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 13,
+          "min": 11
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(11-13)% increased [Attack] Speed"
+    },
+    "LocalIncreasedAttackSpeed4": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "LocalIncreasedAttackSpeed4",
+      "name": "of Renown",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(14-16)% increased [Attack] Speed"
+    },
+    "LocalIncreasedAttackSpeed5": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "LocalIncreasedAttackSpeed5",
+      "name": "of Acclaim",
+      "required_level": 37,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 19,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(17-19)% increased [Attack] Speed"
+    },
+    "LocalIncreasedAttackSpeed6": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "LocalIncreasedAttackSpeed6",
+      "name": "of Fame",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 22,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(20-22)% increased [Attack] Speed"
+    },
+    "LocalIncreasedAttackSpeed7": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "LocalIncreasedAttackSpeed7",
+      "name": "of Infamy",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 25,
+          "min": 23
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(23-25)% increased [Attack] Speed"
+    },
+    "LocalIncreasedAttackSpeed8": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "LocalIncreasedAttackSpeed8",
+      "name": "of Celebration",
+      "required_level": 77,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attack_speed_+%",
+          "max": 28,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(26-28)% increased [Attack] Speed"
+    },
+    "LocalIncreasedPhysicalDamagePercent1": {
+      "affix": "prefix",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "LocalIncreasedPhysicalDamagePercent1",
+      "name": "Heavy",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 49,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(40-49)% increased [Physical] Damage"
+    },
+    "LocalIncreasedPhysicalDamagePercent2": {
+      "affix": "prefix",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "LocalIncreasedPhysicalDamagePercent2",
+      "name": "Serrated",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 64,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(50-64)% increased [Physical] Damage"
+    },
+    "LocalIncreasedPhysicalDamagePercent3": {
+      "affix": "prefix",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "LocalIncreasedPhysicalDamagePercent3",
+      "name": "Wicked",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 84,
+          "min": 65
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(65-84)% increased [Physical] Damage"
+    },
+    "LocalIncreasedPhysicalDamagePercent4": {
+      "affix": "prefix",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "LocalIncreasedPhysicalDamagePercent4",
+      "name": "Vicious",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 109,
+          "min": 85
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(85-109)% increased [Physical] Damage"
+    },
+    "LocalIncreasedPhysicalDamagePercent5": {
+      "affix": "prefix",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "LocalIncreasedPhysicalDamagePercent5",
+      "name": "Bloodthirsty",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 134,
+          "min": 110
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(110-134)% increased [Physical] Damage"
+    },
+    "LocalIncreasedPhysicalDamagePercent6": {
+      "affix": "prefix",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "LocalIncreasedPhysicalDamagePercent6",
+      "name": "Cruel",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 154,
+          "min": 135
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(135-154)% increased [Physical] Damage"
+    },
+    "LocalIncreasedPhysicalDamagePercent7": {
+      "affix": "prefix",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "LocalIncreasedPhysicalDamagePercent7",
+      "name": "Tyrannical",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 169,
+          "min": 155
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(155-169)% increased [Physical] Damage"
+    },
+    "LocalIncreasedPhysicalDamagePercent8": {
+      "affix": "prefix",
+      "group": "LocalPhysicalDamagePercent",
+      "id": "LocalIncreasedPhysicalDamagePercent8",
+      "name": "Merciless",
+      "required_level": 82,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 179,
+          "min": 170
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(170-179)% increased [Physical] Damage"
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating1": {
+      "affix": "prefix",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating1",
+      "name": "Squire's",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 19,
+          "min": 15
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 20,
+          "min": 16
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(15-19)% increased [Physical] Damage\n+(16-20) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating2": {
+      "affix": "prefix",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating2",
+      "name": "Journeyman's",
+      "required_level": 14,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 24,
+          "min": 20
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 46,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(20-24)% increased [Physical] Damage\n+(21-46) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating3": {
+      "affix": "prefix",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating3",
+      "name": "Reaver's",
+      "required_level": 23,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 34,
+          "min": 25
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 72,
+          "min": 47
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(25-34)% increased [Physical] Damage\n+(47-72) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4": {
+      "affix": "prefix",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating4",
+      "name": "Mercenary's",
+      "required_level": 38,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 44,
+          "min": 35
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 97,
+          "min": 73
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(35-44)% increased [Physical] Damage\n+(73-97) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating5": {
+      "affix": "prefix",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating5",
+      "name": "Champion's",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 54,
+          "min": 45
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 123,
+          "min": 98
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(45-54)% increased [Physical] Damage\n+(98-123) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating6": {
+      "affix": "prefix",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating6",
+      "name": "Conqueror's",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 64,
+          "min": 55
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 149,
+          "min": 124
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(55-64)% increased [Physical] Damage\n+(124-149) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating7": {
+      "affix": "prefix",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating7",
+      "name": "Emperor's",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 74,
+          "min": 65
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 174,
+          "min": 150
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(65-74)% increased [Physical] Damage\n+(150-174) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalIncreasedPhysicalDamagePercentAndAccuracyRating8": {
+      "affix": "prefix",
+      "group": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating",
+      "id": "LocalIncreasedPhysicalDamagePercentAndAccuracyRating8",
+      "name": "Dictator's",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_physical_damage_+%",
+          "max": 79,
+          "min": 75
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 200,
+          "min": 175
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "(75-79)% increased [Physical] Damage\n+(175-200) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalLightRadiusAndAccuracy1": {
+      "affix": "suffix",
+      "group": "LightRadiusAndAccuracy",
+      "id": "LocalLightRadiusAndAccuracy1",
+      "name": "of Shining",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "max": 5,
+          "min": 5
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 20,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "5% increased [LightRadius|Light Radius]\n+(10-20) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalLightRadiusAndAccuracy2": {
+      "affix": "suffix",
+      "group": "LightRadiusAndAccuracy",
+      "id": "LocalLightRadiusAndAccuracy2",
+      "name": "of Light",
+      "required_level": 15,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "max": 10,
+          "min": 10
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 40,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "10% increased [LightRadius|Light Radius]\n+(21-40) to [Accuracy|Accuracy] Rating"
+    },
+    "LocalLightRadiusAndAccuracy3": {
+      "affix": "suffix",
+      "group": "LightRadiusAndAccuracy",
+      "id": "LocalLightRadiusAndAccuracy3",
+      "name": "of Radiance",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "max": 15,
+          "min": 15
+        },
+        {
+          "id": "local_accuracy_rating",
+          "max": 60,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "15% increased [LightRadius|Light Radius]\n+(41-60) to [Accuracy|Accuracy] Rating"
+    },
+    "ManaGainedFromEnemyDeath1": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath1",
+      "name": "of Absorption",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 3,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (2-3) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath2": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath2",
+      "name": "of Osmosis",
+      "required_level": 12,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 5,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (4-5) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath3": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath3",
+      "name": "of Infusion",
+      "required_level": 23,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 9,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (6-9) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath4": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath4",
+      "name": "of Enveloping",
+      "required_level": 34,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 14,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (10-14) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath5": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath5",
+      "name": "of Consumption",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (15-20) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath6": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath6",
+      "name": "of Siphoning",
+      "required_level": 56,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 27,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (21-27) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath7": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath7",
+      "name": "of Devouring",
+      "required_level": 67,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 35,
+          "min": 28
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (28-35) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath8": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath8",
+      "name": "of Assimilation",
+      "required_level": 78,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 45,
+          "min": 36
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (36-45) Mana per enemy killed"
+    },
+    "ManaLeechLocal2": {
+      "affix": "suffix",
+      "group": "ManaLeech",
+      "id": "ManaLeechLocal2",
+      "name": "of the Parched",
+      "required_level": 21,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_mana_leech_from_physical_damage_permyriad",
+          "max": 590,
+          "min": 500
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "text": "[ManaLeech|Leeches] (5-5.9)% of [Physical|Physical] Damage as Mana"
+    },
+    "ManaLeechLocal3": {
+      "affix": "suffix",
+      "group": "ManaLeech",
+      "id": "ManaLeechLocal3",
+      "name": "of the Arid",
+      "required_level": 38,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_mana_leech_from_physical_damage_permyriad",
+          "max": 690,
+          "min": 600
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "text": "[ManaLeech|Leeches] (6-6.9)% of [Physical|Physical] Damage as Mana"
+    },
+    "ManaLeechLocal4": {
+      "affix": "suffix",
+      "group": "ManaLeech",
+      "id": "ManaLeechLocal4",
+      "name": "of the Drought",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_mana_leech_from_physical_damage_permyriad",
+          "max": 790,
+          "min": 700
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "text": "[ManaLeech|Leeches] (7-7.9)% of [Physical|Physical] Damage as Mana"
+    },
+    "ManaLeechLocal5": {
+      "affix": "suffix",
+      "group": "ManaLeech",
+      "id": "ManaLeechLocal5",
+      "name": "of the Desperate",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_mana_leech_from_physical_damage_permyriad",
+          "max": 890,
+          "min": 800
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ],
+      "text": "[ManaLeech|Leeches] (8-8.9)% of [Physical|Physical] Damage as Mana"
+    },
+    "ReducedLocalAttributeRequirements1": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements1",
+      "name": "of the Worthy",
+      "required_level": 24,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -15,
+          "min": -15
+        }
+      ],
+      "tags": [],
+      "text": "15% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements2": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements2",
+      "name": "of the Apt",
+      "required_level": 32,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -20,
+          "min": -20
+        }
+      ],
+      "tags": [],
+      "text": "20% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements3": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements3",
+      "name": "of the Talented",
+      "required_level": 40,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -25,
+          "min": -25
+        }
+      ],
+      "tags": [],
+      "text": "25% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements4": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements4",
+      "name": "of the Skilled",
+      "required_level": 52,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -30,
+          "min": -30
+        }
+      ],
+      "tags": [],
+      "text": "30% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements5": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements5",
+      "name": "of the Proficient",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -35,
+          "min": -35
+        }
+      ],
+      "tags": [],
+      "text": "35% reduced [Attributes|Attribute] Requirements"
+    },
+    "Strength1": {
+      "affix": "suffix",
+      "group": "Strength",
+      "id": "Strength1",
+      "name": "of the Brute",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 8,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(5-8) to [Strength|Strength]"
+    },
+    "Strength2": {
+      "affix": "suffix",
+      "group": "Strength",
+      "id": "Strength2",
+      "name": "of the Wrestler",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 12,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(9-12) to [Strength|Strength]"
+    },
+    "Strength3": {
+      "affix": "suffix",
+      "group": "Strength",
+      "id": "Strength3",
+      "name": "of the Bear",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 16,
+          "min": 13
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(13-16) to [Strength|Strength]"
+    },
+    "Strength4": {
+      "affix": "suffix",
+      "group": "Strength",
+      "id": "Strength4",
+      "name": "of the Lion",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 20,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(17-20) to [Strength|Strength]"
+    },
+    "Strength5": {
+      "affix": "suffix",
+      "group": "Strength",
+      "id": "Strength5",
+      "name": "of the Gorilla",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 24,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(21-24) to [Strength|Strength]"
+    },
+    "Strength6": {
+      "affix": "suffix",
+      "group": "Strength",
+      "id": "Strength6",
+      "name": "of the Goliath",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 27,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(25-27) to [Strength|Strength]"
+    },
+    "Strength7": {
+      "affix": "suffix",
+      "group": "Strength",
+      "id": "Strength7",
+      "name": "of the Leviathan",
+      "required_level": 66,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 30,
+          "min": 28
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(28-30) to [Strength|Strength]"
+    },
+    "Strength8": {
+      "affix": "suffix",
+      "group": "Strength",
+      "id": "Strength8",
+      "name": "of the Titan",
+      "required_level": 74,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "str_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "mace",
+          "weight": 1
+        },
+        {
+          "tag": "axe",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 33,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(31-33) to [Strength|Strength]"
+    },
+    "StunDamageIncrease1": {
+      "affix": "suffix",
+      "group": "StunDamageIncrease",
+      "id": "StunDamageIncrease1",
+      "name": "of the Pugilist",
+      "required_level": 5,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 30,
+          "min": 21
+        }
+      ],
+      "tags": [],
+      "text": "Causes (21-30)% increased [Stun|Stun] Buildup"
+    },
+    "StunDamageIncrease2": {
+      "affix": "suffix",
+      "group": "StunDamageIncrease",
+      "id": "StunDamageIncrease2",
+      "name": "of the Brawler",
+      "required_level": 20,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 40,
+          "min": 31
+        }
+      ],
+      "tags": [],
+      "text": "Causes (31-40)% increased [Stun|Stun] Buildup"
+    },
+    "StunDamageIncrease3": {
+      "affix": "suffix",
+      "group": "StunDamageIncrease",
+      "id": "StunDamageIncrease3",
+      "name": "of the Boxer",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 50,
+          "min": 41
+        }
+      ],
+      "tags": [],
+      "text": "Causes (41-50)% increased [Stun|Stun] Buildup"
+    },
+    "StunDamageIncrease4": {
+      "affix": "suffix",
+      "group": "StunDamageIncrease",
+      "id": "StunDamageIncrease4",
+      "name": "of the Combatant",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 60,
+          "min": 51
+        }
+      ],
+      "tags": [],
+      "text": "Causes (51-60)% increased [Stun|Stun] Buildup"
+    },
+    "StunDamageIncrease5": {
+      "affix": "suffix",
+      "group": "StunDamageIncrease",
+      "id": "StunDamageIncrease5",
+      "name": "of the Gladiator",
+      "required_level": 58,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 70,
+          "min": 61
+        }
+      ],
+      "tags": [],
+      "text": "Causes (61-70)% increased [Stun|Stun] Buildup"
+    },
+    "StunDamageIncrease6": {
+      "affix": "suffix",
+      "group": "StunDamageIncrease",
+      "id": "StunDamageIncrease6",
+      "name": "of the Champion",
+      "required_level": 74,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_hit_damage_stun_multiplier_+%",
+          "max": 80,
+          "min": 71
+        }
+      ],
+      "tags": [],
+      "text": "Causes (71-80)% increased [Stun|Stun] Buildup"
+    },
+    "StunDuration1": {
+      "affix": "suffix",
+      "group": "StunDurationIncreasePercent",
+      "id": "StunDuration1",
+      "name": "of Impact",
+      "required_level": 5,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_base_stun_duration_+%",
+          "max": 13,
+          "min": 11
+        }
+      ],
+      "tags": [],
+      "text": "(11-13)% increased [Stun|Stun] Duration"
+    },
+    "StunDuration2": {
+      "affix": "suffix",
+      "group": "StunDurationIncreasePercent",
+      "id": "StunDuration2",
+      "name": "of Dazing",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_base_stun_duration_+%",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [],
+      "text": "(14-16)% increased [Stun|Stun] Duration"
+    },
+    "StunDuration3": {
+      "affix": "suffix",
+      "group": "StunDurationIncreasePercent",
+      "id": "StunDuration3",
+      "name": "of Stunning",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_base_stun_duration_+%",
+          "max": 19,
+          "min": 17
+        }
+      ],
+      "tags": [],
+      "text": "(17-19)% increased [Stun|Stun] Duration"
+    },
+    "StunDuration4": {
+      "affix": "suffix",
+      "group": "StunDurationIncreasePercent",
+      "id": "StunDuration4",
+      "name": "of Slamming",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_base_stun_duration_+%",
+          "max": 22,
+          "min": 20
+        }
+      ],
+      "tags": [],
+      "text": "(20-22)% increased [Stun|Stun] Duration"
+    },
+    "StunDuration5": {
+      "affix": "suffix",
+      "group": "StunDurationIncreasePercent",
+      "id": "StunDuration5",
+      "name": "of Staggering",
+      "required_level": 58,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_base_stun_duration_+%",
+          "max": 26,
+          "min": 23
+        }
+      ],
+      "tags": [],
+      "text": "(23-26)% increased [Stun|Stun] Duration"
+    },
+    "StunDuration6": {
+      "affix": "suffix",
+      "group": "StunDurationIncreasePercent",
+      "id": "StunDuration6",
+      "name": "of the Concussion",
+      "required_level": 71,
+      "spawn_weights": [
+        {
+          "tag": "ranged",
+          "weight": 0
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_base_stun_duration_+%",
+          "max": 30,
+          "min": 27
+        }
+      ],
+      "tags": [],
+      "text": "(27-30)% increased [Stun|Stun] Duration"
+    },
+    "WeaponElementalDamageOnTwohandWeapon1": {
+      "affix": "prefix",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "id": "WeaponElementalDamageOnTwohandWeapon1",
+      "name": "Catalysing",
+      "required_level": 4,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 47,
+          "min": 34
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "text": "(34-47)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"
+    },
+    "WeaponElementalDamageOnTwohandWeapon2____": {
+      "affix": "prefix",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "id": "WeaponElementalDamageOnTwohandWeapon2____",
+      "name": "Infusing",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 71,
+          "min": 48
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "text": "(48-71)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"
+    },
+    "WeaponElementalDamageOnTwohandWeapon3": {
+      "affix": "prefix",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "id": "WeaponElementalDamageOnTwohandWeapon3",
+      "name": "Empowering",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 85,
+          "min": 72
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "text": "(72-85)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"
+    },
+    "WeaponElementalDamageOnTwohandWeapon4": {
+      "affix": "prefix",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "id": "WeaponElementalDamageOnTwohandWeapon4",
+      "name": "Unleashed",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 99,
+          "min": 86
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "text": "(86-99)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"
+    },
+    "WeaponElementalDamageOnTwohandWeapon5": {
+      "affix": "prefix",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "id": "WeaponElementalDamageOnTwohandWeapon5",
+      "name": "Overpowering",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 119,
+          "min": 100
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "text": "(100-119)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"
+    },
+    "WeaponElementalDamageOnTwohandWeapon6": {
+      "affix": "prefix",
+      "group": "IncreasedWeaponElementalDamagePercent",
+      "id": "WeaponElementalDamageOnTwohandWeapon6",
+      "name": "Devastating",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "bow",
+          "weight": 0
+        },
+        {
+          "tag": "two_hand_weapon",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "elemental_damage_with_attack_skills_+%",
+          "max": 139,
+          "min": 120
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "has_attack_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning"
+      ],
+      "text": "(120-139)% increased [ElementalDamage|Elemental] Damage with [Attack|Attacks]"
+    }
+  }
+}

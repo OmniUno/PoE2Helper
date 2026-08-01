@@ -1,0 +1,649 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1",
+      "implicits": [],
+      "name": "Splintered Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 9,
+        "physical_damage_min": 6,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail10": {
+      "drop_level": 47,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail10",
+      "implicits": [
+        "FlailImplicitColdDamage1"
+      ],
+      "name": "Icicle Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 55,
+        "physical_damage_min": 24,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 27,
+        "level": 47,
+        "strength": 66
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail11",
+      "implicits": [],
+      "name": "Tearing Flail",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1250,
+        "physical_damage_max": 56,
+        "physical_damage_min": 27,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 29,
+        "level": 52,
+        "strength": 72
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail12": {
+      "drop_level": 58,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail12",
+      "implicits": [],
+      "name": "Great Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 58,
+        "physical_damage_min": 35,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 32,
+        "level": 58,
+        "strength": 80
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail13",
+      "implicits": [],
+      "name": "Abyssal Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 66,
+        "physical_damage_min": 36,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 65,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1Endgame",
+      "implicits": [],
+      "name": "[DNT] Slivered Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 68,
+        "physical_damage_min": 37,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 67,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2",
+      "implicits": [],
+      "name": "Chain Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 14,
+        "physical_damage_min": 8,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 12
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2Endgame",
+      "implicits": [],
+      "name": "[DNT] Shackled Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 72,
+        "physical_damage_min": 39,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 72,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3",
+      "implicits": [],
+      "name": "Holy Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 17,
+        "physical_damage_min": 10,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 9,
+        "level": 11,
+        "strength": 18
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3Endgame",
+      "implicits": [],
+      "name": "[DNT] Righteous Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 76,
+        "physical_damage_min": 41,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 77,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail4",
+      "implicits": [],
+      "name": "Iron Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 23,
+        "physical_damage_min": 14,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 12,
+        "level": 16,
+        "strength": 25
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail4Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail4Endgame",
+      "implicits": [],
+      "name": "[DNT] Ferric Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 76,
+        "physical_damage_min": 41,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 78,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail5": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail5",
+      "implicits": [
+        "FlailImplicitRollCritTwice1"
+      ],
+      "name": "Twin Flail",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 18,
+        "physical_damage_min": 8,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 14,
+        "level": 20,
+        "strength": 30
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail5Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail5Endgame",
+      "implicits": [],
+      "name": "[DNT] Twofold Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 76,
+        "physical_damage_min": 41,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 79,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail6": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail6",
+      "implicits": [],
+      "name": "Slender Flail",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 800,
+        "physical_damage_max": 32,
+        "physical_damage_min": 19,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 26,
+        "strength": 38
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail6Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail6Endgame",
+      "implicits": [],
+      "name": "[DNT] Winding Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 76,
+        "physical_damage_min": 41,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 77,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail7",
+      "implicits": [
+        "FlailImplicitIgnoreBlock1"
+      ],
+      "name": "Stone Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 38,
+        "physical_damage_min": 23,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 20,
+        "level": 33,
+        "strength": 47
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail7Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail7Endgame",
+      "implicits": [],
+      "name": "[DNT] Boulder Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 74,
+        "physical_damage_min": 40,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 75,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail8": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail8",
+      "implicits": [],
+      "name": "Ring Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 44,
+        "physical_damage_min": 23,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail8Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail8Endgame",
+      "implicits": [],
+      "name": "[DNT] Banded Flail",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 76,
+        "physical_damage_min": 41,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 78,
+        "strength": 89
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail9",
+      "implicits": [],
+      "name": "Guarded Flail",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 57,
+        "physical_damage_min": 31,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 26,
+        "level": 45,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "flail",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Flails"
+}

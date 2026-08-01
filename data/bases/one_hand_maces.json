@@ -1,0 +1,1388 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace1",
+      "implicits": [],
+      "name": "Wooden Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 10,
+        "physical_damage_min": 6,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10": {
+      "drop_level": 49,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10",
+      "implicits": [
+        "MaceImplicitAlwaysHit1"
+      ],
+      "name": "Jade Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 51,
+        "physical_damage_min": 31,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 49,
+        "strength": 87
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "karui_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace10Endgame",
+      "implicits": [
+        "MaceImplicitAlwaysHit1"
+      ],
+      "name": "Akoyan Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 46,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 163
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "karui_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace11",
+      "implicits": [],
+      "name": "Lumen Mace",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 60,
+        "physical_damage_min": 36,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 92
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace12",
+      "implicits": [],
+      "name": "Execratus Hammer",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 60,
+        "physical_damage_min": 40,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 97
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13",
+      "implicits": [],
+      "name": "Torment Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 73,
+        "physical_damage_min": 44,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique1",
+      "implicits": [
+        "OlrovasaraVerisiumImplicitLightningToCold1",
+        "OlrovasaraVerisiumWeaponImplicitDamageIsCold1"
+      ],
+      "name": "Runemastered Torment Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 209,
+        "physical_damage_min": 44,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique2",
+      "implicits": [
+        "OlrovasaraVerisiumImplicitDamageAsExtraLightningPerRunicWard1"
+      ],
+      "name": "Runemastered Torment Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 73,
+        "physical_damage_min": 44,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique3",
+      "implicits": [
+        "OlrovasaraVerisiumImplicitWeaponRange1"
+      ],
+      "name": "Runemastered Torment Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 73,
+        "physical_damage_min": 44,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique4": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique4",
+      "implicits": [
+        "MjolnerVerisiumImplicitLightningDamage1",
+        "MjolnerVerisiumImplicitLocalLightningConvert1"
+      ],
+      "name": "Runemastered Torment Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 403,
+        "physical_damage_min": 85,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique5": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique5",
+      "implicits": [
+        "MjolnerVerisiumImplicitLightningChain1"
+      ],
+      "name": "Runemastered Torment Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 73,
+        "physical_damage_min": 44,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique6": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace13VerisiumUnique6",
+      "implicits": [],
+      "name": "Runemastered Torment Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 91,
+        "physical_damage_min": 54,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 124
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14": {
+      "drop_level": 47,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14",
+      "implicits": [
+        "MaceImplicitHasXSockets"
+      ],
+      "name": "Kalguuran Forgehammer",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 55,
+        "physical_damage_min": 33,
+        "range": 13
+      },
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium1",
+      "implicits": [
+        "MaceImplicitHasXSockets"
+      ],
+      "name": "Runeforged Kalguuran Forgehammer",
+      "properties": {
+        "attack_time": 571,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 99,
+        "physical_damage_min": 59,
+        "range": 13
+      },
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium2",
+      "implicits": [
+        "MaceImplicitHasXSockets"
+      ],
+      "name": "Runeforged Kalguuran Forgehammer",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 163,
+        "physical_damage_min": 98,
+        "range": 13
+      },
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium3",
+      "implicits": [
+        "MaceImplicitHasXSockets"
+      ],
+      "name": "Runeforged Kalguuran Forgehammer",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 99,
+        "physical_damage_min": 59,
+        "range": 13
+      },
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium4": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace14Verisium4",
+      "implicits": [
+        "MaceImplicitHasXSockets",
+        "MaceImplicitWardUnique1"
+      ],
+      "name": "Runeforged Kalguuran Forgehammer",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 99,
+        "physical_damage_min": 59,
+        "range": 13
+      },
+      "requirements": {},
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2",
+      "implicits": [
+        "MaceImplicitFireDamage1"
+      ],
+      "name": "Smithing Hammer",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 18,
+        "physical_damage_min": 11,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 4,
+        "strength": 11
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2Cruel",
+      "implicits": [
+        "MaceImplicitFireDamage1"
+      ],
+      "name": "Calescent Hammer",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 74,
+        "physical_damage_min": 44,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 80
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace2Endgame",
+      "implicits": [
+        "MaceImplicitFireDamage1"
+      ],
+      "name": "Molten Hammer",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 118,
+        "physical_damage_min": 71,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 163
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3",
+      "implicits": [],
+      "name": "Slim Mace",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 17,
+        "physical_damage_min": 11,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 10,
+        "strength": 21
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Cruel",
+      "implicits": [],
+      "name": "Flared Mace",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 50,
+        "physical_damage_min": 33,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 86
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace3Endgame",
+      "implicits": [],
+      "name": "Flanged Mace",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 67,
+        "physical_damage_min": 45,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 134
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace4",
+      "implicits": [],
+      "name": "Spiked Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 24,
+        "physical_damage_min": 15,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 31
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5",
+      "implicits": [
+        "MaceImplicitCriticalMultiplier1"
+      ],
+      "name": "Warpick",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 24,
+        "physical_damage_min": 18,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 22,
+        "strength": 41
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Cruel",
+      "implicits": [
+        "MaceImplicitCriticalMultiplier1"
+      ],
+      "name": "Battle Pick",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 47,
+        "physical_damage_min": 35,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 91
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace5Endgame",
+      "implicits": [
+        "MaceImplicitCriticalMultiplier1"
+      ],
+      "name": "Strife Pick",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 66,
+        "physical_damage_min": 49,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 163
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6",
+      "implicits": [],
+      "name": "Plated Mace",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 38,
+        "physical_damage_min": 18,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 48
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Cruel",
+      "implicits": [],
+      "name": "Marching Mace",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 69,
+        "physical_damage_min": 33,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 96
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6CruelVerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6CruelVerisiumUnique1",
+      "implicits": [],
+      "name": "Runeforged Marching Mace",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 750,
+        "physical_damage_max": 96,
+        "physical_damage_min": 46,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace6Endgame",
+      "implicits": [],
+      "name": "Crown Mace",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 89,
+        "physical_damage_min": 43,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 149
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7",
+      "implicits": [],
+      "name": "Brigand Mace",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 38,
+        "physical_damage_min": 28,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 60
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Cruel",
+      "implicits": [],
+      "name": "Bandit Mace",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 61,
+        "physical_damage_min": 45,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 104
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace7Endgame",
+      "implicits": [],
+      "name": "Marauding Mace",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 84,
+        "physical_damage_min": 51,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 163
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8",
+      "implicits": [
+        "MaceImplicitLocalDazeBuildup1"
+      ],
+      "name": "Construct Hammer",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 38,
+        "physical_damage_min": 31,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 36,
+        "strength": 65
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Cruel": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Cruel",
+      "implicits": [
+        "MaceImplicitLocalDazeBuildup1"
+      ],
+      "name": "Structured Hammer",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 60,
+        "physical_damage_min": 49,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 109
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace8Endgame",
+      "implicits": [
+        "MaceImplicitLocalDazeBuildup1"
+      ],
+      "name": "Fortified Hammer",
+      "properties": {
+        "attack_time": 714,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 73,
+        "physical_damage_min": 60,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 163
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMace9",
+      "implicits": [],
+      "name": "Morning Star",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 650,
+        "physical_damage_max": 49,
+        "physical_damage_min": 33,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 80
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "karui_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium1a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium1a",
+      "implicits": [
+        "BrynhandsMarkVerisiumImplicitAreaOfEffect"
+      ],
+      "name": "Runeforged Wooden Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 138,
+        "physical_damage_min": 83,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 68
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium1b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium1b",
+      "implicits": [
+        "BrynhandsMarkVerisiumImplicitAreaOfEffect"
+      ],
+      "name": "Runemastered Wooden Club",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 220,
+        "physical_damage_min": 132,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 97
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium3": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium3",
+      "implicits": [
+        "FrostBreathVerisiumImplicitLocalColdConvert1"
+      ],
+      "name": "Runeforged Slim Mace",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 145,
+        "physical_damage_min": 96,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 68
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium4": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium4",
+      "implicits": [],
+      "name": "Runeforged Spiked Club",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 93,
+        "physical_damage_min": 56,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 72
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium5": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium5",
+      "implicits": [
+        "SculptedSufferingVerisiumImplicitArmourBreakEffect1"
+      ],
+      "name": "Runeforged Warpick",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 102,
+        "physical_damage_min": 75,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 68
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium9": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/FourOneHandMaceVerisium9",
+      "implicits": [
+        "BrutusLeadSprinklerVerisiumImplicitLocalFireConvert1"
+      ],
+      "name": "Runeforged Morning Star",
+      "properties": {
+        "attack_time": 690,
+        "critical_strike_chance": 650,
+        "physical_damage_max": 134,
+        "physical_damage_min": 90,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "karui_basetype",
+        "mace",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "One Hand Maces"
+}

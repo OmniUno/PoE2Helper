@@ -1,0 +1,1385 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace1",
+      "implicits": [],
+      "name": "Felled Greatclub",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 18,
+        "physical_damage_min": 13,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10",
+      "implicits": [
+        "MaceImplicitWarcryExert1"
+      ],
+      "name": "Totemic Greatclub",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 105,
+        "physical_damage_min": 77,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace10Endgame",
+      "implicits": [
+        "MaceImplicitWarcryExert1"
+      ],
+      "name": "Tawhoan Greatclub",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 153,
+        "physical_damage_min": 113,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace11",
+      "implicits": [],
+      "name": "Greatmace",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 124,
+        "physical_damage_min": 74,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 92
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace12",
+      "implicits": [],
+      "name": "Precise Greathammer",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 118,
+        "physical_damage_min": 87,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 96
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace13",
+      "implicits": [],
+      "name": "Giant Maul",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 144,
+        "physical_damage_min": 96,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2",
+      "implicits": [
+        "MaceImplicitStunDamageIncrease1"
+      ],
+      "name": "Oak Greathammer",
+      "properties": {
+        "attack_time": 1000,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 30,
+        "physical_damage_min": 16,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 4,
+        "strength": 11
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2Cruel",
+      "implicits": [
+        "MaceImplicitStunDamageIncrease1"
+      ],
+      "name": "Snakewood Greathammer",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 115,
+        "physical_damage_min": 62,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 80
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace2Endgame",
+      "implicits": [
+        "MaceImplicitStunDamageIncrease2"
+      ],
+      "name": "Ironwood Greathammer",
+      "properties": {
+        "attack_time": 1000,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 196,
+        "physical_damage_min": 105,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3",
+      "implicits": [
+        "MaceImplicitLocalCrushOnHit1"
+      ],
+      "name": "Forge Maul",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 35,
+        "physical_damage_min": 26,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 23
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Cruel",
+      "implicits": [
+        "MaceImplicitLocalCrushOnHit1"
+      ],
+      "name": "Blacksmith Maul",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 102,
+        "physical_damage_min": 75,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 86
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace3Endgame",
+      "implicits": [
+        "MaceImplicitLocalCrushOnHit1"
+      ],
+      "name": "Anvil Maul",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 136,
+        "physical_damage_min": 101,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 134
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace4",
+      "implicits": [],
+      "name": "Studded Greatclub",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 48,
+        "physical_damage_min": 32,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 31
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5",
+      "implicits": [
+        "MaceImplicitSplashDamage1"
+      ],
+      "name": "Cultist Greathammer",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 49,
+        "physical_damage_min": 36,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 22,
+        "strength": 41
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Cruel",
+      "implicits": [
+        "MaceImplicitSplashDamage1"
+      ],
+      "name": "Zealot Greathammer",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 95,
+        "physical_damage_min": 70,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace5Endgame",
+      "implicits": [
+        "MaceImplicitSplashDamage1"
+      ],
+      "name": "Fanatic Greathammer",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 137,
+        "physical_damage_min": 101,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6",
+      "implicits": [],
+      "name": "Temple Maul",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 72,
+        "physical_damage_min": 35,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 52
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Cruel",
+      "implicits": [],
+      "name": "Solemn Maul",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 123,
+        "physical_damage_min": 59,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 96
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace6Endgame",
+      "implicits": [],
+      "name": "Sacred Maul",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 158,
+        "physical_damage_min": 76,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 149
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7",
+      "implicits": [],
+      "name": "Leaden Greathammer",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 78,
+        "physical_damage_min": 58,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 60
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Cruel",
+      "implicits": [],
+      "name": "Heavy Greathammer",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 127,
+        "physical_damage_min": 94,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 104
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace7Endgame",
+      "implicits": [],
+      "name": "Massive Greathammer",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 161,
+        "physical_damage_min": 119,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8",
+      "implicits": [
+        "MaceImplicitEnemiesExplodeOnCrit1"
+      ],
+      "name": "Crumbling Maul",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 800,
+        "physical_damage_max": 75,
+        "physical_damage_min": 62,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 68
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Cruel": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Cruel",
+      "implicits": [
+        "MaceImplicitEnemiesExplodeOnCrit1"
+      ],
+      "name": "Disintegrating Maul",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 800,
+        "physical_damage_max": 112,
+        "physical_damage_min": 92,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 109
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace8Endgame",
+      "implicits": [
+        "MaceImplicitEnemiesExplodeOnCrit1"
+      ],
+      "name": "Ruination Maul",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 800,
+        "physical_damage_max": 127,
+        "physical_damage_min": 104,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMace9",
+      "implicits": [],
+      "name": "Pointed Maul",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 650,
+        "physical_damage_max": 102,
+        "physical_damage_min": 68,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 80
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1",
+      "implicits": [],
+      "name": "Aberrant Sledge",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 154,
+        "physical_damage_min": 74,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique1": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Aberrant Sledge",
+      "properties": {
+        "attack_time": 1000,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 315,
+        "physical_damage_min": 151,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique2": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique2",
+      "implicits": [
+        "TwistedEmpyreanVerisiumImplicitAdditionalFissures1"
+      ],
+      "name": "Runemastered Aberrant Sledge",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 154,
+        "physical_damage_min": 74,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique3": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique3",
+      "implicits": [
+        "TwistedEmpyreanVerisiumImplicitFreezeBuildup1"
+      ],
+      "name": "Runemastered Aberrant Sledge",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 154,
+        "physical_damage_min": 74,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique4": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceUnique1VerisiumUnique4",
+      "implicits": [
+        "TwistedEmpyreanVerisiumImplicitLocalColdConvert1"
+      ],
+      "name": "Runemastered Aberrant Sledge",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 308,
+        "physical_damage_min": 148,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 163
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1a",
+      "implicits": [],
+      "name": "Runeforged Felled Greatclub",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 197,
+        "physical_damage_min": 146,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 68
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium1b",
+      "implicits": [],
+      "name": "Runemastered Felled Greatclub",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 293,
+        "physical_damage_min": 217,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 97
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2a",
+      "implicits": [
+        "MaceImplicitStunDamageIncrease1"
+      ],
+      "name": "Runeforged Oak Greathammer",
+      "properties": {
+        "attack_time": 1000,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 135,
+        "physical_damage_min": 73,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 68
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium2b",
+      "implicits": [
+        "MaceImplicitStunDamageIncrease1"
+      ],
+      "name": "Runemastered Oak Greathammer",
+      "properties": {
+        "attack_time": 1000,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 207,
+        "physical_damage_min": 111,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 97
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium3": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium3",
+      "implicits": [
+        "MaceImplicitLocalCrushOnHit1"
+      ],
+      "name": "Runeforged Forge Maul",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 1000,
+        "physical_damage_max": 199,
+        "physical_damage_min": 147,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 72
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4a",
+      "implicits": [
+        "BrainRattlerVerisiumImplicitLightningConvert1"
+      ],
+      "name": "Runeforged Studded Greatclub",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 249,
+        "physical_damage_min": 94,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 68
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium4b",
+      "implicits": [
+        "BrainRattlerVerisiumImplicitLightningConvert1"
+      ],
+      "name": "Runemastered Studded Greatclub",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 561,
+        "physical_damage_min": 62,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 97
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium5": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium5",
+      "implicits": [
+        "MaceImplicitSplashDamage1",
+        "EmptyRoarVerisiumBleedDuration1"
+      ],
+      "name": "Runeforged Cultist Greathammer",
+      "properties": {
+        "attack_time": 952,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 194,
+        "physical_damage_min": 144,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 72
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium6": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium6",
+      "implicits": [],
+      "name": "Runeforged Temple Maul",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 134,
+        "physical_damage_min": 64,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 40,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 76
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium7": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium7",
+      "implicits": [],
+      "name": "Runeforged Leaden Greathammer",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 179,
+        "physical_damage_min": 132,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 55,
+        "strength": 60
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium8": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium8",
+      "implicits": [
+        "MaceImplicitEnemiesExplodeOnCrit1"
+      ],
+      "name": "Runeforged Crumbling Maul",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 800,
+        "physical_damage_max": 128,
+        "physical_damage_min": 105,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 97
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium9": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/FourTwoHandMaceVerisium9",
+      "implicits": [
+        "MaceImplicitSplashDamage1"
+      ],
+      "name": "Runeforged Pointed Maul",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 650,
+        "physical_damage_max": 188,
+        "physical_damage_min": 125,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 114
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "karui_basetype",
+        "runeforged",
+        "mace",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Two Hand Maces"
+}

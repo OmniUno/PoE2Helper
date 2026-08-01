@@ -1,0 +1,741 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+      "implicits": [],
+      "name": "Shortsword",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 9,
+        "physical_damage_min": 6,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword10": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword10",
+      "implicits": [],
+      "name": "Runic Shortsword",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 55,
+        "physical_damage_min": 26,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 49,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 49
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+      "implicits": [],
+      "name": "Messer",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 56,
+        "physical_damage_min": 30,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 51
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+      "implicits": [],
+      "name": "Commander Sword",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 60,
+        "physical_damage_min": 36,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 53,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 53
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+      "implicits": [],
+      "name": "Dark Blade",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 65,
+        "physical_damage_min": 43,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Endgame",
+      "implicits": [],
+      "name": "[DNT] Halfsword",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 67,
+        "physical_damage_min": 45,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+      "implicits": [],
+      "name": "Broadsword",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 13,
+        "physical_damage_min": 8,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 9,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 9
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2Endgame",
+      "implicits": [],
+      "name": "[DNT] Flat Blade",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 71,
+        "physical_damage_min": 48,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3",
+      "implicits": [],
+      "name": "Vampiric Blade",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 20,
+        "physical_damage_min": 11,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 14
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3Endgame",
+      "implicits": [],
+      "name": "[DNT] Siphoning Sword",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 51,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+      "implicits": [],
+      "name": "Scimitar",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 23,
+        "physical_damage_min": 14,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 19,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 19
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+      "implicits": [],
+      "name": "[DNT] Rider Blade",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 51,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5": {
+      "drop_level": 21,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5",
+      "implicits": [],
+      "name": "Charred Shortsword",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 34,
+        "physical_damage_min": 19,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 23,
+        "intelligence": 0,
+        "level": 21,
+        "strength": 23
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5Endgame",
+      "implicits": [],
+      "name": "[DNT] Molten Blade",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 51,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+      "implicits": [],
+      "name": "Sickle Sword",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 38,
+        "physical_damage_min": 18,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 29,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 29
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6Endgame",
+      "implicits": [],
+      "name": "[DNT] Reaper Sword",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 51,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+      "implicits": [],
+      "name": "Falchion",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 37,
+        "physical_damage_min": 27,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 34
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+      "implicits": [],
+      "name": "[DNT] Carved Blade",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 74,
+        "physical_damage_min": 49,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+      "implicits": [],
+      "name": "Treasured Blade",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 45,
+        "physical_damage_min": 27,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 40,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 40
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "vaal_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8Endgame",
+      "implicits": [],
+      "name": "[DNT] Coveted Blade",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 76,
+        "physical_damage_min": 51,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9",
+      "implicits": [],
+      "name": "Cutlass",
+      "properties": {
+        "attack_time": 667,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 49,
+        "physical_damage_min": 33,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 45
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordDemigod": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordDemigod",
+      "implicits": [],
+      "name": "Golden Blade",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 9,
+        "physical_damage_min": 6,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/StormBladeOneHand": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/StormBladeOneHand",
+      "implicits": [
+        "StormBladeImplicitLocalLightningDamage_1"
+      ],
+      "name": "Energy Blade",
+      "properties": {
+        "attack_time": 588,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 0,
+        "physical_damage_min": 0,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "not_for_sale",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/items/Weapons/OneHandWeapons/OneHandSwords/OneHandSwordDemigods1": {
+      "drop_level": 1,
+      "id": "Metadata/items/Weapons/OneHandWeapons/OneHandSwords/OneHandSwordDemigods1",
+      "implicits": [
+        "AllAttributesImplicitDemigodOneHandSword1"
+      ],
+      "name": "Golden Blade",
+      "properties": {
+        "attack_time": 909,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 28,
+        "physical_damage_min": 3,
+        "range": 13
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "not_for_sale",
+        "demigods",
+        "sword",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "One Hand Swords"
+}

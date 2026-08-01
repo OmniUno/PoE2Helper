@@ -1,0 +1,5138 @@
+{
+  "item_class": "Quivers",
+  "mods": {
+    "AddedColdDamage1": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage1",
+      "name": "Frosted",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 3,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds 1 to (2-3) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedColdDamage2": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage2",
+      "name": "Chilled",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 4,
+          "min": 3
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 8,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (3-4) to (5-8) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedColdDamage3": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage3",
+      "name": "Icy",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 6,
+          "min": 5
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 11,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (5-6) to (9-11) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedColdDamage4": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage4",
+      "name": "Frigid",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 8,
+          "min": 7
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 14,
+          "min": 12
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (7-8) to (12-14) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedColdDamage5": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage5",
+      "name": "Freezing",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 10,
+          "min": 9
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 17,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (9-10) to (15-17) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedColdDamage6": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage6",
+      "name": "Frozen",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 13,
+          "min": 11
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 21,
+          "min": 18
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (11-13) to (18-21) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedColdDamage7": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage7",
+      "name": "Glaciated",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 15,
+          "min": 14
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 24,
+          "min": 22
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (14-15) to (22-24) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedColdDamage8": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage8",
+      "name": "Polar",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 20,
+          "min": 16
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 31,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (16-20) to (25-31) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedColdDamage9": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "AddedColdDamage9",
+      "name": "Entombing",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_cold_damage",
+          "max": 24,
+          "min": 21
+        },
+        {
+          "id": "attack_maximum_added_cold_damage",
+          "max": 37,
+          "min": 32
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ],
+      "text": "Adds (21-24) to (32-37) [Cold] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage1": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage1",
+      "name": "Heated",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 2,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 3,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (1-2) to 3 [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage2": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage2",
+      "name": "Smouldering",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 5,
+          "min": 3
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 9,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (3-5) to (6-9) [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage3": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage3",
+      "name": "Smoking",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 8,
+          "min": 6
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 13,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (6-8) to (10-13) [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage4": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage4",
+      "name": "Burning",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 11,
+          "min": 9
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 17,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (9-11) to (14-17) [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage5": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage5",
+      "name": "Flaming",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 13,
+          "min": 12
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 20,
+          "min": 18
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (12-13) to (18-20) [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage6": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage6",
+      "name": "Scorching",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 16,
+          "min": 11
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 26,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (11-16) to (21-26) [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage7": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage7",
+      "name": "Incinerating",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 19,
+          "min": 13
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 32,
+          "min": 27
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (13-19) to (27-32) [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage8": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage8",
+      "name": "Blasting",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 24,
+          "min": 20
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 36,
+          "min": 33
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (20-24) to (33-36) [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedFireDamage9": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "AddedFireDamage9",
+      "name": "Cremating",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_fire_damage",
+          "max": 29,
+          "min": 25
+        },
+        {
+          "id": "attack_maximum_added_fire_damage",
+          "max": 45,
+          "min": 37
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ],
+      "text": "Adds (25-29) to (37-45) [Fire] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage1": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage1",
+      "name": "Humming",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds 1 to (4-6) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage2": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage2",
+      "name": "Buzzing",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds 1 to (10-15) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage3": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage3",
+      "name": "Snapping",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 22,
+          "min": 16
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds 1 to (16-22) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage4": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage4",
+      "name": "Crackling",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 27,
+          "min": 23
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds 1 to (23-27) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage5": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage5",
+      "name": "Sparking",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 1,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 32,
+          "min": 28
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds 1 to (28-32) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage6": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage6",
+      "name": "Arcing",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 2,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 40,
+          "min": 33
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-2) to (33-40) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage7": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage7",
+      "name": "Shocking",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 2,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 47,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-2) to (41-47) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage8": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage8",
+      "name": "Discharging",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 3,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 59,
+          "min": 48
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-3) to (48-59) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedLightningDamage9": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "AddedLightningDamage9",
+      "name": "Electrocuting",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_lightning_damage",
+          "max": 4,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_lightning_damage",
+          "max": 71,
+          "min": 60
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ],
+      "text": "Adds (1-4) to (60-71) [Lightning] damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage1": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage1",
+      "name": "Glinting",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 2,
+          "min": 1
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 3,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (1-2) to 3 [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage2": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage2",
+      "name": "Burnished",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 3,
+          "min": 2
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (2-3) to (4-6) [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage3": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage3",
+      "name": "Polished",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 4,
+          "min": 2
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 8,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (2-4) to (5-8) [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage4": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage4",
+      "name": "Honed",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 6,
+          "min": 4
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 11,
+          "min": 8
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (4-6) to (8-11) [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage5": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage5",
+      "name": "Gleaming",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 7,
+          "min": 5
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 13,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (5-7) to (9-13) [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage6": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage6",
+      "name": "Annealed",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 10,
+          "min": 6
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 17,
+          "min": 12
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (6-10) to (12-17) [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage7": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage7",
+      "name": "Razor-sharp",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 11,
+          "min": 7
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 20,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (7-11) to (14-20) [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage8": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage8",
+      "name": "Tempered",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 15,
+          "min": 10
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 26,
+          "min": 18
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (10-15) to (18-26) [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AddedPhysicalDamage9": {
+      "affix": "prefix",
+      "group": "PhysicalDamage",
+      "id": "AddedPhysicalDamage9",
+      "name": "Flaring",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_minimum_added_physical_damage",
+          "max": 19,
+          "min": 12
+        },
+        {
+          "id": "attack_maximum_added_physical_damage",
+          "max": 32,
+          "min": 22
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ],
+      "text": "Adds (12-19) to (22-32) [Physical|Physical] Damage to [Attack|Attacks]"
+    },
+    "AdditionalArrowChanceQuiver1": {
+      "affix": "suffix",
+      "group": "AdditionalArrows",
+      "id": "AdditionalArrowChanceQuiver1",
+      "name": "of Surplus",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks",
+          "max": 40,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(25-40)% [SurpassChance|Surpassing] chance to fire an additional Arrow"
+    },
+    "AdditionalArrowChanceQuiver2": {
+      "affix": "suffix",
+      "group": "AdditionalArrows",
+      "id": "AdditionalArrowChanceQuiver2",
+      "name": "of Splintering",
+      "required_level": 80,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chance_to_fire_1_additional_projectile_%_with_rollover_with_bow_attacks",
+          "max": 60,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(41-60)% [SurpassChance|Surpassing] chance to fire an additional Arrow"
+    },
+    "ArrowPierceChance1": {
+      "affix": "suffix",
+      "group": "ChanceToPierce",
+      "id": "ArrowPierceChance1",
+      "name": "of Piercing",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chance_to_pierce_%",
+          "max": 14,
+          "min": 12
+        }
+      ],
+      "tags": [],
+      "text": "(12-14)% chance to [Pierce|Pierce] an Enemy"
+    },
+    "ArrowPierceChance2": {
+      "affix": "suffix",
+      "group": "ChanceToPierce",
+      "id": "ArrowPierceChance2",
+      "name": "of Drilling",
+      "required_level": 26,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chance_to_pierce_%",
+          "max": 17,
+          "min": 15
+        }
+      ],
+      "tags": [],
+      "text": "(15-17)% chance to [Pierce|Pierce] an Enemy"
+    },
+    "ArrowPierceChance3": {
+      "affix": "suffix",
+      "group": "ChanceToPierce",
+      "id": "ArrowPierceChance3",
+      "name": "of Puncturing",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chance_to_pierce_%",
+          "max": 20,
+          "min": 18
+        }
+      ],
+      "tags": [],
+      "text": "(18-20)% chance to [Pierce|Pierce] an Enemy"
+    },
+    "ArrowPierceChance4": {
+      "affix": "suffix",
+      "group": "ChanceToPierce",
+      "id": "ArrowPierceChance4",
+      "name": "of Skewering",
+      "required_level": 61,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chance_to_pierce_%",
+          "max": 23,
+          "min": 21
+        }
+      ],
+      "tags": [],
+      "text": "(21-23)% chance to [Pierce|Pierce] an Enemy"
+    },
+    "ArrowPierceChance5": {
+      "affix": "suffix",
+      "group": "ChanceToPierce",
+      "id": "ArrowPierceChance5",
+      "name": "of Penetrating",
+      "required_level": 77,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chance_to_pierce_%",
+          "max": 26,
+          "min": 24
+        }
+      ],
+      "tags": [],
+      "text": "(24-26)% chance to [Pierce|Pierce] an Enemy"
+    },
+    "AttackCriticalStrikeChance1": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "AttackCriticalStrikeChance1",
+      "name": "of Menace",
+      "required_level": 5,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "max": 14,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "(10-14)% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"
+    },
+    "AttackCriticalStrikeChance2": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "AttackCriticalStrikeChance2",
+      "name": "of Havoc",
+      "required_level": 20,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "max": 19,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "(15-19)% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"
+    },
+    "AttackCriticalStrikeChance3": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "AttackCriticalStrikeChance3",
+      "name": "of Disaster",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "max": 24,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "(20-24)% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"
+    },
+    "AttackCriticalStrikeChance4": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "AttackCriticalStrikeChance4",
+      "name": "of Calamity",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "max": 29,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "(25-29)% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"
+    },
+    "AttackCriticalStrikeChance5": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "AttackCriticalStrikeChance5",
+      "name": "of Ruin",
+      "required_level": 58,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "max": 34,
+          "min": 30
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "(30-34)% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"
+    },
+    "AttackCriticalStrikeChance6": {
+      "affix": "suffix",
+      "group": "CriticalStrikeChanceIncrease",
+      "id": "AttackCriticalStrikeChance6",
+      "name": "of Unmaking",
+      "required_level": 72,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_chance_+%",
+          "max": 38,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "attack",
+        "critical"
+      ],
+      "text": "(35-38)% increased [Critical|Critical Hit Chance] for [Attack|Attacks]"
+    },
+    "AttackCriticalStrikeMultiplier1": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "AttackCriticalStrikeMultiplier1",
+      "name": "of Ire",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_multiplier_+",
+          "max": 14,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "(10-14)% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"
+    },
+    "AttackCriticalStrikeMultiplier2": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "AttackCriticalStrikeMultiplier2",
+      "name": "of Anger",
+      "required_level": 21,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_multiplier_+",
+          "max": 19,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "(15-19)% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"
+    },
+    "AttackCriticalStrikeMultiplier3": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "AttackCriticalStrikeMultiplier3",
+      "name": "of Rage",
+      "required_level": 31,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_multiplier_+",
+          "max": 24,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "(20-24)% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"
+    },
+    "AttackCriticalStrikeMultiplier4": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "AttackCriticalStrikeMultiplier4",
+      "name": "of Fury",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_multiplier_+",
+          "max": 29,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "(25-29)% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"
+    },
+    "AttackCriticalStrikeMultiplier5": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "AttackCriticalStrikeMultiplier5",
+      "name": "of Ferocity",
+      "required_level": 59,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_multiplier_+",
+          "max": 34,
+          "min": 30
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "(30-34)% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"
+    },
+    "AttackCriticalStrikeMultiplier6": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "AttackCriticalStrikeMultiplier6",
+      "name": "of Destruction",
+      "required_level": 74,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_critical_strike_multiplier_+",
+          "max": 39,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "damage",
+        "attack",
+        "critical"
+      ],
+      "text": "(35-39)% increased [CriticalDamageBonus|Critical Damage Bonus] for [Attack] Damage"
+    },
+    "CorruptionAllDamage1": {
+      "affix": "corrupted",
+      "group": "AllDamage",
+      "id": "CorruptionAllDamage1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "text": "(20-30)% increased Damage"
+    },
+    "CorruptionChainFromTerrain1": {
+      "affix": "corrupted",
+      "group": "ChainFromTerrain",
+      "id": "CorruptionChainFromTerrain1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "projectile_chance_to_chain_1_extra_time_from_terrain_%",
+          "max": 20,
+          "min": 10
+        }
+      ],
+      "tags": [],
+      "text": "[Projectile|Projectiles] have (10-20)% chance to [Chain] an additional time from terrain"
+    },
+    "CorruptionChanceToPierce1": {
+      "affix": "corrupted",
+      "group": "ChanceToPierce",
+      "id": "CorruptionChanceToPierce1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chance_to_pierce_%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [],
+      "text": "(20-30)% chance to [Pierce|Pierce] an Enemy"
+    },
+    "CorruptionCriticalStrikeMultiplier1": {
+      "affix": "corrupted",
+      "group": "CriticalStrikeMultiplier",
+      "id": "CorruptionCriticalStrikeMultiplier1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_critical_strike_multiplier_+",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "damage",
+        "critical"
+      ],
+      "text": "(15-20)% increased [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "CorruptionIncreasedAccuracy1": {
+      "affix": "corrupted",
+      "group": "IncreasedAccuracy",
+      "id": "CorruptionIncreasedAccuracy1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 100,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(50-100) to [Accuracy|Accuracy] Rating"
+    },
+    "CorruptionIncreasedMana1": {
+      "affix": "corrupted",
+      "group": "IncreasedMana",
+      "id": "CorruptionIncreasedMana1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(20-25) to maximum Mana"
+    },
+    "CorruptionIncreasedSkillSpeed1": {
+      "affix": "corrupted",
+      "group": "IncreasedSpeed",
+      "id": "CorruptionIncreasedSkillSpeed1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "skill_speed_+%",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "text": "(4-6)% increased [SkillSpeed|Skill Speed]"
+    },
+    "CorruptionLifeGainedFromEnemyDeath1": {
+      "affix": "corrupted",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "CorruptionLifeGainedFromEnemyDeath1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (20-25) Life per enemy killed"
+    },
+    "CorruptionManaGainedFromEnemyDeath1": {
+      "affix": "corrupted",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "CorruptionManaGainedFromEnemyDeath1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (10-15) Mana per enemy killed"
+    },
+    "CorruptionUpgradeAllDamage1": {
+      "affix": "unique",
+      "group": "AllDamage",
+      "id": "CorruptionUpgradeAllDamage1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%",
+          "max": 60,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "damage"
+      ],
+      "text": "(40-60)% increased Damage"
+    },
+    "CorruptionUpgradeChainFromTerrain1": {
+      "affix": "unique",
+      "group": "ChainFromTerrain",
+      "id": "CorruptionUpgradeChainFromTerrain1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "projectile_chance_to_chain_1_extra_time_from_terrain_%",
+          "max": 40,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod"
+      ],
+      "text": "[Projectile|Projectiles] have (25-40)% chance to [Chain] an additional time from terrain"
+    },
+    "CorruptionUpgradeChanceToPierce1": {
+      "affix": "unique",
+      "group": "ChanceToPierce",
+      "id": "CorruptionUpgradeChanceToPierce1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chance_to_pierce_%",
+          "max": 75,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod"
+      ],
+      "text": "(50-75)% chance to [Pierce|Pierce] an Enemy"
+    },
+    "CorruptionUpgradeCriticalStrikeMultiplier1": {
+      "affix": "unique",
+      "group": "CriticalStrikeMultiplier",
+      "id": "CorruptionUpgradeCriticalStrikeMultiplier1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_critical_strike_multiplier_+",
+          "max": 50,
+          "min": 30
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "damage",
+        "critical"
+      ],
+      "text": "(30-50)% increased [CriticalDamageBonus|Critical Damage Bonus]"
+    },
+    "CorruptionUpgradeIncreasedAccuracy1": {
+      "affix": "unique",
+      "group": "IncreasedAccuracy",
+      "id": "CorruptionUpgradeIncreasedAccuracy1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 300,
+          "min": 150
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attack"
+      ],
+      "text": "+(150-300) to [Accuracy|Accuracy] Rating"
+    },
+    "CorruptionUpgradeIncreasedMana1": {
+      "affix": "unique",
+      "group": "IncreasedMana",
+      "id": "CorruptionUpgradeIncreasedMana1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 100,
+          "min": 80
+        }
+      ],
+      "tags": [
+        "resource",
+        "upgraded_corruption_mod",
+        "mana"
+      ],
+      "text": "+(80-100) to maximum Mana"
+    },
+    "CorruptionUpgradeIncreasedSkillSpeed1": {
+      "affix": "unique",
+      "group": "IncreasedSpeed",
+      "id": "CorruptionUpgradeIncreasedSkillSpeed1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "skill_speed_+%",
+          "max": 16,
+          "min": 8
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "speed"
+      ],
+      "text": "(8-16)% increased [SkillSpeed|Skill Speed]"
+    },
+    "CorruptionUpgradeJewelChaosResist1": {
+      "affix": "unique",
+      "group": "ChaosResistance",
+      "id": "CorruptionUpgradeJewelChaosResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 13,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "upgraded_corruption_mod",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(10-13)% to [Resistances|Chaos Resistance]"
+    },
+    "CorruptionUpgradeJewelColdResist1": {
+      "affix": "unique",
+      "group": "ColdResistance",
+      "id": "CorruptionUpgradeJewelColdResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Cold Resistance]"
+    },
+    "CorruptionUpgradeJewelDexterity1": {
+      "affix": "unique",
+      "group": "Dexterity",
+      "id": "CorruptionUpgradeJewelDexterity1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Dexterity|Dexterity]"
+    },
+    "CorruptionUpgradeJewelFireResist1": {
+      "affix": "unique",
+      "group": "FireResistance",
+      "id": "CorruptionUpgradeJewelFireResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Fire Resistance]"
+    },
+    "CorruptionUpgradeJewelIntelligence1": {
+      "affix": "unique",
+      "group": "Intelligence",
+      "id": "CorruptionUpgradeJewelIntelligence1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Intelligence|Intelligence]"
+    },
+    "CorruptionUpgradeJewelLightningResist1": {
+      "affix": "unique",
+      "group": "LightningResistance",
+      "id": "CorruptionUpgradeJewelLightningResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Lightning Resistance]"
+    },
+    "CorruptionUpgradeJewelStrength1": {
+      "affix": "unique",
+      "group": "Strength",
+      "id": "CorruptionUpgradeJewelStrength1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Strength|Strength]"
+    },
+    "CorruptionUpgradeLifeGainedFromEnemyDeath1": {
+      "affix": "unique",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "CorruptionUpgradeLifeGainedFromEnemyDeath1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 55,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "resource",
+        "upgraded_corruption_mod",
+        "life"
+      ],
+      "text": "Gain (40-55) Life per enemy killed"
+    },
+    "CorruptionUpgradeManaGainedFromEnemyDeath1": {
+      "affix": "unique",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "CorruptionUpgradeManaGainedFromEnemyDeath1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "upgraded_corruption_mod",
+        "mana"
+      ],
+      "text": "Gain (20-30) Mana per enemy killed"
+    },
+    "DamageWithBows1": {
+      "affix": "prefix",
+      "group": "DamageWithWeaponTypeSkill",
+      "id": "DamageWithBows1",
+      "name": "Acute",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "max": 20,
+          "min": 11
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "text": "(11-20)% increased Damage with Bow Skills"
+    },
+    "DamageWithBows2": {
+      "affix": "prefix",
+      "group": "DamageWithWeaponTypeSkill",
+      "id": "DamageWithBows2",
+      "name": "Trenchant",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "max": 30,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "text": "(21-30)% increased Damage with Bow Skills"
+    },
+    "DamageWithBows3": {
+      "affix": "prefix",
+      "group": "DamageWithWeaponTypeSkill",
+      "id": "DamageWithBows3",
+      "name": "Perforating",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "max": 36,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "text": "(31-36)% increased Damage with Bow Skills"
+    },
+    "DamageWithBows4": {
+      "affix": "prefix",
+      "group": "DamageWithWeaponTypeSkill",
+      "id": "DamageWithBows4",
+      "name": "Incisive",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "max": 42,
+          "min": 37
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "text": "(37-42)% increased Damage with Bow Skills"
+    },
+    "DamageWithBows5": {
+      "affix": "prefix",
+      "group": "DamageWithWeaponTypeSkill",
+      "id": "DamageWithBows5",
+      "name": "Lacerating",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "max": 50,
+          "min": 43
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "text": "(43-50)% increased Damage with Bow Skills"
+    },
+    "DamageWithBows6": {
+      "affix": "prefix",
+      "group": "DamageWithWeaponTypeSkill",
+      "id": "DamageWithBows6",
+      "name": "Impaling",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "damage_+%_with_bow_skills",
+          "max": 59,
+          "min": 51
+        }
+      ],
+      "tags": [
+        "damage"
+      ],
+      "text": "(51-59)% increased Damage with Bow Skills"
+    },
+    "Dexterity1": {
+      "affix": "suffix",
+      "group": "Dexterity",
+      "id": "Dexterity1",
+      "name": "of the Mongoose",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 8,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(5-8) to [Dexterity|Dexterity]"
+    },
+    "Dexterity2": {
+      "affix": "suffix",
+      "group": "Dexterity",
+      "id": "Dexterity2",
+      "name": "of the Lynx",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 12,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(9-12) to [Dexterity|Dexterity]"
+    },
+    "Dexterity3": {
+      "affix": "suffix",
+      "group": "Dexterity",
+      "id": "Dexterity3",
+      "name": "of the Fox",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 16,
+          "min": 13
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(13-16) to [Dexterity|Dexterity]"
+    },
+    "Dexterity4": {
+      "affix": "suffix",
+      "group": "Dexterity",
+      "id": "Dexterity4",
+      "name": "of the Falcon",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 20,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(17-20) to [Dexterity|Dexterity]"
+    },
+    "Dexterity5": {
+      "affix": "suffix",
+      "group": "Dexterity",
+      "id": "Dexterity5",
+      "name": "of the Panther",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 24,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(21-24) to [Dexterity|Dexterity]"
+    },
+    "Dexterity6": {
+      "affix": "suffix",
+      "group": "Dexterity",
+      "id": "Dexterity6",
+      "name": "of the Leopard",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 27,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(25-27) to [Dexterity|Dexterity]"
+    },
+    "Dexterity7": {
+      "affix": "suffix",
+      "group": "Dexterity",
+      "id": "Dexterity7",
+      "name": "of the Jaguar",
+      "required_level": 66,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 30,
+          "min": 28
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(28-30) to [Dexterity|Dexterity]"
+    },
+    "Dexterity8": {
+      "affix": "suffix",
+      "group": "Dexterity",
+      "id": "Dexterity8",
+      "name": "of the Phantom",
+      "required_level": 74,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "sword",
+          "weight": 1
+        },
+        {
+          "tag": "spear",
+          "weight": 1
+        },
+        {
+          "tag": "claw",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "bow",
+          "weight": 1
+        },
+        {
+          "tag": "crossbow",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 33,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(31-33) to [Dexterity|Dexterity]"
+    },
+    "GlobalProjectileSkillGemLevel1": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalProjectileSkillGemLevel1",
+      "name": "of the Archer",
+      "required_level": 5,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "projectile_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [],
+      "text": "+1 to Level of all [Projectile] Skills"
+    },
+    "IncreasedAccuracy1": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy1",
+      "name": "Precise",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 32,
+          "min": 11
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(11-32) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAccuracy2": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy2",
+      "name": "Reliable",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 60,
+          "min": 33
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(33-60) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAccuracy3": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy3",
+      "name": "Focused",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 84,
+          "min": 61
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(61-84) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAccuracy4": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy4",
+      "name": "Deliberate",
+      "required_level": 26,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 123,
+          "min": 85
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(85-123) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAccuracy5": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy5",
+      "name": "Consistent",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 167,
+          "min": 124
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(124-167) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAccuracy6": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy6",
+      "name": "Steady",
+      "required_level": 48,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 236,
+          "min": 168
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(168-236) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAccuracy7": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy7",
+      "name": "Hunter's",
+      "required_level": 58,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 346,
+          "min": 237
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(237-346) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAccuracy8": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy8",
+      "name": "Ranger's",
+      "required_level": 67,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 450,
+          "min": 347
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(347-450) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAccuracy9": {
+      "affix": "prefix",
+      "group": "IncreasedAccuracy",
+      "id": "IncreasedAccuracy9",
+      "name": "Amazon's",
+      "required_level": 76,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "accuracy_rating",
+          "max": 550,
+          "min": 451
+        }
+      ],
+      "tags": [
+        "attack"
+      ],
+      "text": "+(451-550) to [Accuracy|Accuracy] Rating"
+    },
+    "IncreasedAttackSpeed1": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "IncreasedAttackSpeed1",
+      "name": "of Skill",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_speed_+%",
+          "max": 7,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(5-7)% increased [Attack] Speed"
+    },
+    "IncreasedAttackSpeed2": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "IncreasedAttackSpeed2",
+      "name": "of Ease",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_speed_+%",
+          "max": 10,
+          "min": 8
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(8-10)% increased [Attack] Speed"
+    },
+    "IncreasedAttackSpeed3": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "IncreasedAttackSpeed3",
+      "name": "of Mastery",
+      "required_level": 37,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_speed_+%",
+          "max": 13,
+          "min": 11
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(11-13)% increased [Attack] Speed"
+    },
+    "IncreasedAttackSpeed4": {
+      "affix": "suffix",
+      "group": "IncreasedAttackSpeed",
+      "id": "IncreasedAttackSpeed4",
+      "name": "of Renown",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "attack_speed_+%",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "attack",
+        "speed"
+      ],
+      "text": "(14-16)% increased [Attack] Speed"
+    },
+    "LifeGainedFromEnemyDeath1": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath1",
+      "name": "of Success",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (4-6) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath2": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath2",
+      "name": "of Victory",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 9,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (7-9) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath3": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath3",
+      "name": "of Triumph",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 18,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (10-18) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath4": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath4",
+      "name": "of Conquest",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 28,
+          "min": 19
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (19-28) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath5": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath5",
+      "name": "of Vanquishing",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 40,
+          "min": 29
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (29-40) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath6": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath6",
+      "name": "of Valour",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 53,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (41-53) Life per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath1": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath1",
+      "name": "of Absorption",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 3,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (2-3) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath2": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath2",
+      "name": "of Osmosis",
+      "required_level": 12,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 5,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (4-5) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath3": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath3",
+      "name": "of Infusion",
+      "required_level": 23,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 9,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (6-9) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath4": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath4",
+      "name": "of Enveloping",
+      "required_level": 34,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 14,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (10-14) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath5": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath5",
+      "name": "of Consumption",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (15-20) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath6": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath6",
+      "name": "of Siphoning",
+      "required_level": 56,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 27,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (21-27) Mana per enemy killed"
+    },
+    "ProjectileSpeed1": {
+      "affix": "prefix",
+      "group": "ProjectileSpeed",
+      "id": "ProjectileSpeed1",
+      "name": "Darting",
+      "required_level": 14,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "max": 17,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "text": "(10-17)% increased [Projectile] Speed"
+    },
+    "ProjectileSpeed2": {
+      "affix": "prefix",
+      "group": "ProjectileSpeed",
+      "id": "ProjectileSpeed2",
+      "name": "Brisk",
+      "required_level": 27,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "max": 25,
+          "min": 18
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "text": "(18-25)% increased [Projectile] Speed"
+    },
+    "ProjectileSpeed3": {
+      "affix": "prefix",
+      "group": "ProjectileSpeed",
+      "id": "ProjectileSpeed3",
+      "name": "Quick",
+      "required_level": 41,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "max": 33,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "text": "(26-33)% increased [Projectile] Speed"
+    },
+    "ProjectileSpeed4": {
+      "affix": "prefix",
+      "group": "ProjectileSpeed",
+      "id": "ProjectileSpeed4",
+      "name": "Rapid",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "max": 41,
+          "min": 34
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "text": "(34-41)% increased [Projectile] Speed"
+    },
+    "ProjectileSpeed5": {
+      "affix": "prefix",
+      "group": "ProjectileSpeed",
+      "id": "ProjectileSpeed5",
+      "name": "Nimble",
+      "required_level": 82,
+      "spawn_weights": [
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_projectile_speed_+%",
+          "max": 46,
+          "min": 42
+        }
+      ],
+      "tags": [
+        "speed"
+      ],
+      "text": "(42-46)% increased [Projectile] Speed"
+    }
+  }
+}

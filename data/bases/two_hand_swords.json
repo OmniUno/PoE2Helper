@@ -1,0 +1,707 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+      "implicits": [],
+      "name": "Corroded Longsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 16,
+        "physical_damage_min": 9,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10": {
+      "drop_level": 49,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+      "implicits": [],
+      "name": "Ancient Greatblade",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 103,
+        "physical_damage_min": 55,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 49,
+        "intelligence": 0,
+        "level": 49,
+        "strength": 49
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+      "implicits": [],
+      "name": "Flanged Greatblade",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 106,
+        "physical_damage_min": 51,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 51,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 51
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12",
+      "implicits": [],
+      "name": "Regalia Longsword",
+      "properties": {
+        "attack_time": 741,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 92,
+        "physical_damage_min": 61,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 53,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 53
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+      "implicits": [],
+      "name": "Ultra Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 119,
+        "physical_damage_min": 72,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1Endgame",
+      "implicits": [],
+      "name": "[DNT] Ancient Longsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 123,
+        "physical_damage_min": 74,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+      "implicits": [],
+      "name": "Iron Greatsword",
+      "properties": {
+        "attack_time": 741,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 23,
+        "physical_damage_min": 13,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 9,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 9
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2Endgame",
+      "implicits": [],
+      "name": "[DNT] Ferric Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 131,
+        "physical_damage_min": 78,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3",
+      "implicits": [],
+      "name": "Blessed Claymore",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 32,
+        "physical_damage_min": 19,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 14
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3Endgame",
+      "implicits": [],
+      "name": "[DNT] Holy Greatblade",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 139,
+        "physical_damage_min": 83,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+      "implicits": [],
+      "name": "Broad Greatsword",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 42,
+        "physical_damage_min": 25,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 19,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 19
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+      "implicits": [],
+      "name": "[DNT] Wide Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 139,
+        "physical_damage_min": 83,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+      "implicits": [],
+      "name": "Rippled Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 52,
+        "physical_damage_min": 28,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 24,
+        "intelligence": 0,
+        "level": 22,
+        "strength": 24
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+      "implicits": [],
+      "name": "[DNT] Crested Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 139,
+        "physical_damage_min": 83,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+      "implicits": [],
+      "name": "Arced Longsword",
+      "properties": {
+        "attack_time": 741,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 58,
+        "physical_damage_min": 31,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 29,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 29
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+      "implicits": [],
+      "name": "[DNT] Jagged Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 139,
+        "physical_damage_min": 83,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+      "implicits": [],
+      "name": "Stone Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 67,
+        "physical_damage_min": 40,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 34,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 34
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+      "implicits": [],
+      "name": "[DNT] Carved Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 135,
+        "physical_damage_min": 81,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+      "implicits": [],
+      "name": "Obsidian Greatsword",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 73,
+        "physical_damage_min": 49,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 37,
+        "intelligence": 0,
+        "level": 36,
+        "strength": 37
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8Endgame",
+      "implicits": [],
+      "name": "[DNT] Midnight Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 139,
+        "physical_damage_min": 83,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+      "implicits": [],
+      "name": "Keen Greatsword",
+      "properties": {
+        "attack_time": 769,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 94,
+        "physical_damage_min": 45,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 45
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/StormBladeTwoHand": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/StormBladeTwoHand",
+      "implicits": [
+        "StormBladeImplicitLocalLightningDamage_1"
+      ],
+      "name": "Energy Blade",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 700,
+        "physical_damage_max": 0,
+        "physical_damage_min": 0,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "not_for_sale",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSwordDev": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSwordDev",
+      "implicits": [],
+      "name": "Keyblade",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 1,
+        "physical_damage_min": 1,
+        "range": 16
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "not_for_sale",
+        "sword",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Two Hand Swords"
+}

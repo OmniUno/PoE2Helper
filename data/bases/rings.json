@@ -1,0 +1,527 @@
+{
+  "bases": {
+    "Metadata/Items/Rings/FourRing1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Rings/FourRing1",
+      "implicits": [
+        "RingImplicitPhysicalDamage1"
+      ],
+      "name": "Iron Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing10": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Rings/FourRing10",
+      "implicits": [
+        "RingImplicitItemFoundRarityIncrease1"
+      ],
+      "name": "Gold Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing11": {
+      "drop_level": 44,
+      "id": "Metadata/Items/Rings/FourRing11",
+      "implicits": [
+        "RingImplicitAdditionalSkillSlots1"
+      ],
+      "name": "Unset Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing12": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Rings/FourRing12",
+      "implicits": [
+        "AbyssalWastingOnHit"
+      ],
+      "name": "Abyssal Signet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing13a": {
+      "drop_level": 35,
+      "id": "Metadata/Items/Rings/FourRing13a",
+      "implicits": [
+        "RingImplicitFireColdResistance"
+      ],
+      "name": "Two-Stone Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing13b": {
+      "drop_level": 35,
+      "id": "Metadata/Items/Rings/FourRing13b",
+      "implicits": [
+        "RingImplicitFireLightningResistance"
+      ],
+      "name": "Two-Stone Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing13c": {
+      "drop_level": 35,
+      "id": "Metadata/Items/Rings/FourRing13c",
+      "implicits": [
+        "RingImplicitColdLightningResistance"
+      ],
+      "name": "Two-Stone Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing2": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Rings/FourRing2",
+      "implicits": [
+        "RingImplicitIncreasedMana1"
+      ],
+      "name": "Lazuli Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing3": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Rings/FourRing3",
+      "implicits": [
+        "RingImplicitFireResistance1"
+      ],
+      "name": "Ruby Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing4": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Rings/FourRing4",
+      "implicits": [
+        "RingImplicitColdResistance1"
+      ],
+      "name": "Sapphire Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing5": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Rings/FourRing5",
+      "implicits": [
+        "RingImplicitLightningResistance1"
+      ],
+      "name": "Topaz Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing6": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Rings/FourRing6",
+      "implicits": [
+        "RingImplicitChaosResistance1"
+      ],
+      "name": "Amethyst Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing7": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Rings/FourRing7",
+      "implicits": [
+        "RingImplicitIncreasedAccuracy1"
+      ],
+      "name": "Emerald Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing8": {
+      "drop_level": 32,
+      "id": "Metadata/Items/Rings/FourRing8",
+      "implicits": [
+        "RingImplicitIncreasedCastSpeed1"
+      ],
+      "name": "Pearl Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRing9": {
+      "drop_level": 35,
+      "id": "Metadata/Items/Rings/FourRing9",
+      "implicits": [
+        "RingImplicitAllResistances1"
+      ],
+      "name": "Prismatic Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingB1": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Rings/FourRingB1",
+      "implicits": [
+        "RingImplicitMaximumResistance"
+      ],
+      "name": "Biostatic Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingB2": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Rings/FourRingB2",
+      "implicits": [
+        "RingImplicitPercentLife"
+      ],
+      "name": "Vitalic Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingB3": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Rings/FourRingB3",
+      "implicits": [
+        "RingImplicitPercentMana"
+      ],
+      "name": "Mnemonic Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingB4": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Rings/FourRingB4",
+      "implicits": [
+        "RingImplicitPhysicalDamage2"
+      ],
+      "name": "Kinetic Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingB5": {
+      "drop_level": 47,
+      "id": "Metadata/Items/Rings/FourRingB5",
+      "implicits": [
+        "RingImplicitChaosDamage"
+      ],
+      "name": "Oneiric Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingB6": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Rings/FourRingB6",
+      "implicits": [
+        "RingImplicitGloveSocket"
+      ],
+      "name": "Grasping Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingBase": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Rings/FourRingBase",
+      "implicits": [],
+      "name": "Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingBreach": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Rings/FourRingBreach",
+      "implicits": [
+        "RingImplicitMaximumQualityAdditional1"
+      ],
+      "name": "Breach Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingBreach2": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Rings/FourRingBreach2",
+      "implicits": [
+        "RingImplicitMaximumQualityAdditional2"
+      ],
+      "name": "Refined Breach Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingLake1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Rings/FourRingLake1",
+      "implicits": [
+        "RingImplicitPrefixSuffixAllowed1"
+      ],
+      "name": "Dusk Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingLake2": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Rings/FourRingLake2",
+      "implicits": [
+        "RingImplicitPrefixSuffixAllowed2"
+      ],
+      "name": "Gloam Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingLake3": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Rings/FourRingLake3",
+      "implicits": [
+        "RingImplicitPrefixSuffixAllowed3"
+      ],
+      "name": "Penumbra Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/FourRingLake4": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Rings/FourRingLake4",
+      "implicits": [
+        "RingImplicitPrefixSuffixAllowed4"
+      ],
+      "name": "Tenebrous Ring",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "ring",
+        "default"
+      ]
+    },
+    "Metadata/Items/Rings/RingDemigods1": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Rings/RingDemigods1",
+      "implicits": [
+        "AllAttributesImplicitDemigodRing1"
+      ],
+      "name": "Golden Hoop",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "not_for_sale",
+        "demigods",
+        "ring",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Rings"
+}

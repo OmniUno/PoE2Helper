@@ -1,0 +1,203 @@
+{
+  "bases": {
+    "Metadata/Items/Flasks/FourFlaskMana1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Flasks/FourFlaskMana1",
+      "implicits": [],
+      "name": "Lesser Mana Flask",
+      "properties": {
+        "charges_max": 60,
+        "charges_per_use": 10,
+        "duration": 20,
+        "mana_per_use": 50
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskMana2": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Flasks/FourFlaskMana2",
+      "implicits": [],
+      "name": "Medium Mana Flask",
+      "properties": {
+        "charges_max": 65,
+        "charges_per_use": 10,
+        "duration": 30,
+        "mana_per_use": 70
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskMana3": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Flasks/FourFlaskMana3",
+      "implicits": [],
+      "name": "Greater Mana Flask",
+      "properties": {
+        "charges_max": 70,
+        "charges_per_use": 10,
+        "duration": 25,
+        "mana_per_use": 90
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskMana4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Flasks/FourFlaskMana4",
+      "implicits": [],
+      "name": "Grand Mana Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 25,
+        "mana_per_use": 110
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskMana5": {
+      "drop_level": 23,
+      "id": "Metadata/Items/Flasks/FourFlaskMana5",
+      "implicits": [],
+      "name": "Giant Mana Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 35,
+        "mana_per_use": 165
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskMana6": {
+      "drop_level": 30,
+      "id": "Metadata/Items/Flasks/FourFlaskMana6",
+      "implicits": [],
+      "name": "Colossal Mana Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 25,
+        "mana_per_use": 165
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskMana7": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Flasks/FourFlaskMana7",
+      "implicits": [],
+      "name": "Gargantuan Mana Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 20,
+        "mana_per_use": 185
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskMana8": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Flasks/FourFlaskMana8",
+      "implicits": [],
+      "name": "Transcendent Mana Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 35,
+        "mana_per_use": 285
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskMana9": {
+      "drop_level": 60,
+      "id": "Metadata/Items/Flasks/FourFlaskMana9",
+      "implicits": [],
+      "name": "Ultimate Mana Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 30,
+        "mana_per_use": 310
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "mana_flask",
+        "flask",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Mana Flasks"
+}

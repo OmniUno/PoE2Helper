@@ -1,0 +1,304 @@
+{
+  "bases": {
+    "Metadata/Items/Flasks/FourCharm1": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Flasks/FourCharm1",
+      "implicits": [
+        "CharmImplicitUseOnFreeze1"
+      ],
+      "name": "Thawing Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 40,
+        "duration": 30
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm10": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Flasks/FourCharm10",
+      "implicits": [
+        "CharmImplicitUseOnLightningDamage1"
+      ],
+      "name": "Topaz Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 20,
+        "duration": 40
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm11": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Flasks/FourCharm11",
+      "implicits": [
+        "CharmImplicitUseOnChaosDamage1"
+      ],
+      "name": "Amethyst Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 30,
+        "duration": 40
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm12": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Flasks/FourCharm12",
+      "implicits": [
+        "CharmImplicitUseOnRareUniqueKill1"
+      ],
+      "name": "Golden Charm",
+      "properties": {
+        "charges_max": 80,
+        "charges_per_use": 80,
+        "duration": 10
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm13": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Flasks/FourCharm13",
+      "implicits": [
+        "CharmImplicitUseOnCurse1"
+      ],
+      "name": "Cleansing Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 20,
+        "duration": 30
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm2": {
+      "drop_level": 18,
+      "id": "Metadata/Items/Flasks/FourCharm2",
+      "implicits": [
+        "CharmImplicitUseOnBleed1"
+      ],
+      "name": "Staunching Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 30,
+        "duration": 30
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm3": {
+      "drop_level": 24,
+      "id": "Metadata/Items/Flasks/FourCharm3",
+      "implicits": [
+        "CharmImplicitUseOnPoison1"
+      ],
+      "name": "Antidote Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 20,
+        "duration": 30
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm4": {
+      "drop_level": 32,
+      "id": "Metadata/Items/Flasks/FourCharm4",
+      "implicits": [
+        "CharmImplicitUseOnIgnite1"
+      ],
+      "name": "Dousing Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 30,
+        "duration": 30
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm5": {
+      "drop_level": 32,
+      "id": "Metadata/Items/Flasks/FourCharm5",
+      "implicits": [
+        "CharmImplicitUseOnShock1"
+      ],
+      "name": "Grounding Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 30,
+        "duration": 30
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm6": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Flasks/FourCharm6",
+      "implicits": [
+        "CharmImplicitUseOnStun1"
+      ],
+      "name": "Stone Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 20,
+        "duration": 30
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm7": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Flasks/FourCharm7",
+      "implicits": [
+        "CharmImplicitUseOnSlow1"
+      ],
+      "name": "Silver Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 20,
+        "duration": 30
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm8": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Flasks/FourCharm8",
+      "implicits": [
+        "CharmImplicitUseOnFireDamage1"
+      ],
+      "name": "Ruby Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 20,
+        "duration": 40
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourCharm9": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Flasks/FourCharm9",
+      "implicits": [
+        "CharmImplicitUseOnColdDamage1"
+      ],
+      "name": "Sapphire Charm",
+      "properties": {
+        "charges_max": 40,
+        "charges_per_use": 20,
+        "duration": 40
+      },
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "utility_flask",
+        "flask",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Charms"
+}

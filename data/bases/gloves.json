@@ -1,0 +1,6176 @@
+{
+  "bases": {
+    "Metadata/Items/Armours/Gloves/FourGlovesDemigod": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDemigod",
+      "implicits": [],
+      "name": "Golden Bracers",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex1",
+      "implicits": [],
+      "name": "Suede Bracers",
+      "properties": {
+        "evasion": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex1Verisium",
+      "implicits": [],
+      "name": "Runeforged Suede Bracers",
+      "properties": {
+        "evasion": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Suede Bracers",
+      "properties": {
+        "evasion": {
+          "max": 63,
+          "min": 63
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex2",
+      "implicits": [],
+      "name": "Firm Bracers",
+      "properties": {
+        "evasion": {
+          "max": 31,
+          "min": 31
+        }
+      },
+      "requirements": {
+        "dexterity": 16,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex2Cruel",
+      "implicits": [],
+      "name": "Hunting Bracers",
+      "properties": {
+        "evasion": {
+          "max": 105,
+          "min": 105
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame",
+      "implicits": [],
+      "name": "Stalking Bracers",
+      "properties": {
+        "evasion": {
+          "max": 148,
+          "min": 148
+        }
+      },
+      "requirements": {
+        "dexterity": 80,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Stalking Bracers",
+      "properties": {
+        "evasion": {
+          "max": 139,
+          "min": 139
+        }
+      },
+      "requirements": {
+        "dexterity": 80,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2Verisium": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex2Verisium",
+      "implicits": [],
+      "name": "Runeforged Firm Bracers",
+      "properties": {
+        "evasion": {
+          "max": 31,
+          "min": 31
+        }
+      },
+      "requirements": {
+        "dexterity": 16,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Firm Bracers",
+      "properties": {
+        "evasion": {
+          "max": 63,
+          "min": 63
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex3",
+      "implicits": [],
+      "name": "Bound Bracers",
+      "properties": {
+        "evasion": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex3Cruel",
+      "implicits": [],
+      "name": "Swift Bracers",
+      "properties": {
+        "evasion": {
+          "max": 118,
+          "min": 118
+        }
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex3Verisium",
+      "implicits": [],
+      "name": "Runeforged Bound Bracers",
+      "properties": {
+        "evasion": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+      "implicits": [],
+      "name": "Sectioned Bracers",
+      "properties": {
+        "evasion": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex4Cruel",
+      "implicits": [],
+      "name": "Refined Bracers",
+      "properties": {
+        "evasion": {
+          "max": 124,
+          "min": 124
+        }
+      },
+      "requirements": {
+        "dexterity": 67,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Refined Bracers",
+      "properties": {
+        "evasion": {
+          "max": 119,
+          "min": 119
+        }
+      },
+      "requirements": {
+        "dexterity": 67,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex4Endgame",
+      "implicits": [],
+      "name": "Grand Bracers",
+      "properties": {
+        "evasion": {
+          "max": 155,
+          "min": 155
+        }
+      },
+      "requirements": {
+        "dexterity": 87,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Grand Bracers",
+      "properties": {
+        "evasion": {
+          "max": 109,
+          "min": 109
+        }
+      },
+      "requirements": {
+        "dexterity": 87,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4Verisium": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex4Verisium",
+      "implicits": [],
+      "name": "Runeforged Sectioned Bracers",
+      "properties": {
+        "evasion": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Sectioned Bracers",
+      "properties": {
+        "evasion": {
+          "max": 76,
+          "min": 76
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex5",
+      "implicits": [],
+      "name": "Spined Bracers",
+      "properties": {
+        "evasion": {
+          "max": 79,
+          "min": 79
+        }
+      },
+      "requirements": {
+        "dexterity": 42,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+      "implicits": [],
+      "name": "Spiked Bracers",
+      "properties": {
+        "evasion": {
+          "max": 135,
+          "min": 135
+        }
+      },
+      "requirements": {
+        "dexterity": 73,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Spiked Bracers",
+      "properties": {
+        "evasion": {
+          "max": 113,
+          "min": 113
+        }
+      },
+      "requirements": {
+        "dexterity": 73,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame",
+      "implicits": [],
+      "name": "Barbed Bracers",
+      "properties": {
+        "evasion": {
+          "max": 163,
+          "min": 163
+        }
+      },
+      "requirements": {
+        "dexterity": 94,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Barbed Bracers",
+      "properties": {
+        "evasion": {
+          "max": 148,
+          "min": 148
+        }
+      },
+      "requirements": {
+        "dexterity": 94,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex5Verisium",
+      "implicits": [],
+      "name": "Runeforged Spined Bracers",
+      "properties": {
+        "evasion": {
+          "max": 79,
+          "min": 79
+        }
+      },
+      "requirements": {
+        "dexterity": 42,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex5VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Spined Bracers",
+      "properties": {
+        "evasion": {
+          "max": 72,
+          "min": 72
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+      "implicits": [],
+      "name": "Fine Bracers",
+      "properties": {
+        "evasion": {
+          "max": 105,
+          "min": 105
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame",
+      "implicits": [],
+      "name": "Polished Bracers",
+      "properties": {
+        "evasion": {
+          "max": 170,
+          "min": 170
+        }
+      },
+      "requirements": {
+        "dexterity": 101,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Polished Bracers",
+      "properties": {
+        "evasion": {
+          "max": 77,
+          "min": 77
+        }
+      },
+      "requirements": {
+        "dexterity": 101,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex6Verisium",
+      "implicits": [],
+      "name": "Runeforged Fine Bracers",
+      "properties": {
+        "evasion": {
+          "max": 105,
+          "min": 105
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex6VerisiumUnique1": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Fine Bracers",
+      "properties": {
+        "evasion": {
+          "max": 52,
+          "min": 52
+        }
+      },
+      "requirements": {
+        "dexterity": 56,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex7",
+      "implicits": [],
+      "name": "Hardened Bracers",
+      "properties": {
+        "evasion": {
+          "max": 120,
+          "min": 120
+        }
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex7Verisium",
+      "implicits": [],
+      "name": "Runeforged Hardened Bracers",
+      "properties": {},
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex8",
+      "implicits": [],
+      "name": "Engraved Bracers",
+      "properties": {
+        "evasion": {
+          "max": 148,
+          "min": 148
+        }
+      },
+      "requirements": {
+        "dexterity": 80,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDex8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDex8Verisium",
+      "implicits": [],
+      "name": "Runeforged Engraved Bracers",
+      "properties": {
+        "evasion": {
+          "max": 133,
+          "min": 133
+        }
+      },
+      "requirements": {
+        "dexterity": 80,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1",
+      "implicits": [],
+      "name": "Gauze Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 6,
+          "min": 6
+        },
+        "evasion": {
+          "max": 9,
+          "min": 9
+        }
+      },
+      "requirements": {
+        "dexterity": 6,
+        "intelligence": 6,
+        "level": 4,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Cruel",
+      "implicits": [],
+      "name": "Bandage Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "evasion": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame",
+      "implicits": [],
+      "name": "War Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 29,
+          "min": 29
+        },
+        "evasion": {
+          "max": 94,
+          "min": 94
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged War Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        },
+        "evasion": {
+          "max": 76,
+          "min": 76
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Verisium": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Gauze Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 6,
+          "min": 6
+        },
+        "evasion": {
+          "max": 9,
+          "min": 9
+        }
+      },
+      "requirements": {
+        "dexterity": 6,
+        "intelligence": 6,
+        "level": 4,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Gauze Wraps",
+      "properties": {},
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 27,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+      "implicits": [],
+      "name": "Linen Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        },
+        "evasion": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 13,
+        "intelligence": 13,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Cruel",
+      "implicits": [],
+      "name": "Cambric Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 21,
+          "min": 21
+        },
+        "evasion": {
+          "max": 65,
+          "min": 65
+        }
+      },
+      "requirements": {
+        "dexterity": 35,
+        "intelligence": 35,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+      "implicits": [],
+      "name": "Elegant Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        },
+        "evasion": {
+          "max": 85,
+          "min": 85
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 48,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Elegant Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 18,
+          "min": 18
+        },
+        "evasion": {
+          "max": 60,
+          "min": 60
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 48,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Linen Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        },
+        "evasion": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 13,
+        "intelligence": 13,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Linen Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        },
+        "evasion": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 27,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3",
+      "implicits": [],
+      "name": "Spiral Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        },
+        "evasion": {
+          "max": 43,
+          "min": 43
+        }
+      },
+      "requirements": {
+        "dexterity": 24,
+        "intelligence": 24,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Cruel",
+      "implicits": [],
+      "name": "Adorned Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        },
+        "evasion": {
+          "max": 74,
+          "min": 74
+        }
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 41,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Adorned Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 20,
+          "min": 20
+        },
+        "evasion": {
+          "max": 65,
+          "min": 65
+        }
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 41,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+      "implicits": [],
+      "name": "Vaal Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        },
+        "evasion": {
+          "max": 90,
+          "min": 90
+        }
+      },
+      "requirements": {
+        "dexterity": 52,
+        "intelligence": 52,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Vaal Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        },
+        "evasion": {
+          "max": 85,
+          "min": 85
+        }
+      },
+      "requirements": {
+        "dexterity": 52,
+        "intelligence": 52,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Spiral Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        },
+        "evasion": {
+          "max": 43,
+          "min": 43
+        }
+      },
+      "requirements": {
+        "dexterity": 24,
+        "intelligence": 24,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt3VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Spiral Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        },
+        "evasion": {
+          "max": 38,
+          "min": 38
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 38,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt4": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+      "implicits": [],
+      "name": "Buckled Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "evasion": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+      "implicits": [],
+      "name": "Secured Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 29,
+          "min": 29
+        },
+        "evasion": {
+          "max": 94,
+          "min": 94
+        }
+      },
+      "requirements": {
+        "dexterity": 55,
+        "intelligence": 55,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt4EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Secured Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        },
+        "evasion": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 55,
+        "intelligence": 55,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Buckled Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "evasion": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt5": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5",
+      "implicits": [],
+      "name": "Furtive Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 21,
+          "min": 21
+        },
+        "evasion": {
+          "max": 66,
+          "min": 66
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 36,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt5Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Furtive Wraps",
+      "properties": {},
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 36,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt5VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Furtive Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 17,
+          "min": 17
+        },
+        "evasion": {
+          "max": 56,
+          "min": 56
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 38,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt6": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6",
+      "implicits": [],
+      "name": "Utility Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        },
+        "evasion": {
+          "max": 81,
+          "min": 81
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt6Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Utility Wraps",
+      "properties": {},
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexInt6VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Utility Wraps",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        },
+        "evasion": {
+          "max": 49,
+          "min": 49
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancy": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancy",
+      "implicits": [
+        "HandWrapsImplicitLocalCopyPlayerLevelValue",
+        "HandWrapsImplicitLocalBaseEvasionAndEnergyShieldPerLevel"
+      ],
+      "name": "Fists of Stone",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancyVerisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancyVerisium",
+      "implicits": [
+        "HandWrapsImplicitLocalCopyPlayerLevelValue",
+        "HandWrapsImplicitLocalBaseEvasionEnergyShieldAndWardPerLevel"
+      ],
+      "name": "Runeforged Fists of Stone",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "gloves",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt1",
+      "implicits": [],
+      "name": "Torn Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 9,
+          "min": 9
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Torn Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 9,
+          "min": 9
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Torn Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 18,
+          "min": 18
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+      "implicits": [],
+      "name": "Sombre Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt2Cruel",
+      "implicits": [],
+      "name": "Ominous Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 56,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt2Endgame",
+      "implicits": [],
+      "name": "Grim Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 45,
+          "min": 45
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 80,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Grim Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 80,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2Verisium": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Sombre Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt2VerisiumUnique1": {
+      "drop_level": 39,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Sombre Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 24,
+          "min": 24
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 49,
+        "level": 39,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt3",
+      "implicits": [],
+      "name": "Stitched Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 18,
+          "min": 18
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 22,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+      "implicits": [],
+      "name": "Embellished Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Stitched Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 18,
+          "min": 18
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 22,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Stitched Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt4",
+      "implicits": [],
+      "name": "Jewelled Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 34,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt4Cruel",
+      "implicits": [],
+      "name": "Baroque Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 67,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Baroque Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 67,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt4Endgame",
+      "implicits": [],
+      "name": "Opulent Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 48,
+          "min": 48
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 87,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Opulent Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 33,
+          "min": 33
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 87,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4Verisium": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Jewelled Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 34,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Jewelled Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 21,
+          "min": 21
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt5",
+      "implicits": [],
+      "name": "Intricate Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 42,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt5Cruel",
+      "implicits": [],
+      "name": "Gold Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 73,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Gold Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 33,
+          "min": 33
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 73,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt5Endgame",
+      "implicits": [],
+      "name": "Vaal Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 51,
+          "min": 51
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 94,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Vaal Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 49,
+          "min": 49
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 94,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Intricate Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 42,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt5VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Intricate Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 68,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt6",
+      "implicits": [],
+      "name": "Pauascale Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 56,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame",
+      "implicits": [],
+      "name": "Sirenscale Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 54,
+          "min": 54
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 101,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Sirenscale Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 21,
+          "min": 21
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 101,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Pauascale Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 56,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt6VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Pauascale Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 68,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+      "implicits": [],
+      "name": "Embroidered Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 38,
+          "min": 38
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt7Verisium",
+      "implicits": [],
+      "name": "Runeforged Embroidered Gloves",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt7VerisiumUnique1": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt7VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Embroidered Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt8",
+      "implicits": [],
+      "name": "Adorned Gloves",
+      "properties": {
+        "energy_shield": {
+          "max": 45,
+          "min": 45
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 80,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesInt8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesInt8Verisium",
+      "implicits": [],
+      "name": "Runeforged Adorned Gloves",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 80,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr1",
+      "implicits": [],
+      "name": "Stocky Mitts",
+      "properties": {
+        "armour": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr1Verisium",
+      "implicits": [],
+      "name": "Runeforged Stocky Mitts",
+      "properties": {
+        "armour": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Stocky Mitts",
+      "properties": {
+        "armour": {
+          "max": 50,
+          "min": 50
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr2",
+      "implicits": [],
+      "name": "Riveted Mitts",
+      "properties": {
+        "armour": {
+          "max": 38,
+          "min": 38
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 16
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr2Cruel",
+      "implicits": [],
+      "name": "Plated Mitts",
+      "properties": {
+        "armour": {
+          "max": 116,
+          "min": 116
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame",
+      "implicits": [],
+      "name": "Knightly Mitts",
+      "properties": {
+        "armour": {
+          "max": 162,
+          "min": 162
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 80
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Knightly Mitts",
+      "properties": {
+        "armour": {
+          "max": 153,
+          "min": 153
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 80
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2Verisium": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr2Verisium",
+      "implicits": [],
+      "name": "Runeforged Riveted Mitts",
+      "properties": {
+        "armour": {
+          "max": 38,
+          "min": 38
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 16
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Riveted Mitts",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr3",
+      "implicits": [],
+      "name": "Tempered Mitts",
+      "properties": {
+        "armour": {
+          "max": 49,
+          "min": 49
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 22
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel",
+      "implicits": [],
+      "name": "Elegant Mitts",
+      "properties": {
+        "armour": {
+          "max": 130,
+          "min": 130
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 64
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr3Verisium",
+      "implicits": [],
+      "name": "Runeforged Tempered Mitts",
+      "properties": {
+        "armour": {
+          "max": 49,
+          "min": 49
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 22
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Tempered Mitts",
+      "properties": {
+        "armour": {
+          "max": 95,
+          "min": 95
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr4",
+      "implicits": [],
+      "name": "Bolstered Mitts",
+      "properties": {
+        "armour": {
+          "max": 75,
+          "min": 75
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 27,
+        "strength": 35
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel",
+      "implicits": [],
+      "name": "Ancient Mitts",
+      "properties": {
+        "armour": {
+          "max": 137,
+          "min": 137
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 67
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Ancient Mitts",
+      "properties": {
+        "armour": {
+          "max": 110,
+          "min": 110
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 67
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame",
+      "implicits": [],
+      "name": "Ornate Mitts",
+      "properties": {
+        "armour": {
+          "max": 171,
+          "min": 171
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 87
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Ornate Mitts",
+      "properties": {
+        "armour": {
+          "max": 120,
+          "min": 120
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 87
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4Verisium": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr4Verisium",
+      "implicits": [],
+      "name": "Runeforged Bolstered Mitts",
+      "properties": {
+        "armour": {
+          "max": 75,
+          "min": 75
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 27,
+        "strength": 35
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Bolstered Mitts",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5",
+      "implicits": [],
+      "name": "Moulded Mitts",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 42
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel",
+      "implicits": [],
+      "name": "Feathered Mitts",
+      "properties": {
+        "armour": {
+          "max": 149,
+          "min": 149
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 73
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Feathered Mitts",
+      "properties": {
+        "armour": {
+          "max": 137,
+          "min": 137
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 73
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame",
+      "implicits": [],
+      "name": "Vaal Mitts",
+      "properties": {
+        "armour": {
+          "max": 179,
+          "min": 179
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 94
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Vaal Mitts",
+      "properties": {
+        "armour": {
+          "max": 169,
+          "min": 169
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 94
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5Verisium",
+      "implicits": [],
+      "name": "Runeforged Moulded Mitts",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 42
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr5VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Moulded Mitts",
+      "properties": {
+        "armour": {
+          "max": 70,
+          "min": 70
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 68
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+      "implicits": [],
+      "name": "Detailed Mitts",
+      "properties": {
+        "armour": {
+          "max": 116,
+          "min": 116
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame",
+      "implicits": [],
+      "name": "Massive Mitts",
+      "properties": {
+        "armour": {
+          "max": 187,
+          "min": 187
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 101
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Massive Mitts",
+      "properties": {
+        "armour": {
+          "max": 78,
+          "min": 78
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 101
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr6Verisium",
+      "implicits": [],
+      "name": "Runeforged Detailed Mitts",
+      "properties": {
+        "armour": {
+          "max": 116,
+          "min": 116
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 56
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr7",
+      "implicits": [],
+      "name": "Titan Mitts",
+      "properties": {
+        "armour": {
+          "max": 132,
+          "min": 132
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 64
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr7Verisium",
+      "implicits": [],
+      "name": "Runeforged Titan Mitts",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 64
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr7VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr7VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Titan Mitts",
+      "properties": {
+        "armour": {
+          "max": 114,
+          "min": 114
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 80
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr8",
+      "implicits": [],
+      "name": "Grand Mitts",
+      "properties": {
+        "armour": {
+          "max": 162,
+          "min": 162
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 80
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStr8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStr8Verisium",
+      "implicits": [],
+      "name": "Runeforged Grand Mitts",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 80
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1",
+      "implicits": [],
+      "name": "Ringmail Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 14,
+          "min": 14
+        },
+        "evasion": {
+          "max": 11,
+          "min": 11
+        }
+      },
+      "requirements": {
+        "dexterity": 6,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 6
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+      "implicits": [],
+      "name": "Ironmail Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 64,
+          "min": 64
+        },
+        "evasion": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Endgame",
+      "implicits": [],
+      "name": "Steelmail Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "evasion": {
+          "max": 81,
+          "min": 81
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Steelmail Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 84,
+          "min": 84
+        },
+        "evasion": {
+          "max": 76,
+          "min": 76
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Verisium": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Verisium",
+      "implicits": [],
+      "name": "Runeforged Ringmail Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 14,
+          "min": 14
+        },
+        "evasion": {
+          "max": 11,
+          "min": 11
+        }
+      },
+      "requirements": {
+        "dexterity": 6,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 6
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Ringmail Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 44,
+          "min": 44
+        },
+        "evasion": {
+          "max": 39,
+          "min": 39
+        }
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 27
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2",
+      "implicits": [],
+      "name": "Layered Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 27,
+          "min": 27
+        },
+        "evasion": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 13,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 13
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel",
+      "implicits": [],
+      "name": "Captain Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 72,
+          "min": 72
+        },
+        "evasion": {
+          "max": 65,
+          "min": 65
+        }
+      },
+      "requirements": {
+        "dexterity": 35,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 35
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame",
+      "implicits": [],
+      "name": "Commander Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 94,
+          "min": 94
+        },
+        "evasion": {
+          "max": 85,
+          "min": 85
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Commander Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 66,
+          "min": 66
+        },
+        "evasion": {
+          "max": 60,
+          "min": 60
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Verisium",
+      "implicits": [],
+      "name": "Runeforged Layered Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 27,
+          "min": 27
+        },
+        "evasion": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 13,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 13
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Layered Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 52,
+          "min": 52
+        },
+        "evasion": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 27
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3",
+      "implicits": [],
+      "name": "Doubled Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 49,
+          "min": 49
+        },
+        "evasion": {
+          "max": 43,
+          "min": 43
+        }
+      },
+      "requirements": {
+        "dexterity": 24,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 24
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+      "implicits": [],
+      "name": "Zealot Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 82,
+          "min": 82
+        },
+        "evasion": {
+          "max": 74,
+          "min": 74
+        }
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Zealot Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 78,
+          "min": 78
+        },
+        "evasion": {
+          "max": 71,
+          "min": 71
+        }
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+      "implicits": [],
+      "name": "Cultist Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 98,
+          "min": 98
+        },
+        "evasion": {
+          "max": 90,
+          "min": 90
+        }
+      },
+      "requirements": {
+        "dexterity": 52,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 52
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Cultist Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "evasion": {
+          "max": 81,
+          "min": 81
+        }
+      },
+      "requirements": {
+        "dexterity": 52,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 52
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Verisium",
+      "implicits": [],
+      "name": "Runeforged Doubled Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 49,
+          "min": 49
+        },
+        "evasion": {
+          "max": 43,
+          "min": 43
+        }
+      },
+      "requirements": {
+        "dexterity": 24,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 24
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex3VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Doubled Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 61,
+          "min": 61
+        },
+        "evasion": {
+          "max": 56,
+          "min": 56
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+      "implicits": [],
+      "name": "Plate Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 64,
+          "min": 64
+        },
+        "evasion": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame",
+      "implicits": [],
+      "name": "Blacksteel Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 103,
+          "min": 103
+        },
+        "evasion": {
+          "max": 94,
+          "min": 94
+        }
+      },
+      "requirements": {
+        "dexterity": 55,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 55
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Blacksteel Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 36,
+          "min": 36
+        },
+        "evasion": {
+          "max": 33,
+          "min": 33
+        }
+      },
+      "requirements": {
+        "dexterity": 55,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 55
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Verisium",
+      "implicits": [],
+      "name": "Runeforged Plate Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 64,
+          "min": 64
+        },
+        "evasion": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex4VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Plate Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 69,
+          "min": 69
+        },
+        "evasion": {
+          "max": 63,
+          "min": 63
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex5": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex5",
+      "implicits": [],
+      "name": "Burnished Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 73,
+          "min": 73
+        },
+        "evasion": {
+          "max": 66,
+          "min": 66
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex5Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex5Verisium",
+      "implicits": [],
+      "name": "Runeforged Burnished Gauntlets",
+      "properties": {},
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex5VerisiumUnique1": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Burnished Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 36,
+          "min": 36
+        },
+        "evasion": {
+          "max": 33,
+          "min": 33
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex6": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex6",
+      "implicits": [],
+      "name": "Ornate Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "evasion": {
+          "max": 81,
+          "min": 81
+        }
+      },
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDex6Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex6Verisium",
+      "implicits": [],
+      "name": "Runeforged Ornate Gauntlets",
+      "properties": {},
+      "requirements": {
+        "dexterity": 44,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1",
+      "implicits": [],
+      "name": "Grand Manchettes",
+      "properties": {
+        "armour": {
+          "max": 60,
+          "min": 60
+        },
+        "energy_shield": {
+          "max": 17,
+          "min": 17
+        },
+        "evasion": {
+          "max": 54,
+          "min": 54
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 65,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Grand Manchettes",
+      "properties": {
+        "armour": {
+          "max": 15,
+          "min": 15
+        },
+        "energy_shield": {
+          "max": 4,
+          "min": 4
+        },
+        "evasion": {
+          "max": 14,
+          "min": 14
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 65,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Grand Manchettes",
+      "properties": {
+        "armour": {
+          "max": 30,
+          "min": 30
+        },
+        "energy_shield": {
+          "max": 8,
+          "min": 8
+        },
+        "evasion": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 65,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrDexUnique1": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrDexUnique1",
+      "implicits": [],
+      "name": "Ancient Gauntlets",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "evasion": {
+          "max": 81,
+          "min": 81
+        }
+      },
+      "requirements": {
+        "dexterity": 52,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 52
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1",
+      "implicits": [],
+      "name": "Rope Cuffs",
+      "properties": {
+        "armour": {
+          "max": 13,
+          "min": 13
+        },
+        "energy_shield": {
+          "max": 6,
+          "min": 6
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 6,
+        "level": 5,
+        "strength": 6
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel",
+      "implicits": [],
+      "name": "Braided Cuffs",
+      "properties": {
+        "armour": {
+          "max": 64,
+          "min": 64
+        },
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 32,
+        "level": 45,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Endgame",
+      "implicits": [],
+      "name": "Bound Cuffs",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Bound Cuffs",
+      "properties": {
+        "armour": {
+          "max": 84,
+          "min": 84
+        },
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Verisium": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Rope Cuffs",
+      "properties": {
+        "armour": {
+          "max": 13,
+          "min": 13
+        },
+        "energy_shield": {
+          "max": 6,
+          "min": 6
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 6,
+        "level": 5,
+        "strength": 6
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Rope Cuffs",
+      "properties": {
+        "armour": {
+          "max": 33,
+          "min": 33
+        },
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 27,
+        "level": 38,
+        "strength": 27
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2",
+      "implicits": [],
+      "name": "Aged Cuffs",
+      "properties": {
+        "armour": {
+          "max": 27,
+          "min": 27
+        },
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 13,
+        "level": 16,
+        "strength": 13
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Cruel",
+      "implicits": [],
+      "name": "Heirloom Cuffs",
+      "properties": {
+        "armour": {
+          "max": 72,
+          "min": 72
+        },
+        "energy_shield": {
+          "max": 21,
+          "min": 21
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 35,
+        "level": 51,
+        "strength": 35
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+      "implicits": [],
+      "name": "Ancient Cuffs",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 70,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Ancient Cuffs",
+      "properties": {
+        "armour": {
+          "max": 66,
+          "min": 66
+        },
+        "energy_shield": {
+          "max": 18,
+          "min": 18
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 70,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Aged Cuffs",
+      "properties": {
+        "armour": {
+          "max": 27,
+          "min": 27
+        },
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 13,
+        "level": 16,
+        "strength": 13
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Aged Cuffs",
+      "properties": {
+        "armour": {
+          "max": 44,
+          "min": 44
+        },
+        "energy_shield": {
+          "max": 13,
+          "min": 13
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 27,
+        "level": 38,
+        "strength": 27
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3",
+      "implicits": [],
+      "name": "Goldcast Cuffs",
+      "properties": {
+        "armour": {
+          "max": 49,
+          "min": 49
+        },
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 24,
+        "level": 33,
+        "strength": 24
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "vaal_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+      "implicits": [],
+      "name": "Ornate Cuffs",
+      "properties": {
+        "armour": {
+          "max": 82,
+          "min": 82
+        },
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 41,
+        "level": 59,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Ornate Cuffs",
+      "properties": {
+        "armour": {
+          "max": 69,
+          "min": 69
+        },
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 41,
+        "level": 59,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Endgame",
+      "implicits": [],
+      "name": "Gleaming Cuffs",
+      "properties": {
+        "armour": {
+          "max": 94,
+          "min": 94
+        },
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 52,
+        "level": 75,
+        "strength": 52
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Gleaming Cuffs",
+      "properties": {
+        "armour": {
+          "max": 93,
+          "min": 93
+        },
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 52,
+        "level": 75,
+        "strength": 52
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Goldcast Cuffs",
+      "properties": {
+        "armour": {
+          "max": 49,
+          "min": 49
+        },
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 24,
+        "level": 33,
+        "strength": 24
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt3VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Goldcast Cuffs",
+      "properties": {
+        "armour": {
+          "max": 77,
+          "min": 77
+        },
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 55,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+      "implicits": [],
+      "name": "Kalguuran Cuffs",
+      "properties": {
+        "armour": {
+          "max": 64,
+          "min": 64
+        },
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 32,
+        "level": 45,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Endgame",
+      "implicits": [],
+      "name": "Adherent Cuffs",
+      "properties": {
+        "armour": {
+          "max": 98,
+          "min": 98
+        },
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 55,
+        "level": 80,
+        "strength": 55
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Adherent Cuffs",
+      "properties": {
+        "armour": {
+          "max": 39,
+          "min": 39
+        },
+        "energy_shield": {
+          "max": 11,
+          "min": 11
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 55,
+        "level": 80,
+        "strength": 55
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Kalguuran Cuffs",
+      "properties": {
+        "armour": {
+          "max": 64,
+          "min": 64
+        },
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 32,
+        "level": 45,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt4VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Verisium Cuffs",
+      "properties": {
+        "armour": {
+          "max": 73,
+          "min": 73
+        },
+        "energy_shield": {
+          "max": 21,
+          "min": 21
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 55,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt5": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+      "implicits": [],
+      "name": "Righteous Cuffs",
+      "properties": {
+        "armour": {
+          "max": 73,
+          "min": 73
+        },
+        "energy_shield": {
+          "max": 21,
+          "min": 21
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 52,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt5Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Righteous Cuffs",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 52,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt6": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+      "implicits": [],
+      "name": "Signet Cuffs",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrInt6Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Signet Cuffs",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 44,
+        "level": 65,
+        "strength": 44
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/FourGlovesStrIntUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Gloves/FourGlovesStrIntUnique1",
+      "implicits": [],
+      "name": "Tethering Bands",
+      "properties": {
+        "armour": {
+          "max": 98,
+          "min": 98
+        },
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 55,
+        "level": 65,
+        "strength": 55
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Gloves/GlovesDemigods1": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Gloves/GlovesDemigods1",
+      "implicits": [
+        "IncreasedLifeImplicitGlovesDemigods1"
+      ],
+      "name": "Golden Bracers",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "not_for_sale",
+        "demigods",
+        "gloves",
+        "armour",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Gloves"
+}

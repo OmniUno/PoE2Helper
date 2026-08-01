@@ -1,0 +1,203 @@
+{
+  "bases": {
+    "Metadata/Items/Flasks/FourFlaskLife1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Flasks/FourFlaskLife1",
+      "implicits": [],
+      "name": "Lesser Life Flask",
+      "properties": {
+        "charges_max": 60,
+        "charges_per_use": 10,
+        "duration": 30,
+        "life_per_use": 50
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskLife2": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Flasks/FourFlaskLife2",
+      "implicits": [],
+      "name": "Medium Life Flask",
+      "properties": {
+        "charges_max": 65,
+        "charges_per_use": 10,
+        "duration": 50,
+        "life_per_use": 90
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskLife3": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Flasks/FourFlaskLife3",
+      "implicits": [],
+      "name": "Greater Life Flask",
+      "properties": {
+        "charges_max": 70,
+        "charges_per_use": 10,
+        "duration": 40,
+        "life_per_use": 150
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskLife4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Flasks/FourFlaskLife4",
+      "implicits": [],
+      "name": "Grand Life Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 50,
+        "life_per_use": 260
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskLife5": {
+      "drop_level": 23,
+      "id": "Metadata/Items/Flasks/FourFlaskLife5",
+      "implicits": [],
+      "name": "Giant Life Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 40,
+        "life_per_use": 340
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskLife6": {
+      "drop_level": 30,
+      "id": "Metadata/Items/Flasks/FourFlaskLife6",
+      "implicits": [],
+      "name": "Colossal Life Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 40,
+        "life_per_use": 450
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskLife7": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Flasks/FourFlaskLife7",
+      "implicits": [],
+      "name": "Gargantuan Life Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 50,
+        "life_per_use": 710
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskLife8": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Flasks/FourFlaskLife8",
+      "implicits": [],
+      "name": "Transcendent Life Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 40,
+        "life_per_use": 840
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    },
+    "Metadata/Items/Flasks/FourFlaskLife9": {
+      "drop_level": 60,
+      "id": "Metadata/Items/Flasks/FourFlaskLife9",
+      "implicits": [],
+      "name": "Ultimate Life Flask",
+      "properties": {
+        "charges_max": 75,
+        "charges_per_use": 10,
+        "duration": 30,
+        "life_per_use": 920
+      },
+      "requirements": {},
+      "size": [
+        1,
+        2
+      ],
+      "tags": [
+        "life_flask",
+        "flask",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Life Flasks"
+}

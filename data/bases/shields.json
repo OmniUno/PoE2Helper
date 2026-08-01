@@ -1,0 +1,5126 @@
+{
+  "bases": {
+    "Metadata/Items/Armours/Shields/FourShieldDemigod": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldDemigod",
+      "implicits": [],
+      "name": "Golden Shield",
+      "properties": {
+        "block": 25,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr1",
+      "implicits": [],
+      "name": "Splintered Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 18,
+          "min": 18
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr10": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr10",
+      "implicits": [],
+      "name": "Ancestor Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 160,
+          "min": 160
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 71
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr10Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr10Endgame",
+      "implicits": [],
+      "name": "Tawhoan Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 264,
+          "min": 264
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 115
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr10EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr10EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Tawhoan Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 112,
+          "min": 112
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 115
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr10Verisium": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr10Verisium",
+      "implicits": [],
+      "name": "Runeforged Ancestor Tower Shield",
+      "properties": {
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 71
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr11",
+      "implicits": [],
+      "name": "Phalanx Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 166,
+          "min": 166
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 74
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr11Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr11Verisium",
+      "implicits": [],
+      "name": "Runeforged Phalanx Tower Shield",
+      "properties": {
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 74
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr12": {
+      "drop_level": 58,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr12",
+      "implicits": [],
+      "name": "Defiant Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 183,
+          "min": 183
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 58,
+        "strength": 82
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr12Verisium": {
+      "drop_level": 58,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr12Verisium",
+      "implicits": [],
+      "name": "Runeforged Defiant Tower Shield",
+      "properties": {
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 58,
+        "strength": 82
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr13",
+      "implicits": [],
+      "name": "Blacksteel Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 203,
+          "min": 203
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr13Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr13Verisium",
+      "implicits": [],
+      "name": "Runeforged Blacksteel Tower Shield",
+      "properties": {
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr13VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr13VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Blacksteel Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 102,
+          "min": 102
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr1Verisium",
+      "implicits": [],
+      "name": "Runeforged Splintered Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 18,
+          "min": 18
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Splintered Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 100,
+          "min": 100
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr2": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr2",
+      "implicits": [],
+      "name": "Painted Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 33,
+          "min": 33
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 11
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr2Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr2Cruel",
+      "implicits": [],
+      "name": "Aged Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 145,
+          "min": 145
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 64
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr2Verisium": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr2Verisium",
+      "implicits": [],
+      "name": "Runeforged Painted Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 33,
+          "min": 33
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 11
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Painted Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 63,
+          "min": 63
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr3": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr3",
+      "implicits": [],
+      "name": "Braced Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 50,
+          "min": 50
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 19
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr3Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+      "implicits": [],
+      "name": "Metalworked Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 154,
+          "min": 154
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 69
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr3Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr3Endgame",
+      "implicits": [],
+      "name": "Royal Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 203,
+          "min": 203
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr3EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr3EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Royal Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 193,
+          "min": 193
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr3Verisium": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr3Verisium",
+      "implicits": [],
+      "name": "Runeforged Braced Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 50,
+          "min": 50
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 19
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Braced Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 88,
+          "min": 88
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr4",
+      "implicits": [],
+      "name": "Barricade Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 62,
+          "min": 62
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 25
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr4Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr4Verisium",
+      "implicits": [],
+      "name": "Runeforged Barricade Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 62,
+          "min": 62
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 25
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Barricade Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 94,
+          "min": 94
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr5": {
+      "drop_level": 21,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr5",
+      "implicits": [],
+      "name": "Effigial Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 76,
+          "min": 76
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 21,
+        "strength": 32
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr5Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+      "implicits": [],
+      "name": "Cultist Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 163,
+          "min": 163
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 73
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr5Verisium": {
+      "drop_level": 21,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr5Verisium",
+      "implicits": [],
+      "name": "Runeforged Effigial Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 76,
+          "min": 76
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 21,
+        "strength": 32
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Effigial Tower Shield",
+      "properties": {
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr6": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr6",
+      "implicits": [],
+      "name": "Rampart Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 42
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr6Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr6Cruel",
+      "implicits": [],
+      "name": "Bulwark Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 171,
+          "min": 171
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 77
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr6CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr6CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Bulwark Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 144,
+          "min": 144
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 77
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr6Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+      "implicits": [],
+      "name": "Fortress Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 223,
+          "min": 223
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 99
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr6EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Fortress Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 156,
+          "min": 156
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 99
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr6Verisium": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr6Verisium",
+      "implicits": [],
+      "name": "Runeforged Rampart Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 42
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Rampart Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 98,
+          "min": 98
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 58
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr7",
+      "implicits": [],
+      "name": "Heraldric Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 111,
+          "min": 111
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 48
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "vaal_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr7Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr7Cruel",
+      "implicits": [],
+      "name": "Noble Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 186,
+          "min": 186
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 83
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr7CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr7CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Noble Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 171,
+          "min": 171
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 83
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr7Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr7Verisium",
+      "implicits": [],
+      "name": "Runeforged Heraldric Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 111,
+          "min": 111
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 48
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "vaal_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Heraldric Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 96,
+          "min": 96
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 71
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "vaal_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr8": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr8",
+      "implicits": [],
+      "name": "Stone Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 119,
+          "min": 119
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 36,
+        "strength": 52
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "vaal_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr8Cruel": {
+      "drop_level": 61,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr8Cruel",
+      "implicits": [],
+      "name": "Goldworked Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 192,
+          "min": 192
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 61,
+        "strength": 86
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr8CruelVerisium": {
+      "drop_level": 61,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr8CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Goldworked Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 153,
+          "min": 153
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 61,
+        "strength": 86
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr8Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr8Endgame",
+      "implicits": [],
+      "name": "Vaal Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 244,
+          "min": 244
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 107
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Vaal Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 221,
+          "min": 221
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 107
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisiumUnique1": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Vaal Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 203,
+          "min": 203
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 107
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr8Verisium": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr8Verisium",
+      "implicits": [],
+      "name": "Runeforged Stone Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 119,
+          "min": 119
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 36,
+        "strength": 52
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "vaal_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr9",
+      "implicits": [],
+      "name": "Crucible Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 145,
+          "min": 145
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 64
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr9Verisium",
+      "implicits": [],
+      "name": "Runeforged Crucible Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 145,
+          "min": 145
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 64
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Crucible Tower Shield",
+      "properties": {
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique2",
+      "implicits": [
+        "SvalinnVerisiumImplicitRunicWardOnBlock1"
+      ],
+      "name": "Runemastered Crucible Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 100,
+          "min": 100
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique3",
+      "implicits": [],
+      "name": "Runemastered Crucible Tower Shield",
+      "properties": {
+        "block": 26,
+        "evasion": {
+          "max": 148,
+          "min": 148
+        },
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4",
+      "implicits": [
+        "SvalinnVerisiumImplicitManaBeforeLife1"
+      ],
+      "name": "Runemastered Crucible Tower Shield",
+      "properties": {
+        "armour": {
+          "max": 162,
+          "min": 162
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex1",
+      "implicits": [],
+      "name": "Hardwood Targe",
+      "properties": {
+        "armour": {
+          "max": 10,
+          "min": 10
+        },
+        "block": 25,
+        "evasion": {
+          "max": 7,
+          "min": 7
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "ezomyte_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex10": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+      "implicits": [],
+      "name": "Aureate Targe",
+      "properties": {
+        "armour": {
+          "max": 99,
+          "min": 99
+        },
+        "block": 25,
+        "evasion": {
+          "max": 90,
+          "min": 90
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 0,
+        "level": 57,
+        "strength": 45
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex10Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex10Endgame",
+      "implicits": [],
+      "name": "Golden Targe",
+      "properties": {
+        "armour": {
+          "max": 145,
+          "min": 145
+        },
+        "block": 25,
+        "evasion": {
+          "max": 132,
+          "min": 132
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex10EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex10EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Golden Targe",
+      "properties": {
+        "armour": {
+          "max": 57,
+          "min": 57
+        },
+        "block": 25,
+        "evasion": {
+          "max": 52,
+          "min": 52
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex10Verisium": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex10Verisium",
+      "implicits": [],
+      "name": "Runeforged Aureate Targe",
+      "properties": {
+        "block": 25,
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 45,
+        "intelligence": 0,
+        "level": 57,
+        "strength": 45
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex11": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+      "implicits": [],
+      "name": "Grand Targe",
+      "properties": {
+        "armour": {
+          "max": 112,
+          "min": 112
+        },
+        "block": 25,
+        "evasion": {
+          "max": 102,
+          "min": 102
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex11Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex11Verisium",
+      "implicits": [],
+      "name": "Runeforged Grand Targe",
+      "properties": {
+        "block": 25,
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex1Cruel",
+      "implicits": [],
+      "name": "Ironwood Targe",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        },
+        "block": 25,
+        "evasion": {
+          "max": 72,
+          "min": 72
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex1Verisium",
+      "implicits": [],
+      "name": "Runeforged Hardwood Targe",
+      "properties": {
+        "armour": {
+          "max": 10,
+          "min": 10
+        },
+        "block": 25,
+        "evasion": {
+          "max": 7,
+          "min": 7
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Hardwood Targe",
+      "properties": {
+        "armour": {
+          "max": 55,
+          "min": 55
+        },
+        "block": 25,
+        "evasion": {
+          "max": 49,
+          "min": 49
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex2": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex2",
+      "implicits": [],
+      "name": "Pelage Targe",
+      "properties": {
+        "armour": {
+          "max": 21,
+          "min": 21
+        },
+        "block": 25,
+        "evasion": {
+          "max": 17,
+          "min": 17
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 9,
+        "intelligence": 0,
+        "level": 8,
+        "strength": 9
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "ezomyte_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+      "implicits": [],
+      "name": "Fur-lined Targe",
+      "properties": {
+        "armour": {
+          "max": 85,
+          "min": 85
+        },
+        "block": 25,
+        "evasion": {
+          "max": 76,
+          "min": 76
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 38
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+      "implicits": [],
+      "name": "Mammoth Targe",
+      "properties": {
+        "armour": {
+          "max": 112,
+          "min": 112
+        },
+        "block": 25,
+        "evasion": {
+          "max": 102,
+          "min": 102
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Mammoth Targe",
+      "properties": {
+        "armour": {
+          "max": 106,
+          "min": 106
+        },
+        "block": 25,
+        "evasion": {
+          "max": 97,
+          "min": 97
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex2Verisium": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex2Verisium",
+      "implicits": [],
+      "name": "Runeforged Pelage Targe",
+      "properties": {
+        "armour": {
+          "max": 21,
+          "min": 21
+        },
+        "block": 25,
+        "evasion": {
+          "max": 17,
+          "min": 17
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 9,
+        "intelligence": 0,
+        "level": 8,
+        "strength": 9
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+      "implicits": [],
+      "name": "Studded Targe",
+      "properties": {
+        "armour": {
+          "max": 34,
+          "min": 34
+        },
+        "block": 25,
+        "evasion": {
+          "max": 29,
+          "min": 29
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 15,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 15
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "maraketh_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex3Cruel",
+      "implicits": [],
+      "name": "Mercenary Targe",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "block": 25,
+        "evasion": {
+          "max": 81,
+          "min": 81
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 40,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 40
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex3Verisium",
+      "implicits": [],
+      "name": "Runeforged Studded Targe",
+      "properties": {
+        "armour": {
+          "max": 34,
+          "min": 34
+        },
+        "block": 25,
+        "evasion": {
+          "max": 29,
+          "min": 29
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 15,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 15
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex4": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4",
+      "implicits": [],
+      "name": "Crescent Targe",
+      "properties": {
+        "armour": {
+          "max": 50,
+          "min": 50
+        },
+        "block": 25,
+        "evasion": {
+          "max": 44,
+          "min": 44
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 22
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "maraketh_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4Cruel",
+      "implicits": [],
+      "name": "Polished Targe",
+      "properties": {
+        "armour": {
+          "max": 94,
+          "min": 94
+        },
+        "block": 25,
+        "evasion": {
+          "max": 85,
+          "min": 85
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 42,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 42
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Polished Targe",
+      "properties": {
+        "armour": {
+          "max": 79,
+          "min": 79
+        },
+        "block": 25,
+        "evasion": {
+          "max": 72,
+          "min": 72
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 42,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 42
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4Endgame",
+      "implicits": [],
+      "name": "Baroque Targe",
+      "properties": {
+        "armour": {
+          "max": 123,
+          "min": 123
+        },
+        "block": 25,
+        "evasion": {
+          "max": 112,
+          "min": 112
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 54
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Baroque Targe",
+      "properties": {
+        "armour": {
+          "max": 86,
+          "min": 86
+        },
+        "block": 25,
+        "evasion": {
+          "max": 78,
+          "min": 78
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 54
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex4Verisium": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4Verisium",
+      "implicits": [],
+      "name": "Runeforged Crescent Targe",
+      "properties": {
+        "armour": {
+          "max": 50,
+          "min": 50
+        },
+        "block": 25,
+        "evasion": {
+          "max": 44,
+          "min": 44
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 22
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Crescent Targe",
+      "properties": {
+        "armour": {
+          "max": 52,
+          "min": 52
+        },
+        "block": 25,
+        "evasion": {
+          "max": 46,
+          "min": 46
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+      "implicits": [],
+      "name": "Chiseled Targe",
+      "properties": {
+        "armour": {
+          "max": 61,
+          "min": 61
+        },
+        "block": 25,
+        "evasion": {
+          "max": 54,
+          "min": 54
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 27
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "vaal_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex5Cruel",
+      "implicits": [],
+      "name": "Stone Targe",
+      "properties": {
+        "armour": {
+          "max": 102,
+          "min": 102
+        },
+        "block": 25,
+        "evasion": {
+          "max": 93,
+          "min": 93
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 46,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 46
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Stone Targe",
+      "properties": {
+        "armour": {
+          "max": 94,
+          "min": 94
+        },
+        "block": 25,
+        "evasion": {
+          "max": 85,
+          "min": 85
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 46,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 46
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex5Verisium",
+      "implicits": [],
+      "name": "Runeforged Chiseled Targe",
+      "properties": {
+        "armour": {
+          "max": 61,
+          "min": 61
+        },
+        "block": 25,
+        "evasion": {
+          "max": 54,
+          "min": 54
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 27
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "vaal_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex6": {
+      "drop_level": 37,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex6",
+      "implicits": [],
+      "name": "Feathered Targe",
+      "properties": {
+        "armour": {
+          "max": 67,
+          "min": 67
+        },
+        "block": 25,
+        "evasion": {
+          "max": 60,
+          "min": 60
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 30,
+        "intelligence": 0,
+        "level": 37,
+        "strength": 30
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "vaal_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex6Cruel": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex6Cruel",
+      "implicits": [],
+      "name": "Avian Targe",
+      "properties": {
+        "armour": {
+          "max": 107,
+          "min": 107
+        },
+        "block": 25,
+        "evasion": {
+          "max": 97,
+          "min": 97
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 48
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex6CruelVerisium": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex6CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Avian Targe",
+      "properties": {
+        "armour": {
+          "max": 86,
+          "min": 86
+        },
+        "block": 25,
+        "evasion": {
+          "max": 78,
+          "min": 78
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 48
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+      "implicits": [],
+      "name": "Soaring Targe",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "block": 25,
+        "evasion": {
+          "max": 122,
+          "min": 122
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 59
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex6EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Soaring Targe",
+      "properties": {
+        "armour": {
+          "max": 113,
+          "min": 113
+        },
+        "block": 25,
+        "evasion": {
+          "max": 103,
+          "min": 103
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 59
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex6Verisium": {
+      "drop_level": 37,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex6Verisium",
+      "implicits": [],
+      "name": "Runeforged Feathered Targe",
+      "properties": {
+        "armour": {
+          "max": 67,
+          "min": 67
+        },
+        "block": 25,
+        "evasion": {
+          "max": 60,
+          "min": 60
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 30,
+        "intelligence": 0,
+        "level": 37,
+        "strength": 30
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "vaal_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex7": {
+      "drop_level": 46,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+      "implicits": [],
+      "name": "Stratified Targe",
+      "properties": {
+        "armour": {
+          "max": 82,
+          "min": 82
+        },
+        "block": 25,
+        "evasion": {
+          "max": 74,
+          "min": 74
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 37,
+        "intelligence": 0,
+        "level": 46,
+        "strength": 37
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex7Verisium": {
+      "drop_level": 46,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex7Verisium",
+      "implicits": [],
+      "name": "Runeforged Stratified Targe",
+      "properties": {
+        "armour": {
+          "max": 82,
+          "min": 82
+        },
+        "block": 25,
+        "evasion": {
+          "max": 74,
+          "min": 74
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 37,
+        "intelligence": 0,
+        "level": 46,
+        "strength": 37
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex8": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex8",
+      "implicits": [],
+      "name": "Carved Targe",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "block": 25,
+        "evasion": {
+          "max": 81,
+          "min": 81
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 40,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 40
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex8Verisium": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex8Verisium",
+      "implicits": [],
+      "name": "Runeforged Carved Targe",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "block": 25,
+        "evasion": {
+          "max": 81,
+          "min": 81
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 40,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 40
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex9": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+      "implicits": [],
+      "name": "Mosaic Targe",
+      "properties": {
+        "armour": {
+          "max": 91,
+          "min": 91
+        },
+        "block": 25,
+        "evasion": {
+          "max": 82,
+          "min": 82
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 41
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDex9Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDex9Verisium",
+      "implicits": [],
+      "name": "Runeforged Mosaic Targe",
+      "properties": {
+        "block": 25,
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 41
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1",
+      "implicits": [],
+      "name": "Venerable Defender",
+      "properties": {
+        "armour": {
+          "max": 107,
+          "min": 107
+        },
+        "block": 28,
+        "evasion": {
+          "max": 97,
+          "min": 97
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 64
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1Verisium": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1Verisium",
+      "implicits": [],
+      "name": "[DNT] Venerable Defender",
+      "properties": {
+        "armour": {
+          "max": 107,
+          "min": 107
+        },
+        "block": 25,
+        "evasion": {
+          "max": 97,
+          "min": 97
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 62,
+        "strength": 64
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Venerable Defender",
+      "properties": {
+        "armour": {
+          "max": 203,
+          "min": 203
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 107
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique2",
+      "implicits": [],
+      "name": "Runemastered Venerable Defender",
+      "properties": {
+        "block": 25,
+        "energy_shield": {
+          "max": 135,
+          "min": 135
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 107,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique4": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique4",
+      "implicits": [],
+      "name": "Runemastered Venerable Defender",
+      "properties": {
+        "armour": {
+          "max": 112,
+          "min": 112
+        },
+        "block": 25,
+        "evasion": {
+          "max": 102,
+          "min": 102
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 67,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 67
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_dex_armour",
+        "str_dex_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt1",
+      "implicits": [],
+      "name": "Blazon Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 10,
+          "min": 10
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 6,
+          "min": 6
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "ezomyte_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt10": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt10",
+      "implicits": [],
+      "name": "Empyreal Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 99,
+          "min": 99
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 28,
+          "min": 28
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 45,
+        "level": 57,
+        "strength": 45
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt10Verisium": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt10Verisium",
+      "implicits": [],
+      "name": "Runeforged Empyreal Crest Shield",
+      "properties": {
+        "block": 25,
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 45,
+        "level": 57,
+        "strength": 45
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt11": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt11",
+      "implicits": [],
+      "name": "Deified Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 112,
+          "min": 112
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 31,
+          "min": 31
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt11Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt11Verisium",
+      "implicits": [],
+      "name": "Runeforged Deified Crest Shield",
+      "properties": {
+        "block": 25,
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt1Cruel",
+      "implicits": [],
+      "name": "Painted Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Blazon Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 10,
+          "min": 10
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 6,
+          "min": 6
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt1VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Blazon Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 43,
+          "min": 43
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 13,
+          "min": 13
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 32,
+        "level": 40,
+        "strength": 32
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt2": {
+      "drop_level": 7,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+      "implicits": [],
+      "name": "Sigil Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 20,
+          "min": 20
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 9,
+          "min": 9
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 8,
+        "level": 7,
+        "strength": 8
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "ezomyte_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+      "implicits": [],
+      "name": "Engraved Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 85,
+          "min": 85
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 24,
+          "min": 24
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 48,
+        "strength": 38
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+      "implicits": [],
+      "name": "Intricate Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 112,
+          "min": 112
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 31,
+          "min": 31
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Intricate Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 106,
+          "min": 106
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 29,
+          "min": 29
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Intricate Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 78,
+          "min": 78
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt2Verisium": {
+      "drop_level": 7,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Sigil Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 20,
+          "min": 20
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 9,
+          "min": 9
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 8,
+        "level": 7,
+        "strength": 8
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Sigil Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 65,
+          "min": 65
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 32,
+        "level": 40,
+        "strength": 32
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "ezomyte_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+      "implicits": [],
+      "name": "Emblem Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 34,
+          "min": 34
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 15,
+        "level": 16,
+        "strength": 15
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "maraketh_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt3Cruel",
+      "implicits": [],
+      "name": "Descry Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 89,
+          "min": 89
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 40,
+        "level": 51,
+        "strength": 40
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Emblem Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 34,
+          "min": 34
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 15,
+        "level": 16,
+        "strength": 15
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Emblem Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 48,
+          "min": 48
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 14,
+          "min": 14
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 31,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt4": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+      "implicits": [],
+      "name": "Jingling Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 53,
+          "min": 53
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 17,
+          "min": 17
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 28,
+        "strength": 23
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "maraketh_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt4Cruel",
+      "implicits": [],
+      "name": "Dekharan Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 94,
+          "min": 94
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 42,
+        "level": 54,
+        "strength": 42
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Dekharan Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 79,
+          "min": 79
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 42,
+        "level": 54,
+        "strength": 42
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt4Endgame",
+      "implicits": [],
+      "name": "Sekheman Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 123,
+          "min": 123
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 34,
+          "min": 34
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 70,
+        "strength": 54
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Sekheman Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 86,
+          "min": 86
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 24,
+          "min": 24
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 70,
+        "strength": 54
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt4Verisium": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Jingling Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 53,
+          "min": 53
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 17,
+          "min": 17
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 28,
+        "strength": 23
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Jingling Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 41,
+          "min": 41
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 31,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "maraketh_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+      "implicits": [],
+      "name": "Sectarian Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 61,
+          "min": 61
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 27,
+        "level": 33,
+        "strength": 27
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "vaal_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+      "implicits": [],
+      "name": "Quartered Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 102,
+          "min": 102
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 29,
+          "min": 29
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 46,
+        "level": 59,
+        "strength": 46
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Quartered Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 94,
+          "min": 94
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 46,
+        "level": 59,
+        "strength": 46
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Sectarian Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 61,
+          "min": 61
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 27,
+        "level": 33,
+        "strength": 27
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "vaal_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt6": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt6",
+      "implicits": [],
+      "name": "Omen Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 66,
+          "min": 66
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 20,
+          "min": 20
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 30,
+        "level": 36,
+        "strength": 30
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "vaal_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+      "implicits": [],
+      "name": "Glowering Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 107,
+          "min": 107
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 62,
+        "strength": 48
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt6CruelVerisium": {
+      "drop_level": 62,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt6CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Glowering Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 86,
+          "min": 86
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 24,
+          "min": 24
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 62,
+        "strength": 48
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+      "implicits": [],
+      "name": "Vaal Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 134,
+          "min": 134
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 59,
+        "level": 75,
+        "strength": 59
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt6EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Vaal Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 126,
+          "min": 126
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 35,
+          "min": 35
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 59,
+        "level": 75,
+        "strength": 59
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt6Verisium": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Omen Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 66,
+          "min": 66
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 20,
+          "min": 20
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 30,
+        "level": 36,
+        "strength": 30
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "vaal_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Omen Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 42,
+          "min": 42
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 12,
+          "min": 12
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 48,
+        "strength": 38
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "vaal_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt7": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+      "implicits": [],
+      "name": "Wayward Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt7Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt7Endgame",
+      "implicits": [],
+      "name": "Blacksteel Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 145,
+          "min": 145
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 40,
+          "min": 40
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 63,
+        "level": 80,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt7EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt7EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Blacksteel Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 52,
+          "min": 52
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 15,
+          "min": 15
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 63,
+        "level": 80,
+        "strength": 63
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt7Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt7Verisium",
+      "implicits": [],
+      "name": "Runeforged Wayward Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt8": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+      "implicits": [],
+      "name": "Seer Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 88,
+          "min": 88
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 39,
+        "level": 50,
+        "strength": 39
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "karui_basetype",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt8Verisium": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt8Verisium",
+      "implicits": [],
+      "name": "Runeforged Seer Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 88,
+          "min": 88
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 39,
+        "level": 50,
+        "strength": 39
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "karui_basetype",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt9": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt9",
+      "implicits": [],
+      "name": "Stoic Crest Shield",
+      "properties": {
+        "armour": {
+          "max": 91,
+          "min": 91
+        },
+        "block": 25,
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        },
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 41,
+        "level": 52,
+        "strength": 41
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrInt9Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrInt9Verisium",
+      "implicits": [],
+      "name": "Runeforged Stoic Crest Shield",
+      "properties": {
+        "block": 25,
+        "movement_speed": -150
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 41,
+        "level": 52,
+        "strength": 41
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "str_int_armour",
+        "str_int_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrUnique1": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrUnique1",
+      "implicits": [],
+      "name": "Glacial Fortress",
+      "properties": {
+        "armour": {
+          "max": 223,
+          "min": 223
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 99
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/FourShieldStrUnique1VerisiumUnique1": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Shields/FourShieldStrUnique1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Glacial Fortress",
+      "properties": {
+        "armour": {
+          "max": 203,
+          "min": 203
+        },
+        "block": 26,
+        "movement_speed": -300
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 99
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "str_armour",
+        "str_shield",
+        "runeforged",
+        "shield",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Shields/ShieldDemigods": {
+      "drop_level": 15,
+      "id": "Metadata/Items/Armours/Shields/ShieldDemigods",
+      "implicits": [
+        "ChaosResistDemigodsTorchImplicit"
+      ],
+      "name": "Golden Flame",
+      "properties": {
+        "block": 25
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 15,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "not_for_sale",
+        "demigods",
+        "shield",
+        "armour",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Shields"
+}

@@ -1,0 +1,8240 @@
+{
+  "item_class": "Staves",
+  "mods": {
+    "ChaosDamagePrefixOnTwoHandWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnTwoHandWeapon1",
+      "name": "Impure",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 68,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(50-68)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnTwoHandWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnTwoHandWeapon2",
+      "name": "Tainted",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 88,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(69-88)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnTwoHandWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnTwoHandWeapon3",
+      "name": "Clouded",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 108,
+          "min": 89
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(89-108)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnTwoHandWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnTwoHandWeapon4",
+      "name": "Darkened",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 128,
+          "min": 109
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(109-128)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnTwoHandWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnTwoHandWeapon5",
+      "name": "Malignant",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 148,
+          "min": 129
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(129-148)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnTwoHandWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnTwoHandWeapon6",
+      "name": "Vile",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 188,
+          "min": 149
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(149-188)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnTwoHandWeapon7": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnTwoHandWeapon7",
+      "name": "Twisted",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 208,
+          "min": 189
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(189-208)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnTwoHandWeapon8": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnTwoHandWeapon8",
+      "name": "Malevolent",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 238,
+          "min": 209
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(209-238)% increased [Chaos] Damage"
+    },
+    "ColdDamagePrefixOnTwoHandWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnTwoHandWeapon1",
+      "name": "Bitter",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 68,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(50-68)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnTwoHandWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnTwoHandWeapon2",
+      "name": "Biting",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 88,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(69-88)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnTwoHandWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnTwoHandWeapon3",
+      "name": "Alpine",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 108,
+          "min": 89
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(89-108)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnTwoHandWeapon4_": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnTwoHandWeapon4_",
+      "name": "Snowy",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 128,
+          "min": 109
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(109-128)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnTwoHandWeapon5_": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnTwoHandWeapon5_",
+      "name": "Hailing",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 148,
+          "min": 129
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(129-148)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnTwoHandWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnTwoHandWeapon6",
+      "name": "Arctic",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 188,
+          "min": 149
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(149-188)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnTwoHandWeapon7": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnTwoHandWeapon7",
+      "name": "Crystalline",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 208,
+          "min": 189
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(189-208)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnTwoHandWeapon8": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnTwoHandWeapon8",
+      "name": "Cryomancer's",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 238,
+          "min": 209
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(209-238)% increased [Cold] Damage"
+    },
+    "CorruptionFreezeDamageIncrease1": {
+      "affix": "corrupted",
+      "group": "FreezeDamageIncrease",
+      "id": "CorruptionFreezeDamageIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "hit_damage_freeze_multiplier_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "text": "(20-30)% increased [Freeze|Freeze] Buildup"
+    },
+    "CorruptionGlobalChaosSpellGemsLevel1": {
+      "affix": "corrupted",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionGlobalChaosSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Chaos|Chaos] [Spell|Spell] Skills"
+    },
+    "CorruptionGlobalColdSpellGemsLevel1": {
+      "affix": "corrupted",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionGlobalColdSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Cold|Cold] [Spell|Spell] Skills"
+    },
+    "CorruptionGlobalFireSpellGemsLevel1": {
+      "affix": "corrupted",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionGlobalFireSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Fire|Fire] [Spell|Spell] Skills"
+    },
+    "CorruptionGlobalLightningSpellGemsLevel1": {
+      "affix": "corrupted",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionGlobalLightningSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Lightning|Lightning] [Spell|Spell] Skills"
+    },
+    "CorruptionGlobalPhysicalSpellGemsLevel1": {
+      "affix": "corrupted",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionGlobalPhysicalSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Physical|Physical] [Spell|Spell] Skills"
+    },
+    "CorruptionIgniteChanceIncrease1": {
+      "affix": "corrupted",
+      "group": "IgniteChanceIncrease",
+      "id": "CorruptionIgniteChanceIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "ignite_chance_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "text": "(20-30)% increased [Flammability] [BuffMagnitude|Magnitude]"
+    },
+    "CorruptionIncreasedCastSpeed1": {
+      "affix": "corrupted",
+      "group": "IncreasedCastSpeed",
+      "id": "CorruptionIncreasedCastSpeed1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(10-15)% increased Cast Speed"
+    },
+    "CorruptionLifeGainedFromEnemyDeath1": {
+      "affix": "corrupted",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "CorruptionLifeGainedFromEnemyDeath1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (20-25) Life per enemy killed"
+    },
+    "CorruptionManaGainedFromEnemyDeath1": {
+      "affix": "corrupted",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "CorruptionManaGainedFromEnemyDeath1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 15,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (10-15) Mana per enemy killed"
+    },
+    "CorruptionReducedLocalAttributeRequirements1": {
+      "affix": "corrupted",
+      "group": "LocalAttributeRequirements",
+      "id": "CorruptionReducedLocalAttributeRequirements1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -10,
+          "min": -20
+        }
+      ],
+      "tags": [],
+      "text": "(20-10)% reduced [Attributes|Attribute] Requirements"
+    },
+    "CorruptionShockChanceIncrease1": {
+      "affix": "corrupted",
+      "group": "ShockChanceIncrease",
+      "id": "CorruptionShockChanceIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "shock_chance_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "text": "(20-30)% increased chance to [Shock]"
+    },
+    "CorruptionSpellCriticalStrikeChance1": {
+      "affix": "corrupted",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "CorruptionSpellCriticalStrikeChance1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(20-30)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "CorruptionSpellDamageOnTwoHandWeapon1": {
+      "affix": "corrupted",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "CorruptionSpellDamageOnTwoHandWeapon1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 60,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(40-60)% increased [Spell] Damage"
+    },
+    "CorruptionUpgradeFreezeDamageIncrease1": {
+      "affix": "unique",
+      "group": "FreezeDamageIncrease",
+      "id": "CorruptionUpgradeFreezeDamageIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "hit_damage_freeze_multiplier_+%",
+          "max": 75,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "text": "(50-75)% increased [Freeze|Freeze] Buildup"
+    },
+    "CorruptionUpgradeGlobalChaosSpellGemsLevel1": {
+      "affix": "unique",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionUpgradeGlobalChaosSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Chaos|Chaos] [Spell|Spell] Skills"
+    },
+    "CorruptionUpgradeGlobalColdSpellGemsLevel1": {
+      "affix": "unique",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionUpgradeGlobalColdSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Cold|Cold] [Spell|Spell] Skills"
+    },
+    "CorruptionUpgradeGlobalFireSpellGemsLevel1": {
+      "affix": "unique",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionUpgradeGlobalFireSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Fire|Fire] [Spell|Spell] Skills"
+    },
+    "CorruptionUpgradeGlobalLightningSpellGemsLevel1": {
+      "affix": "unique",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionUpgradeGlobalLightningSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Lightning|Lightning] [Spell|Spell] Skills"
+    },
+    "CorruptionUpgradeGlobalPhysicalSpellGemsLevel1": {
+      "affix": "unique",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "CorruptionUpgradeGlobalPhysicalSpellGemsLevel1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Physical|Physical] [Spell|Spell] Skills"
+    },
+    "CorruptionUpgradeIgniteChanceIncrease1": {
+      "affix": "unique",
+      "group": "IgniteEffect",
+      "id": "CorruptionUpgradeIgniteChanceIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_ignite_effect_+%",
+          "max": 65,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "upgraded_corruption_mod",
+        "damage",
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "text": "(45-65)% increased [Ignite|Ignite] [BuffMagnitude|Magnitude]"
+    },
+    "CorruptionUpgradeIncreasedCastSpeed1": {
+      "affix": "unique",
+      "group": "IncreasedCastSpeed",
+      "id": "CorruptionUpgradeIncreasedCastSpeed1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 35,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "upgraded_corruption_mod",
+        "caster",
+        "speed"
+      ],
+      "text": "(20-35)% increased Cast Speed"
+    },
+    "CorruptionUpgradeJewelChaosResist1": {
+      "affix": "unique",
+      "group": "ChaosResistance",
+      "id": "CorruptionUpgradeJewelChaosResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 13,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "upgraded_corruption_mod",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(10-13)% to [Resistances|Chaos Resistance]"
+    },
+    "CorruptionUpgradeJewelColdResist1": {
+      "affix": "unique",
+      "group": "ColdResistance",
+      "id": "CorruptionUpgradeJewelColdResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Cold Resistance]"
+    },
+    "CorruptionUpgradeJewelDexterity1": {
+      "affix": "unique",
+      "group": "Dexterity",
+      "id": "CorruptionUpgradeJewelDexterity1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Dexterity|Dexterity]"
+    },
+    "CorruptionUpgradeJewelFireResist1": {
+      "affix": "unique",
+      "group": "FireResistance",
+      "id": "CorruptionUpgradeJewelFireResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Fire Resistance]"
+    },
+    "CorruptionUpgradeJewelIntelligence1": {
+      "affix": "unique",
+      "group": "Intelligence",
+      "id": "CorruptionUpgradeJewelIntelligence1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Intelligence|Intelligence]"
+    },
+    "CorruptionUpgradeJewelLightningResist1": {
+      "affix": "unique",
+      "group": "LightningResistance",
+      "id": "CorruptionUpgradeJewelLightningResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Lightning Resistance]"
+    },
+    "CorruptionUpgradeJewelStrength1": {
+      "affix": "unique",
+      "group": "Strength",
+      "id": "CorruptionUpgradeJewelStrength1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Strength|Strength]"
+    },
+    "CorruptionUpgradeLifeGainedFromEnemyDeath1": {
+      "affix": "unique",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "CorruptionUpgradeLifeGainedFromEnemyDeath1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 55,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "resource",
+        "upgraded_corruption_mod",
+        "life"
+      ],
+      "text": "Gain (40-55) Life per enemy killed"
+    },
+    "CorruptionUpgradeManaGainedFromEnemyDeath1": {
+      "affix": "unique",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "CorruptionUpgradeManaGainedFromEnemyDeath1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "upgraded_corruption_mod",
+        "mana"
+      ],
+      "text": "Gain (20-30) Mana per enemy killed"
+    },
+    "CorruptionUpgradeReducedLocalAttributeRequirements1": {
+      "affix": "unique",
+      "group": "LocalAttributeRequirements",
+      "id": "CorruptionUpgradeReducedLocalAttributeRequirements1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -30,
+          "min": -50
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod"
+      ],
+      "text": "(50-30)% reduced [Attributes|Attribute] Requirements"
+    },
+    "CorruptionUpgradeShockChanceIncrease1": {
+      "affix": "unique",
+      "group": "ShockEffect",
+      "id": "CorruptionUpgradeShockChanceIncrease1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "shock_effect_+%",
+          "max": 50,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "text": "(25-50)% increased [BuffMagnitude|Magnitude] of [Shock|Shock] you inflict"
+    },
+    "CorruptionUpgradeSpellCriticalStrikeChance1": {
+      "affix": "unique",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "CorruptionUpgradeSpellCriticalStrikeChance1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 75,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "upgraded_corruption_mod",
+        "caster",
+        "critical"
+      ],
+      "text": "(50-75)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "CorruptionUpgradeSpellDamageOnTwoHandWeapon1": {
+      "affix": "unique",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "CorruptionUpgradeSpellDamageOnTwoHandWeapon1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 180,
+          "min": 120
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "upgraded_corruption_mod",
+        "damage",
+        "caster"
+      ],
+      "text": "(120-180)% increased [Spell] Damage"
+    },
+    "FireDamagePrefixOnTwoHandWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnTwoHandWeapon1",
+      "name": "Searing",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 68,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(50-68)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnTwoHandWeapon2___": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnTwoHandWeapon2___",
+      "name": "Sizzling",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 88,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(69-88)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnTwoHandWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnTwoHandWeapon3",
+      "name": "Blistering",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 108,
+          "min": 89
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(89-108)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnTwoHandWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnTwoHandWeapon4",
+      "name": "Cauterising",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 128,
+          "min": 109
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(109-128)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnTwoHandWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnTwoHandWeapon5",
+      "name": "Smoldering",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 148,
+          "min": 129
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(129-148)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnTwoHandWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnTwoHandWeapon6",
+      "name": "Magmatic",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 188,
+          "min": 149
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(149-188)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnTwoHandWeapon7": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnTwoHandWeapon7",
+      "name": "Volcanic",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 208,
+          "min": 189
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(189-208)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnTwoHandWeapon8_": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnTwoHandWeapon8_",
+      "name": "Pyromancer's",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 238,
+          "min": 209
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(209-238)% increased [Fire] Damage"
+    },
+    "FreezeDamageIncrease1": {
+      "affix": "suffix",
+      "group": "FreezeDamageIncrease",
+      "id": "FreezeDamageIncrease1",
+      "name": "of Freezing",
+      "required_level": 15,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "hit_damage_freeze_multiplier_+%",
+          "max": 40,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "text": "(31-40)% increased [Freeze|Freeze] Buildup"
+    },
+    "FreezeDamageIncrease2": {
+      "affix": "suffix",
+      "group": "FreezeDamageIncrease",
+      "id": "FreezeDamageIncrease2",
+      "name": "of Bleakness",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "hit_damage_freeze_multiplier_+%",
+          "max": 50,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "text": "(41-50)% increased [Freeze|Freeze] Buildup"
+    },
+    "FreezeDamageIncrease3": {
+      "affix": "suffix",
+      "group": "FreezeDamageIncrease",
+      "id": "FreezeDamageIncrease3",
+      "name": "of the Glacier",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "hit_damage_freeze_multiplier_+%",
+          "max": 60,
+          "min": 51
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "text": "(51-60)% increased [Freeze|Freeze] Buildup"
+    },
+    "FreezeDamageIncrease4": {
+      "affix": "suffix",
+      "group": "FreezeDamageIncrease",
+      "id": "FreezeDamageIncrease4",
+      "name": "of the Hyperboreal",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "hit_damage_freeze_multiplier_+%",
+          "max": 70,
+          "min": 61
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "text": "(61-70)% increased [Freeze|Freeze] Buildup"
+    },
+    "FreezeDamageIncrease5": {
+      "affix": "suffix",
+      "group": "FreezeDamageIncrease",
+      "id": "FreezeDamageIncrease5",
+      "name": "of the Arctic",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "hit_damage_freeze_multiplier_+%",
+          "max": 80,
+          "min": 71
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "ailment"
+      ],
+      "text": "(71-80)% increased [Freeze|Freeze] Buildup"
+    },
+    "GlobalChaosSpellGemsLevelTwoHandWeapon1": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalChaosSpellGemsLevelTwoHandWeapon1",
+      "name": "of Anarchy",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Chaos|Chaos] [Spell|Spell] Skills"
+    },
+    "GlobalChaosSpellGemsLevelTwoHandWeapon2": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalChaosSpellGemsLevelTwoHandWeapon2",
+      "name": "of Turmoil",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Chaos|Chaos] [Spell|Spell] Skills"
+    },
+    "GlobalChaosSpellGemsLevelTwoHandWeapon3": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalChaosSpellGemsLevelTwoHandWeapon3",
+      "name": "of Ruin",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "max": 4,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "text": "+(3-4) to Level of all [Chaos|Chaos] [Spell|Spell] Skills"
+    },
+    "GlobalChaosSpellGemsLevelTwoHandWeapon4": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalChaosSpellGemsLevelTwoHandWeapon4",
+      "name": "of Havoc",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "max": 6,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "text": "+(5-6) to Level of all [Chaos|Chaos] [Spell|Spell] Skills"
+    },
+    "GlobalChaosSpellGemsLevelTwoHandWeapon5": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalChaosSpellGemsLevelTwoHandWeapon5",
+      "name": "of Armageddon",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_spell_skill_gem_level_+",
+          "max": 7,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "chaos",
+        "caster",
+        "gem"
+      ],
+      "text": "+7 to Level of all [Chaos|Chaos] [Spell|Spell] Skills"
+    },
+    "GlobalColdSpellGemsLevelTwoHandWeapon1": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalColdSpellGemsLevelTwoHandWeapon1",
+      "name": "of Snow",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Cold|Cold] [Spell|Spell] Skills"
+    },
+    "GlobalColdSpellGemsLevelTwoHandWeapon2": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalColdSpellGemsLevelTwoHandWeapon2",
+      "name": "of Sleet",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Cold|Cold] [Spell|Spell] Skills"
+    },
+    "GlobalColdSpellGemsLevelTwoHandWeapon3": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalColdSpellGemsLevelTwoHandWeapon3",
+      "name": "of Ice",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "max": 4,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "text": "+(3-4) to Level of all [Cold|Cold] [Spell|Spell] Skills"
+    },
+    "GlobalColdSpellGemsLevelTwoHandWeapon4": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalColdSpellGemsLevelTwoHandWeapon4",
+      "name": "of Rime",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "max": 6,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "text": "+(5-6) to Level of all [Cold|Cold] [Spell|Spell] Skills"
+    },
+    "GlobalColdSpellGemsLevelTwoHandWeapon5": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalColdSpellGemsLevelTwoHandWeapon5",
+      "name": "of Frostbite",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_spell_skill_gem_level_+",
+          "max": 7,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "elemental",
+        "cold",
+        "caster",
+        "gem"
+      ],
+      "text": "+7 to Level of all [Cold|Cold] [Spell|Spell] Skills"
+    },
+    "GlobalFireSpellGemsLevelTwoHandWeapon1": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalFireSpellGemsLevelTwoHandWeapon1",
+      "name": "of Coals",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Fire|Fire] [Spell|Spell] Skills"
+    },
+    "GlobalFireSpellGemsLevelTwoHandWeapon2": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalFireSpellGemsLevelTwoHandWeapon2",
+      "name": "of Cinders",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Fire|Fire] [Spell|Spell] Skills"
+    },
+    "GlobalFireSpellGemsLevelTwoHandWeapon3": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalFireSpellGemsLevelTwoHandWeapon3",
+      "name": "of Flames",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "max": 4,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "text": "+(3-4) to Level of all [Fire|Fire] [Spell|Spell] Skills"
+    },
+    "GlobalFireSpellGemsLevelTwoHandWeapon4": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalFireSpellGemsLevelTwoHandWeapon4",
+      "name": "of Immolation",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "max": 6,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "text": "+(5-6) to Level of all [Fire|Fire] [Spell|Spell] Skills"
+    },
+    "GlobalFireSpellGemsLevelTwoHandWeapon5": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalFireSpellGemsLevelTwoHandWeapon5",
+      "name": "of Inferno",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_spell_skill_gem_level_+",
+          "max": 7,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "caster",
+        "gem"
+      ],
+      "text": "+7 to Level of all [Fire|Fire] [Spell|Spell] Skills"
+    },
+    "GlobalLightningSpellGemsLevelTwoHandWeapon1": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalLightningSpellGemsLevelTwoHandWeapon1",
+      "name": "of Sparks",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Lightning|Lightning] [Spell|Spell] Skills"
+    },
+    "GlobalLightningSpellGemsLevelTwoHandWeapon2": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalLightningSpellGemsLevelTwoHandWeapon2",
+      "name": "of Static",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Lightning|Lightning] [Spell|Spell] Skills"
+    },
+    "GlobalLightningSpellGemsLevelTwoHandWeapon3": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalLightningSpellGemsLevelTwoHandWeapon3",
+      "name": "of Electricity",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "max": 4,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "text": "+(3-4) to Level of all [Lightning|Lightning] [Spell|Spell] Skills"
+    },
+    "GlobalLightningSpellGemsLevelTwoHandWeapon4": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalLightningSpellGemsLevelTwoHandWeapon4",
+      "name": "of Voltage",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "max": 6,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "text": "+(5-6) to Level of all [Lightning|Lightning] [Spell|Spell] Skills"
+    },
+    "GlobalLightningSpellGemsLevelTwoHandWeapon5": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalLightningSpellGemsLevelTwoHandWeapon5",
+      "name": "of Thunder",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_spell_skill_gem_level_+",
+          "max": 7,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "caster",
+        "gem"
+      ],
+      "text": "+7 to Level of all [Lightning|Lightning] [Spell|Spell] Skills"
+    },
+    "GlobalPhysicalSpellGemsLevelTwoHandWeapon1": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalPhysicalSpellGemsLevelTwoHandWeapon1",
+      "name": "of Agony",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Physical|Physical] [Spell|Spell] Skills"
+    },
+    "GlobalPhysicalSpellGemsLevelTwoHandWeapon2": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalPhysicalSpellGemsLevelTwoHandWeapon2",
+      "name": "of Suffering",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Physical|Physical] [Spell|Spell] Skills"
+    },
+    "GlobalPhysicalSpellGemsLevelTwoHandWeapon3": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalPhysicalSpellGemsLevelTwoHandWeapon3",
+      "name": "of Torment",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "max": 4,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "text": "+(3-4) to Level of all [Physical|Physical] [Spell|Spell] Skills"
+    },
+    "GlobalPhysicalSpellGemsLevelTwoHandWeapon4": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalPhysicalSpellGemsLevelTwoHandWeapon4",
+      "name": "of Desolation",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "max": 6,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "text": "+(5-6) to Level of all [Physical|Physical] [Spell|Spell] Skills"
+    },
+    "GlobalPhysicalSpellGemsLevelTwoHandWeapon5": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalPhysicalSpellGemsLevelTwoHandWeapon5",
+      "name": "of Grief",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "physical_spell_skill_gem_level_+",
+          "max": 7,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "physical",
+        "caster",
+        "gem"
+      ],
+      "text": "+7 to Level of all [Physical|Physical] [Spell|Spell] Skills"
+    },
+    "GlobalSpellGemsLevelTwoHandWeapon1": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalSpellGemsLevelTwoHandWeapon1",
+      "name": "of the Mage",
+      "required_level": 5,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Spell|Spell] Skills"
+    },
+    "GlobalSpellGemsLevelTwoHandWeapon2": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalSpellGemsLevelTwoHandWeapon2",
+      "name": "of the Enchanter",
+      "required_level": 25,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "max": 3,
+          "min": 3
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "text": "+3 to Level of all [Spell|Spell] Skills"
+    },
+    "GlobalSpellGemsLevelTwoHandWeapon3": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalSpellGemsLevelTwoHandWeapon3",
+      "name": "of the Evoker",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "max": 4,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "text": "+4 to Level of all [Spell|Spell] Skills"
+    },
+    "GlobalSpellGemsLevelTwoHandWeapon4": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalSpellGemsLevelTwoHandWeapon4",
+      "name": "of the Sorcerer",
+      "required_level": 78,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "max": 6,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "text": "+(5-6) to Level of all [Spell|Spell] Skills"
+    },
+    "IgniteChanceIncrease1": {
+      "affix": "suffix",
+      "group": "IgniteChanceIncrease",
+      "id": "IgniteChanceIncrease1",
+      "name": "of Ignition",
+      "required_level": 15,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "ignite_chance_+%",
+          "max": 60,
+          "min": 51
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "text": "(51-60)% increased [Flammability] [BuffMagnitude|Magnitude]"
+    },
+    "IgniteChanceIncrease2": {
+      "affix": "suffix",
+      "group": "IgniteChanceIncrease",
+      "id": "IgniteChanceIncrease2",
+      "name": "of Scorching",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "ignite_chance_+%",
+          "max": 70,
+          "min": 61
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "text": "(61-70)% increased [Flammability] [BuffMagnitude|Magnitude]"
+    },
+    "IgniteChanceIncrease3": {
+      "affix": "suffix",
+      "group": "IgniteChanceIncrease",
+      "id": "IgniteChanceIncrease3",
+      "name": "of Incineration",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "ignite_chance_+%",
+          "max": 80,
+          "min": 71
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "text": "(71-80)% increased [Flammability] [BuffMagnitude|Magnitude]"
+    },
+    "IgniteChanceIncrease4": {
+      "affix": "suffix",
+      "group": "IgniteChanceIncrease",
+      "id": "IgniteChanceIncrease4",
+      "name": "of Combustion",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "ignite_chance_+%",
+          "max": 90,
+          "min": 81
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "text": "(81-90)% increased [Flammability] [BuffMagnitude|Magnitude]"
+    },
+    "IgniteChanceIncrease5": {
+      "affix": "suffix",
+      "group": "IgniteChanceIncrease",
+      "id": "IgniteChanceIncrease5",
+      "name": "of Conflagration",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "ignite_chance_+%",
+          "max": 100,
+          "min": 91
+        }
+      ],
+      "tags": [
+        "elemental",
+        "fire",
+        "ailment"
+      ],
+      "text": "(91-100)% increased [Flammability] [BuffMagnitude|Magnitude]"
+    },
+    "IncreasedCastSpeedTwoHand1_": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeedTwoHand1_",
+      "name": "of Talent",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 19,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(14-19)% increased Cast Speed"
+    },
+    "IncreasedCastSpeedTwoHand2": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeedTwoHand2",
+      "name": "of Nimbleness",
+      "required_level": 15,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(20-25)% increased Cast Speed"
+    },
+    "IncreasedCastSpeedTwoHand3": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeedTwoHand3",
+      "name": "of Expertise",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 31,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(26-31)% increased Cast Speed"
+    },
+    "IncreasedCastSpeedTwoHand4": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeedTwoHand4",
+      "name": "of Sortilege",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 37,
+          "min": 32
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(32-37)% increased Cast Speed"
+    },
+    "IncreasedCastSpeedTwoHand5": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeedTwoHand5",
+      "name": "of Legerdemain",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 43,
+          "min": 38
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(38-43)% increased Cast Speed"
+    },
+    "IncreasedCastSpeedTwoHand6": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeedTwoHand6",
+      "name": "of Prestidigitation",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 49,
+          "min": 44
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(44-49)% increased Cast Speed"
+    },
+    "IncreasedCastSpeedTwoHand7": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeedTwoHand7",
+      "name": "of Finesse",
+      "required_level": 80,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 52,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(50-52)% increased Cast Speed"
+    },
+    "IncreasedManaTwoHandWeapon1": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon1",
+      "name": "Beryl",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 28,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(20-28) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon10": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon10",
+      "name": "Mazarine",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 298,
+          "min": 249
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(249-298) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon11": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon11",
+      "name": "Blue",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 328,
+          "min": 299
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(299-328) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon2_": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon2_",
+      "name": "Cobalt",
+      "required_level": 6,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 48,
+          "min": 29
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(29-48) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon3_": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon3_",
+      "name": "Azure",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 68,
+          "min": 49
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(49-68) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon4": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon4",
+      "name": "Sapphire",
+      "required_level": 25,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 108,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(69-108) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon5": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon5",
+      "name": "Cerulean",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 128,
+          "min": 109
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(109-128) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon6": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon6",
+      "name": "Aqua",
+      "required_level": 38,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 158,
+          "min": 129
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(129-158) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon7": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon7",
+      "name": "Opalescent",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 178,
+          "min": 159
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(159-178) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon8_": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon8_",
+      "name": "Gentian",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 208,
+          "min": 179
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(179-208) to maximum Mana"
+    },
+    "IncreasedManaTwoHandWeapon9": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedManaTwoHandWeapon9",
+      "name": "Chalybeous",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 248,
+          "min": 209
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(209-248) to maximum Mana"
+    },
+    "Intelligence1": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence1",
+      "name": "of the Pupil",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 8,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(5-8) to [Intelligence|Intelligence]"
+    },
+    "Intelligence2": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence2",
+      "name": "of the Student",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 12,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(9-12) to [Intelligence|Intelligence]"
+    },
+    "Intelligence3": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence3",
+      "name": "of the Prodigy",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 16,
+          "min": 13
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(13-16) to [Intelligence|Intelligence]"
+    },
+    "Intelligence4": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence4",
+      "name": "of the Augur",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 20,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(17-20) to [Intelligence|Intelligence]"
+    },
+    "Intelligence5": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence5",
+      "name": "of the Philosopher",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 24,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(21-24) to [Intelligence|Intelligence]"
+    },
+    "Intelligence6": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence6",
+      "name": "of the Sage",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 27,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(25-27) to [Intelligence|Intelligence]"
+    },
+    "Intelligence7": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence7",
+      "name": "of the Savant",
+      "required_level": 66,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 30,
+          "min": 28
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(28-30) to [Intelligence|Intelligence]"
+    },
+    "Intelligence8": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence8",
+      "name": "of the Virtuoso",
+      "required_level": 74,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 33,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(31-33) to [Intelligence|Intelligence]"
+    },
+    "LifeGainedFromEnemyDeath1": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath1",
+      "name": "of Success",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 6,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (4-6) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath2": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath2",
+      "name": "of Victory",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 9,
+          "min": 7
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (7-9) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath3": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath3",
+      "name": "of Triumph",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 18,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (10-18) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath4": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath4",
+      "name": "of Conquest",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 28,
+          "min": 19
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (19-28) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath5": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath5",
+      "name": "of Vanquishing",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 40,
+          "min": 29
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (29-40) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath6": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath6",
+      "name": "of Valour",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 53,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (41-53) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath7": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath7",
+      "name": "of Glory",
+      "required_level": 66,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 68,
+          "min": 54
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (54-68) Life per enemy killed"
+    },
+    "LifeGainedFromEnemyDeath8": {
+      "affix": "suffix",
+      "group": "LifeGainedFromEnemyDeath",
+      "id": "LifeGainedFromEnemyDeath8",
+      "name": "of Legend",
+      "required_level": 77,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_life_gained_on_enemy_death",
+          "max": 84,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "resource",
+        "life"
+      ],
+      "text": "Gain (69-84) Life per enemy killed"
+    },
+    "LightRadiusAndManaRegeneration1": {
+      "affix": "suffix",
+      "group": "LightRadiusAndManaRegeneration",
+      "id": "LightRadiusAndManaRegeneration1",
+      "name": "of Warmth",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "max": 5,
+          "min": 5
+        },
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 12,
+          "min": 8
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "5% increased [LightRadius|Light Radius]\n(8-12)% increased Mana Regeneration Rate"
+    },
+    "LightRadiusAndManaRegeneration2": {
+      "affix": "suffix",
+      "group": "LightRadiusAndManaRegeneration",
+      "id": "LightRadiusAndManaRegeneration2",
+      "name": "of Kindling",
+      "required_level": 15,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "max": 10,
+          "min": 10
+        },
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 17,
+          "min": 13
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "10% increased [LightRadius|Light Radius]\n(13-17)% increased Mana Regeneration Rate"
+    },
+    "LightRadiusAndManaRegeneration3": {
+      "affix": "suffix",
+      "group": "LightRadiusAndManaRegeneration",
+      "id": "LightRadiusAndManaRegeneration3",
+      "name": "of the Hearth",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "light_radius_+%",
+          "max": 15,
+          "min": 15
+        },
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 22,
+          "min": 18
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "15% increased [LightRadius|Light Radius]\n(18-22)% increased Mana Regeneration Rate"
+    },
+    "LightningDamagePrefixOnTwoHandWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnTwoHandWeapon1",
+      "name": "Charged",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 68,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(50-68)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnTwoHandWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnTwoHandWeapon2",
+      "name": "Hissing",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 88,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(69-88)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnTwoHandWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnTwoHandWeapon3",
+      "name": "Bolting",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 108,
+          "min": 89
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(89-108)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnTwoHandWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnTwoHandWeapon4",
+      "name": "Coursing",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 128,
+          "min": 109
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(109-128)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnTwoHandWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnTwoHandWeapon5",
+      "name": "Striking",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 148,
+          "min": 129
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(129-148)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnTwoHandWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnTwoHandWeapon6",
+      "name": "Smiting",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 188,
+          "min": 149
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(149-188)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnTwoHandWeapon7": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnTwoHandWeapon7",
+      "name": "Ionising",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 208,
+          "min": 189
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(189-208)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnTwoHandWeapon8": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnTwoHandWeapon8",
+      "name": "Electromancer's",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 238,
+          "min": 209
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(209-238)% increased [Lightning] Damage"
+    },
+    "ManaGainedFromEnemyDeath1": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath1",
+      "name": "of Absorption",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 3,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (2-3) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath2": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath2",
+      "name": "of Osmosis",
+      "required_level": 12,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 5,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (4-5) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath3": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath3",
+      "name": "of Infusion",
+      "required_level": 23,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 9,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (6-9) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath4": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath4",
+      "name": "of Enveloping",
+      "required_level": 34,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 14,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (10-14) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath5": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath5",
+      "name": "of Consumption",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (15-20) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath6": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath6",
+      "name": "of Siphoning",
+      "required_level": 56,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 27,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (21-27) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath7": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath7",
+      "name": "of Devouring",
+      "required_level": 67,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 35,
+          "min": 28
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (28-35) Mana per enemy killed"
+    },
+    "ManaGainedFromEnemyDeath8": {
+      "affix": "suffix",
+      "group": "ManaGainedFromEnemyDeath",
+      "id": "ManaGainedFromEnemyDeath8",
+      "name": "of Assimilation",
+      "required_level": 78,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_mana_gained_on_enemy_death",
+          "max": 45,
+          "min": 36
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "Gain (36-45) Mana per enemy killed"
+    },
+    "ManaRegenerationTwoHand1": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegenerationTwoHand1",
+      "name": "of Excitement",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 29,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(15-29)% increased Mana Regeneration Rate"
+    },
+    "ManaRegenerationTwoHand2": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegenerationTwoHand2",
+      "name": "of Joy",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 44,
+          "min": 30
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(30-44)% increased Mana Regeneration Rate"
+    },
+    "ManaRegenerationTwoHand3": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegenerationTwoHand3",
+      "name": "of Elation",
+      "required_level": 29,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 59,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(45-59)% increased Mana Regeneration Rate"
+    },
+    "ManaRegenerationTwoHand4": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegenerationTwoHand4",
+      "name": "of Bliss",
+      "required_level": 42,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 74,
+          "min": 60
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(60-74)% increased Mana Regeneration Rate"
+    },
+    "ManaRegenerationTwoHand5": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegenerationTwoHand5",
+      "name": "of Euphoria",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 89,
+          "min": 75
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(75-89)% increased Mana Regeneration Rate"
+    },
+    "ManaRegenerationTwoHand6": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegenerationTwoHand6",
+      "name": "of Nirvana",
+      "required_level": 79,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 104,
+          "min": 90
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(90-104)% increased Mana Regeneration Rate"
+    },
+    "PhysicalDamagePrefixOnTwoHandWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnTwoHandWeapon1",
+      "name": "Punishing",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 68,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(50-68)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnTwoHandWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnTwoHandWeapon2",
+      "name": "Unforgiving",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 88,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(69-88)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnTwoHandWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnTwoHandWeapon3",
+      "name": "Vengeful",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 108,
+          "min": 89
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(89-108)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnTwoHandWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnTwoHandWeapon4",
+      "name": "Sadistic",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 128,
+          "min": 109
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(109-128)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnTwoHandWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnTwoHandWeapon5",
+      "name": "Pitiless",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 148,
+          "min": 129
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(129-148)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnTwoHandWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnTwoHandWeapon6",
+      "name": "Agonising",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 188,
+          "min": 149
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(149-188)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnTwoHandWeapon7": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnTwoHandWeapon7",
+      "name": "Oppressor's",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 208,
+          "min": 189
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(189-208)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnTwoHandWeapon8": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnTwoHandWeapon8",
+      "name": "Torturer's",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 238,
+          "min": 209
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(209-238)% increased [Spell] [Physical] Damage"
+    },
+    "ReducedLocalAttributeRequirements1": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements1",
+      "name": "of the Worthy",
+      "required_level": 24,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -15,
+          "min": -15
+        }
+      ],
+      "tags": [],
+      "text": "15% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements2": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements2",
+      "name": "of the Apt",
+      "required_level": 32,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -20,
+          "min": -20
+        }
+      ],
+      "tags": [],
+      "text": "20% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements3": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements3",
+      "name": "of the Talented",
+      "required_level": 40,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -25,
+          "min": -25
+        }
+      ],
+      "tags": [],
+      "text": "25% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements4": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements4",
+      "name": "of the Skilled",
+      "required_level": 52,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -30,
+          "min": -30
+        }
+      ],
+      "tags": [],
+      "text": "30% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements5": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements5",
+      "name": "of the Proficient",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -35,
+          "min": -35
+        }
+      ],
+      "tags": [],
+      "text": "35% reduced [Attributes|Attribute] Requirements"
+    },
+    "ShockChanceIncrease1": {
+      "affix": "suffix",
+      "group": "ShockChanceIncrease",
+      "id": "ShockChanceIncrease1",
+      "name": "of Shocking",
+      "required_level": 15,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "shock_chance_+%",
+          "max": 60,
+          "min": 51
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "text": "(51-60)% increased chance to [Shock]"
+    },
+    "ShockChanceIncrease2": {
+      "affix": "suffix",
+      "group": "ShockChanceIncrease",
+      "id": "ShockChanceIncrease2",
+      "name": "of Zapping",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "shock_chance_+%",
+          "max": 70,
+          "min": 61
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "text": "(61-70)% increased chance to [Shock]"
+    },
+    "ShockChanceIncrease3": {
+      "affix": "suffix",
+      "group": "ShockChanceIncrease",
+      "id": "ShockChanceIncrease3",
+      "name": "of Electrocution",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "shock_chance_+%",
+          "max": 80,
+          "min": 71
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "text": "(71-80)% increased chance to [Shock]"
+    },
+    "ShockChanceIncrease4": {
+      "affix": "suffix",
+      "group": "ShockChanceIncrease",
+      "id": "ShockChanceIncrease4",
+      "name": "of Voltages",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "shock_chance_+%",
+          "max": 90,
+          "min": 81
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "text": "(81-90)% increased chance to [Shock]"
+    },
+    "ShockChanceIncrease5": {
+      "affix": "suffix",
+      "group": "ShockChanceIncrease",
+      "id": "ShockChanceIncrease5",
+      "name": "of the Thunderbolt",
+      "required_level": 75,
+      "spawn_weights": [
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "shock_chance_+%",
+          "max": 100,
+          "min": 91
+        }
+      ],
+      "tags": [
+        "elemental",
+        "lightning",
+        "ailment"
+      ],
+      "text": "(91-100)% increased chance to [Shock]"
+    },
+    "SpellCriticalStrikeChanceTwoHand1": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChanceTwoHand1",
+      "name": "of Menace",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 49,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(40-49)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChanceTwoHand2": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChanceTwoHand2",
+      "name": "of Havoc",
+      "required_level": 21,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 59,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(50-59)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChanceTwoHand3": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChanceTwoHand3",
+      "name": "of Disaster",
+      "required_level": 28,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 69,
+          "min": 60
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(60-69)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChanceTwoHand4": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChanceTwoHand4",
+      "name": "of Calamity",
+      "required_level": 41,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 79,
+          "min": 70
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(70-79)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChanceTwoHand5": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChanceTwoHand5",
+      "name": "of Ruin",
+      "required_level": 59,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 89,
+          "min": 80
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(80-89)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChanceTwoHand6": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChanceTwoHand6",
+      "name": "of Unmaking",
+      "required_level": 76,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 109,
+          "min": 90
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(90-109)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeMultiplierTwoHand1": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplierTwoHand1",
+      "name": "of Ire",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 21,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(15-21)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplierTwoHand2": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplierTwoHand2",
+      "name": "of Anger",
+      "required_level": 21,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 29,
+          "min": 23
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(23-29)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplierTwoHand3": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplierTwoHand3",
+      "name": "of Rage",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 36,
+          "min": 30
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(30-36)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplierTwoHand4": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplierTwoHand4",
+      "name": "of Fury",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 44,
+          "min": 38
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(38-44)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplierTwoHand5": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplierTwoHand5",
+      "name": "of Ferocity",
+      "required_level": 59,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 51,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(45-51)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplierTwoHand6": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplierTwoHand6",
+      "name": "of Destruction",
+      "required_level": 73,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 59,
+          "min": 53
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(53-59)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellDamageAndManaOnTwoHandWeapon1": {
+      "affix": "prefix",
+      "group": "SpellDamageAndMana",
+      "id": "SpellDamageAndManaOnTwoHandWeapon1",
+      "name": "Caster's",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 38,
+          "min": 30
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 40,
+          "min": 34
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "mana",
+        "damage",
+        "caster"
+      ],
+      "text": "(30-38)% increased [Spell] Damage\n+(34-40) to maximum Mana"
+    },
+    "SpellDamageAndManaOnTwoHandWeapon2": {
+      "affix": "prefix",
+      "group": "SpellDamageAndMana",
+      "id": "SpellDamageAndManaOnTwoHandWeapon2",
+      "name": "Conjuror's",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 48,
+          "min": 39
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 48,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "mana",
+        "damage",
+        "caster"
+      ],
+      "text": "(39-48)% increased [Spell] Damage\n+(41-48) to maximum Mana"
+    },
+    "SpellDamageAndManaOnTwoHandWeapon3": {
+      "affix": "prefix",
+      "group": "SpellDamageAndMana",
+      "id": "SpellDamageAndManaOnTwoHandWeapon3",
+      "name": "Wizard's",
+      "required_level": 23,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 58,
+          "min": 49
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 56,
+          "min": 49
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "mana",
+        "damage",
+        "caster"
+      ],
+      "text": "(49-58)% increased [Spell] Damage\n+(49-56) to maximum Mana"
+    },
+    "SpellDamageAndManaOnTwoHandWeapon4": {
+      "affix": "prefix",
+      "group": "SpellDamageAndMana",
+      "id": "SpellDamageAndManaOnTwoHandWeapon4",
+      "name": "Warlock's",
+      "required_level": 38,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 68,
+          "min": 59
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 66,
+          "min": 57
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "mana",
+        "damage",
+        "caster"
+      ],
+      "text": "(59-68)% increased [Spell] Damage\n+(57-66) to maximum Mana"
+    },
+    "SpellDamageAndManaOnTwoHandWeapon5": {
+      "affix": "prefix",
+      "group": "SpellDamageAndMana",
+      "id": "SpellDamageAndManaOnTwoHandWeapon5",
+      "name": "Mage's",
+      "required_level": 48,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 78,
+          "min": 69
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 74,
+          "min": 67
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "mana",
+        "damage",
+        "caster"
+      ],
+      "text": "(69-78)% increased [Spell] Damage\n+(67-74) to maximum Mana"
+    },
+    "SpellDamageAndManaOnTwoHandWeapon6": {
+      "affix": "prefix",
+      "group": "SpellDamageAndMana",
+      "id": "SpellDamageAndManaOnTwoHandWeapon6",
+      "name": "Archmage's",
+      "required_level": 63,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 88,
+          "min": 79
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 82,
+          "min": 75
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "mana",
+        "damage",
+        "caster"
+      ],
+      "text": "(79-88)% increased [Spell] Damage\n+(75-82) to maximum Mana"
+    },
+    "SpellDamageAndManaOnTwoHandWeapon7": {
+      "affix": "prefix",
+      "group": "SpellDamageAndMana",
+      "id": "SpellDamageAndManaOnTwoHandWeapon7",
+      "name": "Lich's",
+      "required_level": 79,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 98,
+          "min": 89
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 90,
+          "min": 83
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "resource",
+        "mana",
+        "damage",
+        "caster"
+      ],
+      "text": "(89-98)% increased [Spell] Damage\n+(83-90) to maximum Mana"
+    },
+    "SpellDamageGainedAsColdTwoHand1": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "SpellDamageGainedAsColdTwoHand1",
+      "name": "Malignant",
+      "required_level": 5,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+          "max": 30,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "[Gain] (26-30)% of Damage as Extra [Cold] Damage"
+    },
+    "SpellDamageGainedAsColdTwoHand2": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "SpellDamageGainedAsColdTwoHand2",
+      "name": "Pernicious",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+          "max": 36,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "[Gain] (31-36)% of Damage as Extra [Cold] Damage"
+    },
+    "SpellDamageGainedAsColdTwoHand3": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "SpellDamageGainedAsColdTwoHand3",
+      "name": "Destructive",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+          "max": 42,
+          "min": 37
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "[Gain] (37-42)% of Damage as Extra [Cold] Damage"
+    },
+    "SpellDamageGainedAsColdTwoHand4": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "SpellDamageGainedAsColdTwoHand4",
+      "name": "Malicious",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+          "max": 48,
+          "min": 43
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "[Gain] (43-48)% of Damage as Extra [Cold] Damage"
+    },
+    "SpellDamageGainedAsColdTwoHand5": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "SpellDamageGainedAsColdTwoHand5",
+      "name": "Ruthless",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+          "max": 54,
+          "min": 49
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "[Gain] (49-54)% of Damage as Extra [Cold] Damage"
+    },
+    "SpellDamageGainedAsColdTwoHand6": {
+      "affix": "prefix",
+      "group": "ColdDamage",
+      "id": "SpellDamageGainedAsColdTwoHand6",
+      "name": "Frostbound",
+      "required_level": 80,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_cold",
+          "max": 60,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "[Gain] (55-60)% of Damage as Extra [Cold] Damage"
+    },
+    "SpellDamageGainedAsFireTwoHand1": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "SpellDamageGainedAsFireTwoHand1",
+      "name": "Fervent",
+      "required_level": 5,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+          "max": 30,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "[Gain] (26-30)% of Damage as Extra [Fire] Damage"
+    },
+    "SpellDamageGainedAsFireTwoHand2": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "SpellDamageGainedAsFireTwoHand2",
+      "name": "Ardent",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+          "max": 36,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "[Gain] (31-36)% of Damage as Extra [Fire] Damage"
+    },
+    "SpellDamageGainedAsFireTwoHand3": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "SpellDamageGainedAsFireTwoHand3",
+      "name": "Fanatic's",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+          "max": 42,
+          "min": 37
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "[Gain] (37-42)% of Damage as Extra [Fire] Damage"
+    },
+    "SpellDamageGainedAsFireTwoHand4": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "SpellDamageGainedAsFireTwoHand4",
+      "name": "Zealot's",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+          "max": 48,
+          "min": 43
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "[Gain] (43-48)% of Damage as Extra [Fire] Damage"
+    },
+    "SpellDamageGainedAsFireTwoHand5": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "SpellDamageGainedAsFireTwoHand5",
+      "name": "Infernal",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+          "max": 54,
+          "min": 49
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "[Gain] (49-54)% of Damage as Extra [Fire] Damage"
+    },
+    "SpellDamageGainedAsFireTwoHand6": {
+      "affix": "prefix",
+      "group": "FireDamage",
+      "id": "SpellDamageGainedAsFireTwoHand6",
+      "name": "Flamebound",
+      "required_level": 80,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_fire",
+          "max": 60,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "[Gain] (55-60)% of Damage as Extra [Fire] Damage"
+    },
+    "SpellDamageGainedAsLightningTwoHand1": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "SpellDamageGainedAsLightningTwoHand1",
+      "name": "Deadly",
+      "required_level": 5,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+          "max": 30,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "[Gain] (26-30)% of Damage as Extra [Lightning] Damage"
+    },
+    "SpellDamageGainedAsLightningTwoHand2": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "SpellDamageGainedAsLightningTwoHand2",
+      "name": "Lethal",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+          "max": 36,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "[Gain] (31-36)% of Damage as Extra [Lightning] Damage"
+    },
+    "SpellDamageGainedAsLightningTwoHand3": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "SpellDamageGainedAsLightningTwoHand3",
+      "name": "Fatal",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+          "max": 42,
+          "min": 37
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "[Gain] (37-42)% of Damage as Extra [Lightning] Damage"
+    },
+    "SpellDamageGainedAsLightningTwoHand4": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "SpellDamageGainedAsLightningTwoHand4",
+      "name": "Vorpal",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+          "max": 48,
+          "min": 43
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "[Gain] (43-48)% of Damage as Extra [Lightning] Damage"
+    },
+    "SpellDamageGainedAsLightningTwoHand5": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "SpellDamageGainedAsLightningTwoHand5",
+      "name": "Electrifying",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+          "max": 54,
+          "min": 49
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "[Gain] (49-54)% of Damage as Extra [Lightning] Damage"
+    },
+    "SpellDamageGainedAsLightningTwoHand6": {
+      "affix": "prefix",
+      "group": "LightningDamage",
+      "id": "SpellDamageGainedAsLightningTwoHand6",
+      "name": "Stormbound",
+      "required_level": 80,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "non_skill_base_all_damage_%_to_gain_as_lightning",
+          "max": 60,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "[Gain] (55-60)% of Damage as Extra [Lightning] Damage"
+    },
+    "SpellDamageOnTwoHandWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnTwoHandWeapon1",
+      "name": "Apprentice's",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 68,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(50-68)% increased [Spell] Damage"
+    },
+    "SpellDamageOnTwoHandWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnTwoHandWeapon2",
+      "name": "Adept's",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 88,
+          "min": 69
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(69-88)% increased [Spell] Damage"
+    },
+    "SpellDamageOnTwoHandWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnTwoHandWeapon3",
+      "name": "Scholar's",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 108,
+          "min": 89
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(89-108)% increased [Spell] Damage"
+    },
+    "SpellDamageOnTwoHandWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnTwoHandWeapon4",
+      "name": "Professor's",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 128,
+          "min": 109
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(109-128)% increased [Spell] Damage"
+    },
+    "SpellDamageOnTwoHandWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnTwoHandWeapon5",
+      "name": "Occultist's",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 148,
+          "min": 129
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(129-148)% increased [Spell] Damage"
+    },
+    "SpellDamageOnTwoHandWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnTwoHandWeapon6",
+      "name": "Incanter's",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 188,
+          "min": 149
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(149-188)% increased [Spell] Damage"
+    },
+    "SpellDamageOnTwoHandWeapon7": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnTwoHandWeapon7",
+      "name": "Glyphic",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 208,
+          "min": 189
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(189-208)% increased [Spell] Damage"
+    },
+    "SpellDamageOnTwoHandWeapon8": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnTwoHandWeapon8",
+      "name": "Runic",
+      "required_level": 80,
+      "spawn_weights": [
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 238,
+          "min": 209
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(209-238)% increased [Spell] Damage"
+    }
+  }
+}

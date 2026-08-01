@@ -1,0 +1,438 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand1",
+      "implicits": [],
+      "name": "Withered Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_physical_spell_mods",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand10": {
+      "drop_level": 49,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand10",
+      "implicits": [],
+      "name": "Torture Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 87,
+        "level": 49,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand11",
+      "implicits": [],
+      "name": "Critical Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 92,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand12",
+      "implicits": [],
+      "name": "Primordial Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 99,
+        "level": 56,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_physical_spell_mods",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand13",
+      "implicits": [],
+      "name": "Dueling Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2": {
+      "drop_level": 2,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand2",
+      "implicits": [],
+      "name": "Bone Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 2,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3": {
+      "drop_level": 2,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand3",
+      "implicits": [],
+      "name": "Attuned Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 2,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand4",
+      "implicits": [],
+      "name": "Siphoning Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 11,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand5",
+      "implicits": [],
+      "name": "Volatile Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 31,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6": {
+      "drop_level": 25,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand6",
+      "implicits": [],
+      "name": "Galvanic Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 46,
+        "level": 25,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand7",
+      "implicits": [],
+      "name": "Acrid Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 60,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand8",
+      "implicits": [],
+      "name": "Offering Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 68,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_cold_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand9",
+      "implicits": [],
+      "name": "Frigid Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 80,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "no_fire_spell_mods",
+        "no_lightning_spell_mods",
+        "no_chaos_spell_mods",
+        "no_physical_spell_mods",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique1",
+      "implicits": [],
+      "name": "Twisted Wand",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        1,
+        3
+      ],
+      "tags": [
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2",
+      "implicits": [],
+      "name": "Runic Fork",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique1",
+      "implicits": [
+        "RuneseekersCallVerisiumImplicitChanceForTwoProjectiles1"
+      ],
+      "name": "Runemastered Runic Fork",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique2",
+      "implicits": [
+        "RuneseekersCallVerisiumImplicitManaRegen1"
+      ],
+      "name": "Runemastered Runic Fork",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWandUnique2VerisiumUnique3",
+      "implicits": [
+        "RuneseekersCallVerisiumImplicitMaximumRunicWard"
+      ],
+      "name": "Runemastered Runic Fork",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "runeforged",
+        "wand",
+        "onehand",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Wands"
+}

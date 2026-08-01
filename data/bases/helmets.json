@@ -1,0 +1,8016 @@
+{
+  "bases": {
+    "Metadata/Items/Armours/Helmets/FourHelmetDemigod": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDemigod",
+      "implicits": [],
+      "name": "Golden Visage",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex1",
+      "implicits": [],
+      "name": "Shabby Hood",
+      "properties": {
+        "evasion": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex10": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex10",
+      "implicits": [],
+      "name": "Covert Hood",
+      "properties": {
+        "evasion": {
+          "max": 257,
+          "min": 257
+        }
+      },
+      "requirements": {
+        "dexterity": 79,
+        "intelligence": 0,
+        "level": 56,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex10Verisium": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex10Verisium",
+      "implicits": [],
+      "name": "Runeforged Covert Hood",
+      "properties": {},
+      "requirements": {
+        "dexterity": 79,
+        "intelligence": 0,
+        "level": 56,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex10VerisiumUnique1": {
+      "drop_level": 56,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex10VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Covert Hood",
+      "properties": {
+        "evasion": {
+          "max": 129,
+          "min": 129
+        }
+      },
+      "requirements": {
+        "dexterity": 79,
+        "intelligence": 0,
+        "level": 56,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex11": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+      "implicits": [],
+      "name": "Armoured Cap",
+      "properties": {
+        "evasion": {
+          "max": 296,
+          "min": 296
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex11Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex11Verisium",
+      "implicits": [],
+      "name": "Runeforged Armoured Cap",
+      "properties": {},
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex11VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex11VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Armoured Cap",
+      "properties": {
+        "evasion": {
+          "max": 178,
+          "min": 178
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex1Cruel",
+      "implicits": [],
+      "name": "Rotted Hood",
+      "properties": {
+        "evasion": {
+          "max": 210,
+          "min": 210
+        }
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex1Verisium",
+      "implicits": [],
+      "name": "Runeforged Shabby Hood",
+      "properties": {
+        "evasion": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Shabby Hood",
+      "properties": {},
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex2": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex2",
+      "implicits": [],
+      "name": "Felt Cap",
+      "properties": {
+        "evasion": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 17,
+        "intelligence": 0,
+        "level": 10,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex2Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex2Cruel",
+      "implicits": [],
+      "name": "Wool Cap",
+      "properties": {
+        "evasion": {
+          "max": 222,
+          "min": 222
+        }
+      },
+      "requirements": {
+        "dexterity": 69,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex2Endgame",
+      "implicits": [],
+      "name": "Woven Cap",
+      "properties": {
+        "evasion": {
+          "max": 296,
+          "min": 296
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Woven Cap",
+      "properties": {
+        "evasion": {
+          "max": 290,
+          "min": 290
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex2Verisium": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex2Verisium",
+      "implicits": [],
+      "name": "Runeforged Felt Cap",
+      "properties": {
+        "evasion": {
+          "max": 58,
+          "min": 58
+        }
+      },
+      "requirements": {
+        "dexterity": 17,
+        "intelligence": 0,
+        "level": 10,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Felt Cap",
+      "properties": {
+        "evasion": {
+          "max": 134,
+          "min": 134
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+      "implicits": [],
+      "name": "Lace Hood",
+      "properties": {
+        "evasion": {
+          "max": 84,
+          "min": 84
+        }
+      },
+      "requirements": {
+        "dexterity": 25,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex3Cruel",
+      "implicits": [],
+      "name": "Narrow Hood",
+      "properties": {
+        "evasion": {
+          "max": 235,
+          "min": 235
+        }
+      },
+      "requirements": {
+        "dexterity": 73,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex3Verisium",
+      "implicits": [],
+      "name": "Runeforged Lace Hood",
+      "properties": {
+        "evasion": {
+          "max": 84,
+          "min": 84
+        }
+      },
+      "requirements": {
+        "dexterity": 25,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex3VerisiumUnique1",
+      "implicits": [
+        "VerisiumHelmetImplicitIgniteMagnitudeUnique1"
+      ],
+      "name": "Runeforged Lace Hood",
+      "properties": {
+        "evasion": {
+          "max": 90,
+          "min": 90
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex4": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex4",
+      "implicits": [],
+      "name": "Swathed Cap",
+      "properties": {
+        "evasion": {
+          "max": 127,
+          "min": 127
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex4Cruel",
+      "implicits": [],
+      "name": "Wrapped Cap",
+      "properties": {
+        "evasion": {
+          "max": 248,
+          "min": 248
+        }
+      },
+      "requirements": {
+        "dexterity": 77,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Wrapped Cap",
+      "properties": {
+        "evasion": {
+          "max": 219,
+          "min": 219
+        }
+      },
+      "requirements": {
+        "dexterity": 77,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame",
+      "implicits": [],
+      "name": "Desert Cap",
+      "properties": {
+        "evasion": {
+          "max": 311,
+          "min": 311
+        }
+      },
+      "requirements": {
+        "dexterity": 99,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Desert Cap",
+      "properties": {
+        "evasion": {
+          "max": 243,
+          "min": 243
+        }
+      },
+      "requirements": {
+        "dexterity": 99,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex4Verisium": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex4Verisium",
+      "implicits": [],
+      "name": "Runeforged Swathed Cap",
+      "properties": {
+        "evasion": {
+          "max": 127,
+          "min": 127
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex5",
+      "implicits": [],
+      "name": "Hunter Hood",
+      "properties": {
+        "evasion": {
+          "max": 158,
+          "min": 158
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex5Cruel",
+      "implicits": [],
+      "name": "Deerstalker Hood",
+      "properties": {
+        "evasion": {
+          "max": 270,
+          "min": 270
+        }
+      },
+      "requirements": {
+        "dexterity": 83,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Deerstalker Hood",
+      "properties": {
+        "evasion": {
+          "max": 227,
+          "min": 227
+        }
+      },
+      "requirements": {
+        "dexterity": 83,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+      "implicits": [],
+      "name": "Trapper Hood",
+      "properties": {
+        "evasion": {
+          "max": 326,
+          "min": 326
+        }
+      },
+      "requirements": {
+        "dexterity": 107,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Trapper Hood",
+      "properties": {
+        "evasion": {
+          "max": 320,
+          "min": 320
+        }
+      },
+      "requirements": {
+        "dexterity": 107,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex5Verisium",
+      "implicits": [],
+      "name": "Runeforged Hunter Hood",
+      "properties": {
+        "evasion": {
+          "max": 158,
+          "min": 158
+        }
+      },
+      "requirements": {
+        "dexterity": 48,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex5VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Hunter Hood",
+      "properties": {
+        "evasion": {
+          "max": 73,
+          "min": 73
+        }
+      },
+      "requirements": {
+        "dexterity": 58,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex6": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+      "implicits": [],
+      "name": "Viper Cap",
+      "properties": {
+        "evasion": {
+          "max": 179,
+          "min": 179
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex6Verisium": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex6Verisium",
+      "implicits": [],
+      "name": "Runeforged Viper Cap",
+      "properties": {
+        "evasion": {
+          "max": 179,
+          "min": 179
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex6VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Viper Cap",
+      "properties": {
+        "evasion": {
+          "max": 139,
+          "min": 139
+        }
+      },
+      "requirements": {
+        "dexterity": 78,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex7": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex7",
+      "implicits": [],
+      "name": "Corsair Cap",
+      "properties": {
+        "evasion": {
+          "max": 210,
+          "min": 210
+        }
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex7Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex7Endgame",
+      "implicits": [],
+      "name": "Freebooter Cap",
+      "properties": {
+        "evasion": {
+          "max": 340,
+          "min": 340
+        }
+      },
+      "requirements": {
+        "dexterity": 115,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex7EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex7EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Freebooter Cap",
+      "properties": {
+        "evasion": {
+          "max": 154,
+          "min": 154
+        }
+      },
+      "requirements": {
+        "dexterity": 115,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex7Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex7Verisium",
+      "implicits": [],
+      "name": "Runeforged Corsair Cap",
+      "properties": {
+        "evasion": {
+          "max": 210,
+          "min": 210
+        }
+      },
+      "requirements": {
+        "dexterity": 64,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex7VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex7VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Corsair Cap",
+      "properties": {
+        "evasion": {
+          "max": 202,
+          "min": 202
+        }
+      },
+      "requirements": {
+        "dexterity": 78,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex8": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex8",
+      "implicits": [],
+      "name": "Leatherbound Hood",
+      "properties": {
+        "evasion": {
+          "max": 231,
+          "min": 231
+        }
+      },
+      "requirements": {
+        "dexterity": 71,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex8Verisium": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex8Verisium",
+      "implicits": [],
+      "name": "Runeforged Leatherbound Hood",
+      "properties": {
+        "evasion": {
+          "max": 231,
+          "min": 231
+        }
+      },
+      "requirements": {
+        "dexterity": 71,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex8VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex8VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Leatherbound Hood",
+      "properties": {
+        "evasion": {
+          "max": 266,
+          "min": 266
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex9": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex9",
+      "implicits": [],
+      "name": "Velvet Cap",
+      "properties": {
+        "evasion": {
+          "max": 240,
+          "min": 240
+        }
+      },
+      "requirements": {
+        "dexterity": 74,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex9Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex9Verisium",
+      "implicits": [],
+      "name": "Runeforged Velvet Cap",
+      "properties": {},
+      "requirements": {
+        "dexterity": 74,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDex9VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDex9VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Velvet Cap",
+      "properties": {
+        "evasion": {
+          "max": 222,
+          "min": 222
+        }
+      },
+      "requirements": {
+        "dexterity": 91,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt1": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+      "implicits": [],
+      "name": "Hewn Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 13,
+          "min": 13
+        },
+        "evasion": {
+          "max": 20,
+          "min": 20
+        }
+      },
+      "requirements": {
+        "dexterity": 7,
+        "intelligence": 7,
+        "level": 5,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+      "implicits": [],
+      "name": "Oak Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        },
+        "evasion": {
+          "max": 115,
+          "min": 115
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Verisium": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Hewn Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 13,
+          "min": 13
+        },
+        "evasion": {
+          "max": 20,
+          "min": 20
+        }
+      },
+      "requirements": {
+        "dexterity": 7,
+        "intelligence": 7,
+        "level": 5,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Hewn Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 10,
+          "min": 10
+        },
+        "evasion": {
+          "max": 30,
+          "min": 30
+        }
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 31,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt2": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2",
+      "implicits": [],
+      "name": "Face Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 16,
+          "min": 16
+        },
+        "evasion": {
+          "max": 32,
+          "min": 32
+        }
+      },
+      "requirements": {
+        "dexterity": 10,
+        "intelligence": 10,
+        "level": 10,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Cruel",
+      "implicits": [],
+      "name": "Bandit Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        },
+        "evasion": {
+          "max": 122,
+          "min": 122
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 38,
+        "level": 48,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Endgame",
+      "implicits": [],
+      "name": "Brigand Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 50,
+          "min": 50
+        },
+        "evasion": {
+          "max": 163,
+          "min": 163
+        }
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Brigand Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 49,
+          "min": 49
+        },
+        "evasion": {
+          "max": 160,
+          "min": 160
+        }
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Verisium": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Face Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 16,
+          "min": 16
+        },
+        "evasion": {
+          "max": 32,
+          "min": 32
+        }
+      },
+      "requirements": {
+        "dexterity": 10,
+        "intelligence": 10,
+        "level": 10,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Face Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 40,
+          "min": 40
+        },
+        "evasion": {
+          "max": 118,
+          "min": 118
+        }
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 31,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3",
+      "implicits": [],
+      "name": "Hooded Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "evasion": {
+          "max": 46,
+          "min": 46
+        }
+      },
+      "requirements": {
+        "dexterity": 15,
+        "intelligence": 15,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+      "implicits": [],
+      "name": "Skulking Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 41,
+          "min": 41
+        },
+        "evasion": {
+          "max": 129,
+          "min": 129
+        }
+      },
+      "requirements": {
+        "dexterity": 40,
+        "intelligence": 40,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Hooded Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        },
+        "evasion": {
+          "max": 46,
+          "min": 46
+        }
+      },
+      "requirements": {
+        "dexterity": 15,
+        "intelligence": 15,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Hooded Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 23,
+          "min": 23
+        },
+        "evasion": {
+          "max": 69,
+          "min": 69
+        }
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 31,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt4": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+      "implicits": [],
+      "name": "Veiled Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        },
+        "evasion": {
+          "max": 75,
+          "min": 75
+        }
+      },
+      "requirements": {
+        "dexterity": 23,
+        "intelligence": 23,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+      "implicits": [],
+      "name": "Pariah Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 43,
+          "min": 43
+        },
+        "evasion": {
+          "max": 137,
+          "min": 137
+        }
+      },
+      "requirements": {
+        "dexterity": 42,
+        "intelligence": 42,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Pariah Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        },
+        "evasion": {
+          "max": 126,
+          "min": 126
+        }
+      },
+      "requirements": {
+        "dexterity": 42,
+        "intelligence": 42,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Endgame",
+      "implicits": [],
+      "name": "Faridun Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 52,
+          "min": 52
+        },
+        "evasion": {
+          "max": 171,
+          "min": 171
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 54,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Faridun Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 41,
+          "min": 41
+        },
+        "evasion": {
+          "max": 133,
+          "min": 133
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 54,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Verisium": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Veiled Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        },
+        "evasion": {
+          "max": 75,
+          "min": 75
+        }
+      },
+      "requirements": {
+        "dexterity": 23,
+        "intelligence": 23,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt4VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Veiled Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 26,
+          "min": 26
+        },
+        "evasion": {
+          "max": 78,
+          "min": 78
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 32,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5",
+      "implicits": [],
+      "name": "Tribal Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        },
+        "evasion": {
+          "max": 87,
+          "min": 87
+        }
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 27,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Cruel",
+      "implicits": [],
+      "name": "Avian Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 46,
+          "min": 46
+        },
+        "evasion": {
+          "max": 149,
+          "min": 149
+        }
+      },
+      "requirements": {
+        "dexterity": 46,
+        "intelligence": 46,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Avian Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        },
+        "evasion": {
+          "max": 125,
+          "min": 125
+        }
+      },
+      "requirements": {
+        "dexterity": 46,
+        "intelligence": 46,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Endgame",
+      "implicits": [],
+      "name": "Soaring Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 55,
+          "min": 55
+        },
+        "evasion": {
+          "max": 179,
+          "min": 179
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 59,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Soaring Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 52,
+          "min": 52
+        },
+        "evasion": {
+          "max": 169,
+          "min": 169
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 59,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Tribal Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        },
+        "evasion": {
+          "max": 87,
+          "min": 87
+        }
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 27,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt5VerisiumUnique1": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Tribal Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 33,
+          "min": 33
+        },
+        "evasion": {
+          "max": 105,
+          "min": 105
+        }
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 41,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6",
+      "implicits": [],
+      "name": "Solid Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        },
+        "evasion": {
+          "max": 115,
+          "min": 115
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6Endgame",
+      "implicits": [],
+      "name": "Grinning Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 57,
+          "min": 57
+        },
+        "evasion": {
+          "max": 187,
+          "min": 187
+        }
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Grinning Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 24,
+          "min": 24
+        },
+        "evasion": {
+          "max": 78,
+          "min": 78
+        }
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 63,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Solid Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        },
+        "evasion": {
+          "max": 115,
+          "min": 115
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt6VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Solid Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        },
+        "evasion": {
+          "max": 125,
+          "min": 125
+        }
+      },
+      "requirements": {
+        "dexterity": 43,
+        "intelligence": 43,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt7",
+      "implicits": [],
+      "name": "Shaded Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 42,
+          "min": 42
+        },
+        "evasion": {
+          "max": 132,
+          "min": 132
+        }
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 41,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt7Verisium",
+      "implicits": [],
+      "name": "Runeforged Shaded Mask",
+      "properties": {},
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 41,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8",
+      "implicits": [],
+      "name": "Death Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 50,
+          "min": 50
+        },
+        "evasion": {
+          "max": 163,
+          "min": 163
+        }
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8Verisium",
+      "implicits": [],
+      "name": "Runeforged Death Mask",
+      "properties": {},
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetDexInt8VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Death Mask",
+      "properties": {
+        "energy_shield": {
+          "max": 40,
+          "min": 40
+        },
+        "evasion": {
+          "max": 130,
+          "min": 130
+        }
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt1",
+      "implicits": [],
+      "name": "Twig Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt10": {
+      "drop_level": 58,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt10",
+      "implicits": [],
+      "name": "Twilight Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 82,
+          "min": 82
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 82,
+        "level": 58,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt10Verisium": {
+      "drop_level": 58,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt10Verisium",
+      "implicits": [],
+      "name": "Runeforged Twilight Tiara",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 82,
+        "level": 58,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt10VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt10VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Twilight Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 72,
+          "min": 72
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt11": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt11",
+      "implicits": [],
+      "name": "Magus Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 90,
+          "min": 90
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt11Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt11Verisium",
+      "implicits": [],
+      "name": "Runeforged Magus Tiara",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt11VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt11VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Magus Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt1Cruel",
+      "implicits": [],
+      "name": "Druidic Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Twig Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Twig Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 48,
+          "min": 48
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt2": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt2",
+      "implicits": [],
+      "name": "Wicker Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 29,
+          "min": 29
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 10,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+      "implicits": [],
+      "name": "Avian Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 71,
+          "min": 71
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 69,
+        "level": 48,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt2Endgame",
+      "implicits": [],
+      "name": "Skycrown Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 90,
+          "min": 90
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Skycrown Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 85,
+          "min": 85
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt2Verisium": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Wicker Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 29,
+          "min": 29
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 17,
+        "level": 10,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Wicker Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 45,
+          "min": 45
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt3",
+      "implicits": [],
+      "name": "Beaded Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 35,
+          "min": 35
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 25,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel",
+      "implicits": [],
+      "name": "Desert Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 75,
+          "min": 75
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 73,
+        "level": 51,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Beaded Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 35,
+          "min": 35
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 25,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Beaded Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 24,
+          "min": 24
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 38,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt4": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+      "implicits": [],
+      "name": "Chain Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt4Cruel",
+      "implicits": [],
+      "name": "Sandsworn Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 78,
+          "min": 78
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 77,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Sandsworn Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 75,
+          "min": 75
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 77,
+        "level": 54,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt4Endgame",
+      "implicits": [],
+      "name": "Sorcerous Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 97,
+          "min": 97
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 99,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Sorcerous Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 70,
+          "min": 70
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 99,
+        "level": 70,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt4Verisium": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Chain Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 26,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Chain Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 62,
+          "min": 62
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 58,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt5",
+      "implicits": [],
+      "name": "Feathered Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 54,
+          "min": 54
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+      "implicits": [],
+      "name": "Jungle Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 84,
+          "min": 84
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 83,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Jungle Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 67,
+          "min": 67
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 83,
+        "level": 59,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame",
+      "implicits": [],
+      "name": "Kamasan Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 103,
+          "min": 103
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 107,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Kamasan Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 97,
+          "min": 97
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 107,
+        "level": 75,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Feathered Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 54,
+          "min": 54
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 48,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt5VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Feathered Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 32,
+          "min": 32
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 78,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt6": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt6",
+      "implicits": [],
+      "name": "Gold Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 62,
+          "min": 62
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 58,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt6Verisium": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Gold Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 62,
+          "min": 62
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 58,
+        "level": 40,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt6VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Gold Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 16,
+          "min": 16
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 78,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt7": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt7",
+      "implicits": [],
+      "name": "Vermeil Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt7Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt7Verisium",
+      "implicits": [],
+      "name": "Runeforged Vermeil Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 68,
+          "min": 68
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 64,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt7VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt7VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Vermeil Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 67,
+          "min": 67
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 78,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt8": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt8",
+      "implicits": [],
+      "name": "Jade Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 73,
+          "min": 73
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 71,
+        "level": 50,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt8Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt8Endgame",
+      "implicits": [],
+      "name": "Ancestral Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 109,
+          "min": 109
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 115,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt8EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt8EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Ancestral Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 115,
+        "level": 80,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt8Verisium": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt8Verisium",
+      "implicits": [],
+      "name": "Runeforged Jade Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 73,
+          "min": 73
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 71,
+        "level": 50,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt8VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt8VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Jade Tiara",
+      "properties": {
+        "energy_shield": {
+          "max": 45,
+          "min": 45
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 91,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt9": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+      "implicits": [],
+      "name": "Noble Circlet",
+      "properties": {
+        "energy_shield": {
+          "max": 76,
+          "min": 76
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 74,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetInt9Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetInt9Verisium",
+      "implicits": [],
+      "name": "Runeforged Noble Circlet",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 74,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr1",
+      "implicits": [],
+      "name": "Rusted Greathelm",
+      "properties": {
+        "armour": {
+          "max": 29,
+          "min": 29
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr10": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr10",
+      "implicits": [],
+      "name": "Goliath Greathelm",
+      "properties": {
+        "armour": {
+          "max": 288,
+          "min": 288
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 57,
+        "strength": 81
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr10Verisium": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr10Verisium",
+      "implicits": [],
+      "name": "Runeforged Goliath Greathelm",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 57,
+        "strength": 81
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr11": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr11",
+      "implicits": [],
+      "name": "Guardian Greathelm",
+      "properties": {
+        "armour": {
+          "max": 325,
+          "min": 325
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr11Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr11Verisium",
+      "implicits": [],
+      "name": "Runeforged Guardian Greathelm",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr1Cruel",
+      "implicits": [],
+      "name": "Corroded Greathelm",
+      "properties": {
+        "armour": {
+          "max": 233,
+          "min": 233
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 64
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr1Verisium": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr1Verisium",
+      "implicits": [],
+      "name": "Runeforged Rusted Greathelm",
+      "properties": {
+        "armour": {
+          "max": 29,
+          "min": 29
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Rusted Greathelm",
+      "properties": {
+        "armour": {
+          "max": 360,
+          "min": 360
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr2": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr2",
+      "implicits": [],
+      "name": "Soldier Greathelm",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 19
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr2Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr2Cruel",
+      "implicits": [],
+      "name": "Mercenary Greathelm",
+      "properties": {
+        "armour": {
+          "max": 246,
+          "min": 246
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 69
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr2Endgame",
+      "implicits": [],
+      "name": "Warmonger Greathelm",
+      "properties": {
+        "armour": {
+          "max": 325,
+          "min": 325
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Warmonger Greathelm",
+      "properties": {
+        "armour": {
+          "max": 305,
+          "min": 305
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 91
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr2Verisium": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr2Verisium",
+      "implicits": [],
+      "name": "Runeforged Soldier Greathelm",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 19
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Soldier Greathelm",
+      "properties": {
+        "armour": {
+          "max": 140,
+          "min": 140
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr3",
+      "implicits": [],
+      "name": "Wrapped Greathelm",
+      "properties": {
+        "armour": {
+          "max": 99,
+          "min": 99
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 25
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr3Cruel",
+      "implicits": [],
+      "name": "Homeguard Greathelm",
+      "properties": {
+        "armour": {
+          "max": 260,
+          "min": 260
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 73
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr3Verisium",
+      "implicits": [],
+      "name": "Runeforged Wrapped Greathelm",
+      "properties": {
+        "armour": {
+          "max": 99,
+          "min": 99
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 25
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Wrapped Greathelm",
+      "properties": {
+        "armour": {
+          "max": 170,
+          "min": 170
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 54
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr4": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr4",
+      "implicits": [],
+      "name": "Spired Greathelm",
+      "properties": {
+        "armour": {
+          "max": 149,
+          "min": 149
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 27,
+        "strength": 40
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr4Cruel",
+      "implicits": [],
+      "name": "Elegant Greathelm",
+      "properties": {
+        "armour": {
+          "max": 274,
+          "min": 274
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 77
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Elegant Greathelm",
+      "properties": {
+        "armour": {
+          "max": 252,
+          "min": 252
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 77
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr4Endgame",
+      "implicits": [],
+      "name": "Masked Greathelm",
+      "properties": {
+        "armour": {
+          "max": 341,
+          "min": 341
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 99
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Masked Greathelm",
+      "properties": {
+        "armour": {
+          "max": 279,
+          "min": 279
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 99
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr4Verisium": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr4Verisium",
+      "implicits": [],
+      "name": "Runeforged Spired Greathelm",
+      "properties": {
+        "armour": {
+          "max": 149,
+          "min": 149
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 27,
+        "strength": 40
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr4VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Spired Greathelm",
+      "properties": {
+        "armour": {
+          "max": 115,
+          "min": 115
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 58
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+      "implicits": [],
+      "name": "Elite Greathelm",
+      "properties": {
+        "armour": {
+          "max": 177,
+          "min": 177
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5Cruel",
+      "implicits": [],
+      "name": "Noble Greathelm",
+      "properties": {
+        "armour": {
+          "max": 297,
+          "min": 297
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 83
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Noble Greathelm",
+      "properties": {
+        "armour": {
+          "max": 238,
+          "min": 238
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 83
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5Endgame",
+      "implicits": [],
+      "name": "Paragon Greathelm",
+      "properties": {
+        "armour": {
+          "max": 357,
+          "min": 357
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 107
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Paragon Greathelm",
+      "properties": {
+        "armour": {
+          "max": 351,
+          "min": 351
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 107
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5Verisium",
+      "implicits": [],
+      "name": "Runeforged Elite Greathelm",
+      "properties": {
+        "armour": {
+          "max": 177,
+          "min": 177
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 48
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr5VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Elite Greathelm",
+      "properties": {
+        "armour": {
+          "max": 209,
+          "min": 209
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 78
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr6": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr6",
+      "implicits": [],
+      "name": "Warrior Greathelm",
+      "properties": {
+        "armour": {
+          "max": 191,
+          "min": 191
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 36,
+        "strength": 52
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr6Verisium": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr6Verisium",
+      "implicits": [],
+      "name": "Runeforged Warrior Greathelm",
+      "properties": {
+        "armour": {
+          "max": 191,
+          "min": 191
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 36,
+        "strength": 52
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr6VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr6VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Warrior Greathelm",
+      "properties": {
+        "armour": {
+          "max": 111,
+          "min": 111
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 78
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr7": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr7",
+      "implicits": [],
+      "name": "Commander Greathelm",
+      "properties": {
+        "armour": {
+          "max": 233,
+          "min": 233
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 64
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr7Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr7Endgame",
+      "implicits": [],
+      "name": "Imperial Greathelm",
+      "properties": {
+        "armour": {
+          "max": 374,
+          "min": 374
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 115
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr7EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr7EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Imperial Greathelm",
+      "properties": {
+        "armour": {
+          "max": 169,
+          "min": 169
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 115
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr7Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr7Verisium",
+      "implicits": [],
+      "name": "Runeforged Commander Greathelm",
+      "properties": {
+        "armour": {
+          "max": 233,
+          "min": 233
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 64
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr8": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr8",
+      "implicits": [],
+      "name": "Fierce Greathelm",
+      "properties": {
+        "armour": {
+          "max": 260,
+          "min": 260
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 73
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr8Verisium": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr8Verisium",
+      "implicits": [],
+      "name": "Runeforged Fierce Greathelm",
+      "properties": {
+        "armour": {
+          "max": 260,
+          "min": 260
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 73
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr8VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr8VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Fierce Greathelm",
+      "properties": {
+        "armour": {
+          "max": 334,
+          "min": 334
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 78
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr9": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr9",
+      "implicits": [],
+      "name": "Sentinel Greathelm",
+      "properties": {
+        "armour": {
+          "max": 265,
+          "min": 265
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 74
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStr9Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStr9Verisium",
+      "implicits": [],
+      "name": "Runeforged Sentinel Greathelm",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 74
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex1": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1",
+      "implicits": [],
+      "name": "Brimmed Helm",
+      "properties": {
+        "armour": {
+          "max": 26,
+          "min": 26
+        },
+        "evasion": {
+          "max": 20,
+          "min": 20
+        }
+      },
+      "requirements": {
+        "dexterity": 7,
+        "intelligence": 0,
+        "level": 5,
+        "strength": 7
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1Cruel",
+      "implicits": [],
+      "name": "Domed Helm",
+      "properties": {
+        "armour": {
+          "max": 128,
+          "min": 128
+        },
+        "evasion": {
+          "max": 115,
+          "min": 115
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex1Verisium": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1Verisium",
+      "implicits": [],
+      "name": "Runeforged Brimmed Helm",
+      "properties": {
+        "armour": {
+          "max": 26,
+          "min": 26
+        },
+        "evasion": {
+          "max": 20,
+          "min": 20
+        }
+      },
+      "requirements": {
+        "dexterity": 7,
+        "intelligence": 0,
+        "level": 5,
+        "strength": 7
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Brimmed Helm",
+      "properties": {
+        "armour": {
+          "max": 44,
+          "min": 44
+        },
+        "evasion": {
+          "max": 39,
+          "min": 39
+        }
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex2": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2",
+      "implicits": [],
+      "name": "Guarded Helm",
+      "properties": {
+        "armour": {
+          "max": 42,
+          "min": 42
+        },
+        "evasion": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 11,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 11
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Cruel",
+      "implicits": [],
+      "name": "Engraved Helm",
+      "properties": {
+        "armour": {
+          "max": 136,
+          "min": 136
+        },
+        "evasion": {
+          "max": 122,
+          "min": 122
+        }
+      },
+      "requirements": {
+        "dexterity": 38,
+        "intelligence": 0,
+        "level": 48,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Endgame",
+      "implicits": [],
+      "name": "Warded Helm",
+      "properties": {
+        "armour": {
+          "max": 179,
+          "min": 179
+        },
+        "evasion": {
+          "max": 163,
+          "min": 163
+        }
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Warded Helm",
+      "properties": {
+        "armour": {
+          "max": 172,
+          "min": 172
+        },
+        "evasion": {
+          "max": 156,
+          "min": 156
+        }
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Verisium": {
+      "drop_level": 11,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Verisium",
+      "implicits": [],
+      "name": "Runeforged Guarded Helm",
+      "properties": {
+        "armour": {
+          "max": 42,
+          "min": 42
+        },
+        "evasion": {
+          "max": 34,
+          "min": 34
+        }
+      },
+      "requirements": {
+        "dexterity": 11,
+        "intelligence": 0,
+        "level": 11,
+        "strength": 11
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Guarded Helm",
+      "properties": {
+        "armour": {
+          "max": 275,
+          "min": 275
+        },
+        "evasion": {
+          "max": 247,
+          "min": 247
+        }
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+      "implicits": [],
+      "name": "Visored Helm",
+      "properties": {
+        "armour": {
+          "max": 54,
+          "min": 54
+        },
+        "evasion": {
+          "max": 46,
+          "min": 46
+        }
+      },
+      "requirements": {
+        "dexterity": 15,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 15
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+      "implicits": [],
+      "name": "Soldier Helm",
+      "properties": {
+        "armour": {
+          "max": 143,
+          "min": 143
+        },
+        "evasion": {
+          "max": 129,
+          "min": 129
+        }
+      },
+      "requirements": {
+        "dexterity": 40,
+        "intelligence": 0,
+        "level": 51,
+        "strength": 40
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Verisium",
+      "implicits": [],
+      "name": "Runeforged Visored Helm",
+      "properties": {
+        "armour": {
+          "max": 54,
+          "min": 54
+        },
+        "evasion": {
+          "max": 46,
+          "min": 46
+        }
+      },
+      "requirements": {
+        "dexterity": 15,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 15
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Visored Helm",
+      "properties": {
+        "armour": {
+          "max": 77,
+          "min": 77
+        },
+        "evasion": {
+          "max": 69,
+          "min": 69
+        }
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 0,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex4": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4",
+      "implicits": [],
+      "name": "Cowled Helm",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        },
+        "evasion": {
+          "max": 70,
+          "min": 70
+        }
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 22
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Cruel",
+      "implicits": [],
+      "name": "Cabalist Helm",
+      "properties": {
+        "armour": {
+          "max": 151,
+          "min": 151
+        },
+        "evasion": {
+          "max": 137,
+          "min": 137
+        }
+      },
+      "requirements": {
+        "dexterity": 42,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 42
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Cabalist Helm",
+      "properties": {
+        "armour": {
+          "max": 121,
+          "min": 121
+        },
+        "evasion": {
+          "max": 109,
+          "min": 109
+        }
+      },
+      "requirements": {
+        "dexterity": 42,
+        "intelligence": 0,
+        "level": 54,
+        "strength": 42
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Endgame",
+      "implicits": [],
+      "name": "Cryptic Helm",
+      "properties": {
+        "armour": {
+          "max": 188,
+          "min": 188
+        },
+        "evasion": {
+          "max": 171,
+          "min": 171
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 54
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Cryptic Helm",
+      "properties": {
+        "armour": {
+          "max": 154,
+          "min": 154
+        },
+        "evasion": {
+          "max": 140,
+          "min": 140
+        }
+      },
+      "requirements": {
+        "dexterity": 54,
+        "intelligence": 0,
+        "level": 70,
+        "strength": 54
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Verisium": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Verisium",
+      "implicits": [],
+      "name": "Runeforged Cowled Helm",
+      "properties": {
+        "armour": {
+          "max": 80,
+          "min": 80
+        },
+        "evasion": {
+          "max": 70,
+          "min": 70
+        }
+      },
+      "requirements": {
+        "dexterity": 22,
+        "intelligence": 0,
+        "level": 26,
+        "strength": 22
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex4VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Cowled Helm",
+      "properties": {
+        "armour": {
+          "max": 104,
+          "min": 104
+        },
+        "evasion": {
+          "max": 93,
+          "min": 93
+        }
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5",
+      "implicits": [],
+      "name": "Shielded Helm",
+      "properties": {
+        "armour": {
+          "max": 97,
+          "min": 97
+        },
+        "evasion": {
+          "max": 87,
+          "min": 87
+        }
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 27
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+      "implicits": [],
+      "name": "Cassis Helm",
+      "properties": {
+        "armour": {
+          "max": 163,
+          "min": 163
+        },
+        "evasion": {
+          "max": 149,
+          "min": 149
+        }
+      },
+      "requirements": {
+        "dexterity": 46,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 46
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Gladiatorial Helm",
+      "properties": {
+        "armour": {
+          "max": 150,
+          "min": 150
+        },
+        "evasion": {
+          "max": 137,
+          "min": 137
+        }
+      },
+      "requirements": {
+        "dexterity": 46,
+        "intelligence": 0,
+        "level": 59,
+        "strength": 46
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+      "implicits": [],
+      "name": "Champion Helm",
+      "properties": {
+        "armour": {
+          "max": 197,
+          "min": 197
+        },
+        "evasion": {
+          "max": 179,
+          "min": 179
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Champion Helm",
+      "properties": {
+        "armour": {
+          "max": 186,
+          "min": 186
+        },
+        "evasion": {
+          "max": 169,
+          "min": 169
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Verisium",
+      "implicits": [],
+      "name": "Runeforged Shielded Helm",
+      "properties": {
+        "armour": {
+          "max": 97,
+          "min": 97
+        },
+        "evasion": {
+          "max": 87,
+          "min": 87
+        }
+      },
+      "requirements": {
+        "dexterity": 27,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 27
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex5VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Shielded Helm",
+      "properties": {
+        "armour": {
+          "max": 107,
+          "min": 107
+        },
+        "evasion": {
+          "max": 97,
+          "min": 97
+        }
+      },
+      "requirements": {
+        "dexterity": 43,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 43
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6",
+      "implicits": [],
+      "name": "Closed Helm",
+      "properties": {
+        "armour": {
+          "max": 128,
+          "min": 128
+        },
+        "evasion": {
+          "max": 115,
+          "min": 115
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Endgame",
+      "implicits": [],
+      "name": "Gladiatorial Helm",
+      "properties": {
+        "armour": {
+          "max": 206,
+          "min": 206
+        },
+        "evasion": {
+          "max": 187,
+          "min": 187
+        }
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 63
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Gladiatorial Helm",
+      "properties": {
+        "armour": {
+          "max": 86,
+          "min": 86
+        },
+        "evasion": {
+          "max": 78,
+          "min": 78
+        }
+      },
+      "requirements": {
+        "dexterity": 63,
+        "intelligence": 0,
+        "level": 80,
+        "strength": 63
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Verisium",
+      "implicits": [],
+      "name": "Runeforged Closed Helm",
+      "properties": {
+        "armour": {
+          "max": 128,
+          "min": 128
+        },
+        "evasion": {
+          "max": 115,
+          "min": 115
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+      "implicits": [],
+      "name": "Decorated Helm",
+      "properties": {
+        "armour": {
+          "max": 146,
+          "min": 146
+        },
+        "evasion": {
+          "max": 132,
+          "min": 132
+        }
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7Verisium",
+      "implicits": [],
+      "name": "Runeforged Decorated Helm",
+      "properties": {},
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex7VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Decorated Helm",
+      "properties": {
+        "armour": {
+          "max": 161,
+          "min": 161
+        },
+        "evasion": {
+          "max": 146,
+          "min": 146
+        }
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex8",
+      "implicits": [],
+      "name": "Gallant Helm",
+      "properties": {
+        "armour": {
+          "max": 179,
+          "min": 179
+        },
+        "evasion": {
+          "max": 163,
+          "min": 163
+        }
+      },
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDex8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex8Verisium",
+      "implicits": [],
+      "name": "Runeforged Gallant Helm",
+      "properties": {},
+      "requirements": {
+        "dexterity": 50,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1",
+      "implicits": [],
+      "name": "Grand Visage",
+      "properties": {
+        "armour": {
+          "max": 119,
+          "min": 119
+        },
+        "energy_shield": {
+          "max": 33,
+          "min": 33
+        },
+        "evasion": {
+          "max": 109,
+          "min": 109
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 36,
+        "level": 65,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Grand Visage",
+      "properties": {
+        "armour": {
+          "max": 113,
+          "min": 113
+        },
+        "energy_shield": {
+          "max": 31,
+          "min": 31
+        },
+        "evasion": {
+          "max": 103,
+          "min": 103
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 36,
+        "level": 65,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Grand Visage",
+      "properties": {
+        "armour": {
+          "max": 77,
+          "min": 77
+        },
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        },
+        "evasion": {
+          "max": 71,
+          "min": 71
+        }
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 36,
+        "level": 65,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDexUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexUnique1",
+      "implicits": [],
+      "name": "Ancient Visor",
+      "properties": {
+        "armour": {
+          "max": 179,
+          "min": 179
+        },
+        "evasion": {
+          "max": 163,
+          "min": 163
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrDexVerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexVerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Ancient Visor",
+      "properties": {
+        "armour": {
+          "max": 168,
+          "min": 168
+        },
+        "evasion": {
+          "max": 153,
+          "min": 153
+        }
+      },
+      "requirements": {
+        "dexterity": 59,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_dex_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt1": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1",
+      "implicits": [],
+      "name": "Iron Crown",
+      "properties": {
+        "armour": {
+          "max": 26,
+          "min": 26
+        },
+        "energy_shield": {
+          "max": 13,
+          "min": 13
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 7,
+        "level": 5,
+        "strength": 7
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt1Cruel": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1Cruel",
+      "implicits": [],
+      "name": "Mailed Crown",
+      "properties": {
+        "armour": {
+          "max": 128,
+          "min": 128
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt1Verisium": {
+      "drop_level": 5,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1Verisium",
+      "implicits": [],
+      "name": "Runeforged Iron Crown",
+      "properties": {
+        "armour": {
+          "max": 26,
+          "min": 26
+        },
+        "energy_shield": {
+          "max": 13,
+          "min": 13
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 7,
+        "level": 5,
+        "strength": 7
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt1VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Iron Crown",
+      "properties": {
+        "armour": {
+          "max": 72,
+          "min": 72
+        },
+        "energy_shield": {
+          "max": 21,
+          "min": 21
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 31,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt2": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2",
+      "implicits": [],
+      "name": "Horned Crown",
+      "properties": {
+        "armour": {
+          "max": 39,
+          "min": 39
+        },
+        "energy_shield": {
+          "max": 16,
+          "min": 16
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 10,
+        "level": 10,
+        "strength": 10
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel": {
+      "drop_level": 48,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+      "implicits": [],
+      "name": "Forest Crown",
+      "properties": {
+        "armour": {
+          "max": 136,
+          "min": 136
+        },
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 48,
+        "strength": 38
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Endgame": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Endgame",
+      "implicits": [],
+      "name": "Druidic Crown",
+      "properties": {
+        "armour": {
+          "max": 179,
+          "min": 179
+        },
+        "energy_shield": {
+          "max": 50,
+          "min": 50
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt2EndgameVerisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Druidic Crown",
+      "properties": {
+        "armour": {
+          "max": 168,
+          "min": 168
+        },
+        "energy_shield": {
+          "max": 47,
+          "min": 47
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Verisium": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Verisium",
+      "implicits": [],
+      "name": "Runeforged Horned Crown",
+      "properties": {
+        "armour": {
+          "max": 39,
+          "min": 39
+        },
+        "energy_shield": {
+          "max": 16,
+          "min": 16
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 10,
+        "level": 10,
+        "strength": 10
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt2VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Horned Crown",
+      "properties": {
+        "armour": {
+          "max": 83,
+          "min": 83
+        },
+        "energy_shield": {
+          "max": 25,
+          "min": 25
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 31,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "ezomyte_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt3": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+      "implicits": [],
+      "name": "Cultist Crown",
+      "properties": {
+        "armour": {
+          "max": 54,
+          "min": 54
+        },
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 15,
+        "level": 16,
+        "strength": 15
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt3Cruel": {
+      "drop_level": 51,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3Cruel",
+      "implicits": [],
+      "name": "Zealot Crown",
+      "properties": {
+        "armour": {
+          "max": 143,
+          "min": 143
+        },
+        "energy_shield": {
+          "max": 41,
+          "min": 41
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 40,
+        "level": 51,
+        "strength": 40
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt3Verisium": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3Verisium",
+      "implicits": [],
+      "name": "Runeforged Cultist Crown",
+      "properties": {
+        "armour": {
+          "max": 54,
+          "min": 54
+        },
+        "energy_shield": {
+          "max": 19,
+          "min": 19
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 15,
+        "level": 16,
+        "strength": 15
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt3VerisiumUnique1": {
+      "drop_level": 38,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Cultist Crown",
+      "properties": {
+        "armour": {
+          "max": 165,
+          "min": 165
+        },
+        "energy_shield": {
+          "max": 50,
+          "min": 50
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 31,
+        "level": 38,
+        "strength": 31
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt4": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+      "implicits": [],
+      "name": "Martyr Crown",
+      "properties": {
+        "armour": {
+          "max": 85,
+          "min": 85
+        },
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 28,
+        "strength": 23
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Cruel": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Cruel",
+      "implicits": [],
+      "name": "Hallowed Crown",
+      "properties": {
+        "armour": {
+          "max": 151,
+          "min": 151
+        },
+        "energy_shield": {
+          "max": 43,
+          "min": 43
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 42,
+        "level": 54,
+        "strength": 42
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt4CruelVerisium": {
+      "drop_level": 54,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Hallowed Crown",
+      "properties": {
+        "armour": {
+          "max": 127,
+          "min": 127
+        },
+        "energy_shield": {
+          "max": 36,
+          "min": 36
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 42,
+        "level": 54,
+        "strength": 42
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Endgame": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Endgame",
+      "implicits": [],
+      "name": "Saintly Crown",
+      "properties": {
+        "armour": {
+          "max": 188,
+          "min": 188
+        },
+        "energy_shield": {
+          "max": 52,
+          "min": 52
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 70,
+        "strength": 54
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt4EndgameVerisium": {
+      "drop_level": 70,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Saintly Crown",
+      "properties": {
+        "armour": {
+          "max": 139,
+          "min": 139
+        },
+        "energy_shield": {
+          "max": 39,
+          "min": 39
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 54,
+        "level": 70,
+        "strength": 54
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Verisium": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Verisium",
+      "implicits": [],
+      "name": "Runeforged Martyr Crown",
+      "properties": {
+        "armour": {
+          "max": 85,
+          "min": 85
+        },
+        "energy_shield": {
+          "max": 27,
+          "min": 27
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 23,
+        "level": 28,
+        "strength": 23
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt4VerisiumUnique1": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Martyr Crown",
+      "properties": {
+        "armour": {
+          "max": 66,
+          "min": 66
+        },
+        "energy_shield": {
+          "max": 20,
+          "min": 20
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 32,
+        "level": 40,
+        "strength": 32
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "maraketh_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt5": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5",
+      "implicits": [],
+      "name": "Heavy Crown",
+      "properties": {
+        "armour": {
+          "max": 97,
+          "min": 97
+        },
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 27,
+        "level": 33,
+        "strength": 27
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "vaal_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Cruel": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Cruel",
+      "implicits": [],
+      "name": "Inquisitor Crown",
+      "properties": {
+        "armour": {
+          "max": 163,
+          "min": 163
+        },
+        "energy_shield": {
+          "max": 46,
+          "min": 46
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 46,
+        "level": 59,
+        "strength": 46
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt5CruelVerisium": {
+      "drop_level": 59,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5CruelVerisium",
+      "implicits": [],
+      "name": "Runeforged Inquisitor Crown",
+      "properties": {
+        "armour": {
+          "max": 157,
+          "min": 157
+        },
+        "energy_shield": {
+          "max": 44,
+          "min": 44
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 46,
+        "level": 59,
+        "strength": 46
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+      "implicits": [],
+      "name": "Divine Crown",
+      "properties": {
+        "armour": {
+          "max": 197,
+          "min": 197
+        },
+        "energy_shield": {
+          "max": 55,
+          "min": 55
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 59,
+        "level": 75,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt5EndgameVerisium": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Divine Crown",
+      "properties": {
+        "armour": {
+          "max": 186,
+          "min": 186
+        },
+        "energy_shield": {
+          "max": 52,
+          "min": 52
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 59,
+        "level": 75,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Verisium": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Verisium",
+      "implicits": [],
+      "name": "Runeforged Heavy Crown",
+      "properties": {
+        "armour": {
+          "max": 97,
+          "min": 97
+        },
+        "energy_shield": {
+          "max": 30,
+          "min": 30
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 27,
+        "level": 33,
+        "strength": 27
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt5VerisiumUnique1": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5VerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Heavy Crown",
+      "properties": {
+        "armour": {
+          "max": 77,
+          "min": 77
+        },
+        "energy_shield": {
+          "max": 22,
+          "min": 22
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 43,
+        "level": 55,
+        "strength": 43
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "vaal_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt6": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6",
+      "implicits": [],
+      "name": "Spiritbone Crown",
+      "properties": {
+        "armour": {
+          "max": 128,
+          "min": 128
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt6Endgame": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6Endgame",
+      "implicits": [],
+      "name": "Cryptic Crown",
+      "properties": {
+        "armour": {
+          "max": 206,
+          "min": 206
+        },
+        "energy_shield": {
+          "max": 57,
+          "min": 57
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 63,
+        "level": 80,
+        "strength": 63
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt6EndgameVerisium": {
+      "drop_level": 80,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6EndgameVerisium",
+      "implicits": [],
+      "name": "Runeforged Cryptic Crown",
+      "properties": {
+        "armour": {
+          "max": 86,
+          "min": 86
+        },
+        "energy_shield": {
+          "max": 24,
+          "min": 24
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 63,
+        "level": 80,
+        "strength": 63
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt6Verisium": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6Verisium",
+      "implicits": [],
+      "name": "Runeforged Spiritbone Crown",
+      "properties": {
+        "armour": {
+          "max": 128,
+          "min": 128
+        },
+        "energy_shield": {
+          "max": 37,
+          "min": 37
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 36,
+        "level": 45,
+        "strength": 36
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique1",
+      "implicits": [
+        "KeeperOfTheArcVerisiumImplicit3Sockets1"
+      ],
+      "name": "Runemastered Spiritbone Crown",
+      "properties": {
+        "armour": {
+          "max": 116,
+          "min": 116
+        },
+        "energy_shield": {
+          "max": 32,
+          "min": 32
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique2",
+      "implicits": [
+        "KeeperOfTheArcVerisiumImplicitWardRegen1",
+        "KeeperOfTheArcVerisiumImplicitIntelligenceRequirement1",
+        "KeeperOfTheArcVerisiumImplicitUnaffectedbyCurses1"
+      ],
+      "name": "Runemastered Spiritbone Crown",
+      "properties": {
+        "armour": {
+          "max": 116,
+          "min": 116
+        },
+        "energy_shield": {
+          "max": 32,
+          "min": 32
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique3",
+      "implicits": [
+        "KeeperOfTheArcVerisiumImplicitVerisiumCharges1"
+      ],
+      "name": "Runemastered Spiritbone Crown",
+      "properties": {
+        "armour": {
+          "max": 116,
+          "min": 116
+        },
+        "energy_shield": {
+          "max": 32,
+          "min": 32
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "karui_basetype",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt7": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+      "implicits": [],
+      "name": "Lavish Crown",
+      "properties": {
+        "armour": {
+          "max": 146,
+          "min": 146
+        },
+        "energy_shield": {
+          "max": 42,
+          "min": 42
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 41,
+        "level": 52,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt7Verisium": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7Verisium",
+      "implicits": [],
+      "name": "Runeforged Lavish Crown",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 41,
+        "level": 52,
+        "strength": 41
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt8": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt8",
+      "implicits": [],
+      "name": "Archon Crown",
+      "properties": {
+        "armour": {
+          "max": 179,
+          "min": 179
+        },
+        "energy_shield": {
+          "max": 50,
+          "min": 50
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrInt8Verisium": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt8Verisium",
+      "implicits": [],
+      "name": "Runeforged Archon Crown",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 50,
+        "level": 65,
+        "strength": 50
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrIntUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrIntUnique1",
+      "implicits": [],
+      "name": "Tenebrous Crown",
+      "properties": {
+        "armour": {
+          "max": 179,
+          "min": 179
+        },
+        "energy_shield": {
+          "max": 50,
+          "min": 50
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 59,
+        "level": 65,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/FourHelmetStrIntVerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Armours/Helmets/FourHelmetStrIntVerisiumUnique1",
+      "implicits": [],
+      "name": "Runemastered Tenebrous Crown",
+      "properties": {
+        "armour": {
+          "max": 143,
+          "min": 143
+        },
+        "energy_shield": {
+          "max": 40,
+          "min": 40
+        }
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 59,
+        "level": 65,
+        "strength": 59
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "str_int_armour",
+        "runeforged",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/HelmetDemigods1": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Helmets/HelmetDemigods1",
+      "implicits": [
+        "AllResistancesImplictHelmetDemigods1"
+      ],
+      "name": "Golden Visage",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "not_for_sale",
+        "demigods",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    },
+    "Metadata/Items/Armours/Helmets/HelmetWreath1": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Armours/Helmets/HelmetWreath1",
+      "implicits": [
+        "AllAttributesImplicitWreath1"
+      ],
+      "name": "Golden Wreath",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "not_for_sale",
+        "demigods",
+        "helmet",
+        "armour",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Helmets"
+}

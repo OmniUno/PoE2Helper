@@ -1,0 +1,7 @@
+# Normalise everything to LF in the repository. The committed JSON under data/ is
+# regenerated on Windows but must diff cleanly regardless of who refreshes it.
+* text=auto eol=lf
+
+# Generated data — collapse it in PR diffs; it's reviewed via the refresh summary.
+data/mods/*.json linguist-generated=true
+data/bases/*.json linguist-generated=true

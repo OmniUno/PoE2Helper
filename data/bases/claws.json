@@ -1,0 +1,407 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw1",
+      "implicits": [],
+      "name": "Crude Claw",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 10,
+        "physical_damage_min": 4,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw10": {
+      "drop_level": 49,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw10",
+      "implicits": [],
+      "name": "Sharktooth Claw",
+      "properties": {
+        "attack_time": 588,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 52,
+        "physical_damage_min": 25,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 87,
+        "intelligence": 0,
+        "level": 49,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw11",
+      "implicits": [],
+      "name": "Armoured Claw",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 63,
+        "physical_damage_min": 27,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 92,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw12": {
+      "drop_level": 55,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw12",
+      "implicits": [],
+      "name": "Piercing Claw",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 68,
+        "physical_damage_min": 23,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 97,
+        "intelligence": 0,
+        "level": 55,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw13",
+      "implicits": [],
+      "name": "Talon Claw",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 79,
+        "physical_damage_min": 23,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 114,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw2": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw2",
+      "implicits": [],
+      "name": "Pict Claw",
+      "properties": {
+        "attack_time": 588,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 16,
+        "physical_damage_min": 4,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 0,
+        "level": 6,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw3": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw3",
+      "implicits": [
+        "ClawImplicitLifeGainPerTargetLocal1"
+      ],
+      "name": "Wolfbone Claw",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 23,
+        "physical_damage_min": 7,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 24,
+        "intelligence": 0,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw4",
+      "implicits": [],
+      "name": "Forked Claw",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 26,
+        "physical_damage_min": 10,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 31,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw5": {
+      "drop_level": 22,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw5",
+      "implicits": [],
+      "name": "Plated Claw",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 31,
+        "physical_damage_min": 13,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 41,
+        "intelligence": 0,
+        "level": 22,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw6": {
+      "drop_level": 28,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw6",
+      "implicits": [
+        "ClawImplicitLocalChanceToBlind1"
+      ],
+      "name": "Edged Claw",
+      "properties": {
+        "attack_time": 588,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 38,
+        "physical_damage_min": 11,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 52,
+        "intelligence": 0,
+        "level": 28,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw7",
+      "implicits": [],
+      "name": "Arced Claw",
+      "properties": {
+        "attack_time": 606,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 46,
+        "physical_damage_min": 12,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 60,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "vaal_basetype",
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw8": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw8",
+      "implicits": [],
+      "name": "Hooked Claw",
+      "properties": {
+        "attack_time": 645,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 49,
+        "physical_damage_min": 16,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 65,
+        "intelligence": 0,
+        "level": 36,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "vaal_basetype",
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw9",
+      "implicits": [],
+      "name": "Razorglass Claw",
+      "properties": {
+        "attack_time": 625,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 54,
+        "physical_damage_min": 23,
+        "range": 11
+      },
+      "requirements": {
+        "dexterity": 80,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 0
+      },
+      "size": [
+        2,
+        2
+      ],
+      "tags": [
+        "claw",
+        "one_hand_weapon",
+        "onehand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Claws"
+}

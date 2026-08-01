@@ -1,0 +1,357 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1",
+      "implicits": [],
+      "name": "Rattling Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre10": {
+      "drop_level": 49,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre10",
+      "implicits": [],
+      "name": "Wrath Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 87,
+        "level": 49,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre11",
+      "implicits": [],
+      "name": "Aromatic Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 92,
+        "level": 52,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre12": {
+      "drop_level": 58,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre12",
+      "implicits": [],
+      "name": "Pious Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 102,
+        "level": 58,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre13",
+      "implicits": [],
+      "name": "Hallowed Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 114,
+        "level": 65,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre2": {
+      "drop_level": 6,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre2",
+      "implicits": [],
+      "name": "Stoic Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 12,
+        "level": 6,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre3": {
+      "drop_level": 12,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre3",
+      "implicits": [],
+      "name": "Lupine Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 24,
+        "level": 12,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre4",
+      "implicits": [],
+      "name": "Omen Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 25,
+        "level": 16,
+        "strength": 12
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre5": {
+      "drop_level": 21,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre5",
+      "implicits": [],
+      "name": "Ochre Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 40,
+        "level": 21,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6a": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6a",
+      "implicits": [],
+      "name": "Shrine Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 26,
+        "strength": 17
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6b": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6b",
+      "implicits": [],
+      "name": "Shrine Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 26,
+        "strength": 17
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6c": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6c",
+      "implicits": [],
+      "name": "Shrine Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 26,
+        "strength": 17
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre7",
+      "implicits": [],
+      "name": "Devouring Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 60,
+        "level": 33,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8": {
+      "drop_level": 36,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8",
+      "implicits": [],
+      "name": "Clasped Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 65,
+        "level": 36,
+        "strength": 0
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre9",
+      "implicits": [],
+      "name": "Devotional Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 63,
+        "level": 45,
+        "strength": 26
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptreUnique1": {
+      "drop_level": 26,
+      "id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptreUnique1",
+      "implicits": [],
+      "name": "Shrine Sceptre",
+      "properties": {},
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 38,
+        "level": 26,
+        "strength": 17
+      },
+      "size": [
+        2,
+        3
+      ],
+      "tags": [
+        "sceptre",
+        "onehand",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Sceptres"
+}

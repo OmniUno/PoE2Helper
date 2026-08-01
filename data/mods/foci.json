@@ -1,0 +1,6906 @@
+{
+  "item_class": "Foci",
+  "mods": {
+    "ChaosDamagePrefixOnWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnWeapon1",
+      "name": "Impure",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 34,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(25-34)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnWeapon2",
+      "name": "Tainted",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 44,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(35-44)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnWeapon3",
+      "name": "Clouded",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 54,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(45-54)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnWeapon4",
+      "name": "Darkened",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 64,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(55-64)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnWeapon5",
+      "name": "Malignant",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 74,
+          "min": 65
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(65-74)% increased [Chaos] Damage"
+    },
+    "ChaosDamagePrefixOnWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ChaosDamagePrefixOnWeapon6",
+      "name": "Vile",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_chaos_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "chaos_damage_+%",
+          "max": 89,
+          "min": 75
+        }
+      ],
+      "tags": [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ],
+      "text": "(75-89)% increased [Chaos] Damage"
+    },
+    "ChaosResist1": {
+      "affix": "suffix",
+      "group": "ChaosResistance",
+      "id": "ChaosResist1",
+      "name": "of the Lost",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 7,
+          "min": 4
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(4-7)% to [Resistances|Chaos Resistance]"
+    },
+    "ChaosResist2": {
+      "affix": "suffix",
+      "group": "ChaosResistance",
+      "id": "ChaosResist2",
+      "name": "of Banishment",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 11,
+          "min": 8
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(8-11)% to [Resistances|Chaos Resistance]"
+    },
+    "ChaosResist3": {
+      "affix": "suffix",
+      "group": "ChaosResistance",
+      "id": "ChaosResist3",
+      "name": "of Eviction",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 15,
+          "min": 12
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(12-15)% to [Resistances|Chaos Resistance]"
+    },
+    "ChaosResist4": {
+      "affix": "suffix",
+      "group": "ChaosResistance",
+      "id": "ChaosResist4",
+      "name": "of Expulsion",
+      "required_level": 56,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 19,
+          "min": 16
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(16-19)% to [Resistances|Chaos Resistance]"
+    },
+    "ChaosResist5": {
+      "affix": "suffix",
+      "group": "ChaosResistance",
+      "id": "ChaosResist5",
+      "name": "of Exile",
+      "required_level": 68,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 23,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(20-23)% to [Resistances|Chaos Resistance]"
+    },
+    "ChaosResist6": {
+      "affix": "suffix",
+      "group": "ChaosResistance",
+      "id": "ChaosResist6",
+      "name": "of Bameth",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 27,
+          "min": 24
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(24-27)% to [Resistances|Chaos Resistance]"
+    },
+    "ColdDamagePrefixOnWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnWeapon1",
+      "name": "Bitter",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 34,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(25-34)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnWeapon2",
+      "name": "Biting",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 44,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(35-44)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnWeapon3_": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnWeapon3_",
+      "name": "Alpine",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 54,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(45-54)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnWeapon4",
+      "name": "Snowy",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 64,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(55-64)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnWeapon5_": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnWeapon5_",
+      "name": "Hailing",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 74,
+          "min": 65
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(65-74)% increased [Cold] Damage"
+    },
+    "ColdDamagePrefixOnWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "ColdDamagePrefixOnWeapon6",
+      "name": "Arctic",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_cold_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "cold_damage_+%",
+          "max": 89,
+          "min": 75
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      "text": "(75-89)% increased [Cold] Damage"
+    },
+    "ColdResist1": {
+      "affix": "suffix",
+      "group": "ColdResistance",
+      "id": "ColdResist1",
+      "name": "of the Seal",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 10,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(6-10)% to [Resistances|Cold Resistance]"
+    },
+    "ColdResist2": {
+      "affix": "suffix",
+      "group": "ColdResistance",
+      "id": "ColdResist2",
+      "name": "of the Penguin",
+      "required_level": 14,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 15,
+          "min": 11
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(11-15)% to [Resistances|Cold Resistance]"
+    },
+    "ColdResist3": {
+      "affix": "suffix",
+      "group": "ColdResistance",
+      "id": "ColdResist3",
+      "name": "of the Narwhal",
+      "required_level": 26,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 20,
+          "min": 16
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(16-20)% to [Resistances|Cold Resistance]"
+    },
+    "ColdResist4": {
+      "affix": "suffix",
+      "group": "ColdResistance",
+      "id": "ColdResist4",
+      "name": "of the Yeti",
+      "required_level": 38,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 25,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(21-25)% to [Resistances|Cold Resistance]"
+    },
+    "ColdResist5": {
+      "affix": "suffix",
+      "group": "ColdResistance",
+      "id": "ColdResist5",
+      "name": "of the Walrus",
+      "required_level": 50,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 30,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(26-30)% to [Resistances|Cold Resistance]"
+    },
+    "ColdResist6": {
+      "affix": "suffix",
+      "group": "ColdResistance",
+      "id": "ColdResist6",
+      "name": "of the Polar Bear",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 35,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(31-35)% to [Resistances|Cold Resistance]"
+    },
+    "ColdResist7": {
+      "affix": "suffix",
+      "group": "ColdResistance",
+      "id": "ColdResist7",
+      "name": "of the Ice",
+      "required_level": 71,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 40,
+          "min": 36
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(36-40)% to [Resistances|Cold Resistance]"
+    },
+    "ColdResist8": {
+      "affix": "suffix",
+      "group": "ColdResistance",
+      "id": "ColdResist8",
+      "name": "of Haast",
+      "required_level": 82,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 45,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(41-45)% to [Resistances|Cold Resistance]"
+    },
+    "CorruptionIncreasedMana1": {
+      "affix": "corrupted",
+      "group": "IncreasedMana",
+      "id": "CorruptionIncreasedMana1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 25,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(20-25) to maximum Mana"
+    },
+    "CorruptionLocalIncreasedEnergyShieldPercent1": {
+      "affix": "corrupted",
+      "group": "DefencesPercent",
+      "id": "CorruptionLocalIncreasedEnergyShieldPercent1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 25,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(15-25)% increased [EnergyShield|Energy Shield]"
+    },
+    "CorruptionReducedLocalAttributeRequirements1": {
+      "affix": "corrupted",
+      "group": "LocalAttributeRequirements",
+      "id": "CorruptionReducedLocalAttributeRequirements1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -10,
+          "min": -20
+        }
+      ],
+      "tags": [],
+      "text": "(20-10)% reduced [Attributes|Attribute] Requirements"
+    },
+    "CorruptionSpellDamageOnWeapon1": {
+      "affix": "corrupted",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "CorruptionSpellDamageOnWeapon1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 30,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(20-30)% increased [Spell] Damage"
+    },
+    "CorruptionUpgradeIncreasedMana1": {
+      "affix": "unique",
+      "group": "IncreasedMana",
+      "id": "CorruptionUpgradeIncreasedMana1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "quiver",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 100,
+          "min": 80
+        }
+      ],
+      "tags": [
+        "resource",
+        "upgraded_corruption_mod",
+        "mana"
+      ],
+      "text": "+(80-100) to maximum Mana"
+    },
+    "CorruptionUpgradeJewelChaosResist1": {
+      "affix": "unique",
+      "group": "ChaosResistance",
+      "id": "CorruptionUpgradeJewelChaosResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_chaos_damage_resistance_%",
+          "max": 13,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "chaos_resistance",
+        "upgraded_corruption_mod",
+        "chaos",
+        "resistance"
+      ],
+      "text": "+(10-13)% to [Resistances|Chaos Resistance]"
+    },
+    "CorruptionUpgradeJewelColdResist1": {
+      "affix": "unique",
+      "group": "ColdResistance",
+      "id": "CorruptionUpgradeJewelColdResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cold_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "cold_resistance",
+        "elemental_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Cold Resistance]"
+    },
+    "CorruptionUpgradeJewelDexterity1": {
+      "affix": "unique",
+      "group": "Dexterity",
+      "id": "CorruptionUpgradeJewelDexterity1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_dexterity",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Dexterity|Dexterity]"
+    },
+    "CorruptionUpgradeJewelFireResist1": {
+      "affix": "unique",
+      "group": "FireResistance",
+      "id": "CorruptionUpgradeJewelFireResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Fire Resistance]"
+    },
+    "CorruptionUpgradeJewelIntelligence1": {
+      "affix": "unique",
+      "group": "Intelligence",
+      "id": "CorruptionUpgradeJewelIntelligence1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Intelligence|Intelligence]"
+    },
+    "CorruptionUpgradeJewelLightningResist1": {
+      "affix": "unique",
+      "group": "LightningResistance",
+      "id": "CorruptionUpgradeJewelLightningResist1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 20,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "upgraded_corruption_mod",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(15-20)% to [Resistances|Lightning Resistance]"
+    },
+    "CorruptionUpgradeJewelStrength1": {
+      "affix": "unique",
+      "group": "Strength",
+      "id": "CorruptionUpgradeJewelStrength1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "default",
+          "weight": 1
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_strength",
+          "max": 16,
+          "min": 14
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod",
+        "attribute"
+      ],
+      "text": "+(14-16) to [Strength|Strength]"
+    },
+    "CorruptionUpgradeLocalIncreasedEnergyShieldPercent1": {
+      "affix": "unique",
+      "group": "DefencesPercent",
+      "id": "CorruptionUpgradeLocalIncreasedEnergyShieldPercent1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 60,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "defences",
+        "upgraded_corruption_mod",
+        "energy_shield"
+      ],
+      "text": "(40-60)% increased [EnergyShield|Energy Shield]"
+    },
+    "CorruptionUpgradeReducedLocalAttributeRequirements1": {
+      "affix": "unique",
+      "group": "LocalAttributeRequirements",
+      "id": "CorruptionUpgradeReducedLocalAttributeRequirements1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -30,
+          "min": -50
+        }
+      ],
+      "tags": [
+        "upgraded_corruption_mod"
+      ],
+      "text": "(50-30)% reduced [Attributes|Attribute] Requirements"
+    },
+    "CorruptionUpgradeSpellDamageOnWeapon1": {
+      "affix": "unique",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "CorruptionUpgradeSpellDamageOnWeapon1",
+      "name": "",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 90,
+          "min": 60
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "upgraded_corruption_mod",
+        "damage",
+        "caster"
+      ],
+      "text": "(60-90)% increased [Spell] Damage"
+    },
+    "EnergyShieldRechargeRate4": {
+      "affix": "suffix",
+      "group": "EnergyShieldRegeneration",
+      "id": "EnergyShieldRechargeRate4",
+      "name": "of Buffering",
+      "required_level": 48,
+      "spawn_weights": [
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "energy_shield_recharge_rate_+%",
+          "max": 19,
+          "min": 16
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(16-19)% increased [ESRechargeRate|Energy Shield Recharge Rate]"
+    },
+    "EnergyShieldRechargeRate5______": {
+      "affix": "suffix",
+      "group": "EnergyShieldRegeneration",
+      "id": "EnergyShieldRechargeRate5______",
+      "name": "of Ardour",
+      "required_level": 66,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "energy_shield_recharge_rate_+%",
+          "max": 23,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(20-23)% increased [ESRechargeRate|Energy Shield Recharge Rate]"
+    },
+    "EnergyShieldRechargeRate6": {
+      "affix": "suffix",
+      "group": "EnergyShieldRegeneration",
+      "id": "EnergyShieldRechargeRate6",
+      "name": "of Suffusion",
+      "required_level": 81,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "energy_shield_recharge_rate_+%",
+          "max": 27,
+          "min": 24
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(24-27)% increased [ESRechargeRate|Energy Shield Recharge Rate]"
+    },
+    "FireDamagePrefixOnWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnWeapon1",
+      "name": "Searing",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 34,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(25-34)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnWeapon2",
+      "name": "Sizzling",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 44,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(35-44)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnWeapon3",
+      "name": "Blistering",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 54,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(45-54)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnWeapon4",
+      "name": "Cauterising",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 64,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(55-64)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnWeapon5_": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnWeapon5_",
+      "name": "Smoldering",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 74,
+          "min": 65
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(65-74)% increased [Fire] Damage"
+    },
+    "FireDamagePrefixOnWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "FireDamagePrefixOnWeapon6",
+      "name": "Magmatic",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_fire_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "fire_damage_+%",
+          "max": 89,
+          "min": 75
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ],
+      "text": "(75-89)% increased [Fire] Damage"
+    },
+    "FireResist1": {
+      "affix": "suffix",
+      "group": "FireResistance",
+      "id": "FireResist1",
+      "name": "of the Whelpling",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 10,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(6-10)% to [Resistances|Fire Resistance]"
+    },
+    "FireResist2": {
+      "affix": "suffix",
+      "group": "FireResistance",
+      "id": "FireResist2",
+      "name": "of the Salamander",
+      "required_level": 12,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 15,
+          "min": 11
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(11-15)% to [Resistances|Fire Resistance]"
+    },
+    "FireResist3": {
+      "affix": "suffix",
+      "group": "FireResistance",
+      "id": "FireResist3",
+      "name": "of the Drake",
+      "required_level": 24,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 20,
+          "min": 16
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(16-20)% to [Resistances|Fire Resistance]"
+    },
+    "FireResist4": {
+      "affix": "suffix",
+      "group": "FireResistance",
+      "id": "FireResist4",
+      "name": "of the Kiln",
+      "required_level": 36,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 25,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(21-25)% to [Resistances|Fire Resistance]"
+    },
+    "FireResist5": {
+      "affix": "suffix",
+      "group": "FireResistance",
+      "id": "FireResist5",
+      "name": "of the Furnace",
+      "required_level": 48,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 30,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(26-30)% to [Resistances|Fire Resistance]"
+    },
+    "FireResist6": {
+      "affix": "suffix",
+      "group": "FireResistance",
+      "id": "FireResist6",
+      "name": "of the Volcano",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 35,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(31-35)% to [Resistances|Fire Resistance]"
+    },
+    "FireResist7": {
+      "affix": "suffix",
+      "group": "FireResistance",
+      "id": "FireResist7",
+      "name": "of Magma",
+      "required_level": 71,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 40,
+          "min": 36
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(36-40)% to [Resistances|Fire Resistance]"
+    },
+    "FireResist8": {
+      "affix": "suffix",
+      "group": "FireResistance",
+      "id": "FireResist8",
+      "name": "of Tzteosh",
+      "required_level": 82,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_fire_damage_resistance_%",
+          "max": 45,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      "text": "+(41-45)% to [Resistances|Fire Resistance]"
+    },
+    "GlobalSpellGemsLevel1": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalSpellGemsLevel1",
+      "name": "of the Mage",
+      "required_level": 10,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "max": 1,
+          "min": 1
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "text": "+1 to Level of all [Spell|Spell] Skills"
+    },
+    "GlobalSpellGemsLevel2": {
+      "affix": "suffix",
+      "group": "IncreaseSocketedGemLevel",
+      "id": "GlobalSpellGemsLevel2",
+      "name": "of the Enchanter",
+      "required_level": 41,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_skill_gem_level_+",
+          "max": 2,
+          "min": 2
+        }
+      ],
+      "tags": [
+        "caster",
+        "gem"
+      ],
+      "text": "+2 to Level of all [Spell|Spell] Skills"
+    },
+    "IncreasedCastSpeed1": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeed1",
+      "name": "of Talent",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 12,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(9-12)% increased Cast Speed"
+    },
+    "IncreasedCastSpeed2": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeed2",
+      "name": "of Nimbleness",
+      "required_level": 15,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 16,
+          "min": 13
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(13-16)% increased Cast Speed"
+    },
+    "IncreasedCastSpeed3": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeed3",
+      "name": "of Expertise",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 20,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(17-20)% increased Cast Speed"
+    },
+    "IncreasedCastSpeed4": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeed4",
+      "name": "of Sortilege",
+      "required_level": 45,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 24,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(21-24)% increased Cast Speed"
+    },
+    "IncreasedCastSpeed5": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeed5",
+      "name": "of Legerdemain",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 28,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(25-28)% increased Cast Speed"
+    },
+    "IncreasedCastSpeed6": {
+      "affix": "suffix",
+      "group": "IncreasedCastSpeed",
+      "id": "IncreasedCastSpeed6",
+      "name": "of Prestidigitation",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_cast_speed_+%",
+          "max": 32,
+          "min": 29
+        }
+      ],
+      "tags": [
+        "caster_speed",
+        "caster",
+        "speed"
+      ],
+      "text": "(29-32)% increased Cast Speed"
+    },
+    "IncreasedMana1": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana1",
+      "name": "Beryl",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 14,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(10-14) to maximum Mana"
+    },
+    "IncreasedMana10": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana10",
+      "name": "Mazarine",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 149,
+          "min": 125
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(125-149) to maximum Mana"
+    },
+    "IncreasedMana11": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana11",
+      "name": "Blue",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 164,
+          "min": 150
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(150-164) to maximum Mana"
+    },
+    "IncreasedMana2": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana2",
+      "name": "Cobalt",
+      "required_level": 6,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 24,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(15-24) to maximum Mana"
+    },
+    "IncreasedMana3": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana3",
+      "name": "Azure",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 34,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(25-34) to maximum Mana"
+    },
+    "IncreasedMana4": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana4",
+      "name": "Teal",
+      "required_level": 25,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 54,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(35-54) to maximum Mana"
+    },
+    "IncreasedMana5": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana5",
+      "name": "Cerulean",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 64,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(55-64) to maximum Mana"
+    },
+    "IncreasedMana6": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana6",
+      "name": "Aqua",
+      "required_level": 38,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 79,
+          "min": 65
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(65-79) to maximum Mana"
+    },
+    "IncreasedMana7": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana7",
+      "name": "Opalescent",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 89,
+          "min": 80
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(80-89) to maximum Mana"
+    },
+    "IncreasedMana8": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana8",
+      "name": "Gentian",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 104,
+          "min": 90
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(90-104) to maximum Mana"
+    },
+    "IncreasedMana9": {
+      "affix": "prefix",
+      "group": "IncreasedMana",
+      "id": "IncreasedMana9",
+      "name": "Chalybeous",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_maximum_mana",
+          "max": 124,
+          "min": 105
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "+(105-124) to maximum Mana"
+    },
+    "Intelligence1": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence1",
+      "name": "of the Pupil",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 8,
+          "min": 5
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(5-8) to [Intelligence|Intelligence]"
+    },
+    "Intelligence2": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence2",
+      "name": "of the Student",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 12,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(9-12) to [Intelligence|Intelligence]"
+    },
+    "Intelligence3": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence3",
+      "name": "of the Prodigy",
+      "required_level": 22,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 16,
+          "min": 13
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(13-16) to [Intelligence|Intelligence]"
+    },
+    "Intelligence4": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence4",
+      "name": "of the Augur",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 20,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(17-20) to [Intelligence|Intelligence]"
+    },
+    "Intelligence5": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence5",
+      "name": "of the Philosopher",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 24,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(21-24) to [Intelligence|Intelligence]"
+    },
+    "Intelligence6": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence6",
+      "name": "of the Sage",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 27,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(25-27) to [Intelligence|Intelligence]"
+    },
+    "Intelligence7": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence7",
+      "name": "of the Savant",
+      "required_level": 66,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 30,
+          "min": 28
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(28-30) to [Intelligence|Intelligence]"
+    },
+    "Intelligence8": {
+      "affix": "suffix",
+      "group": "Intelligence",
+      "id": "Intelligence8",
+      "name": "of the Virtuoso",
+      "required_level": 74,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "dagger",
+          "weight": 1
+        },
+        {
+          "tag": "warstaff",
+          "weight": 1
+        },
+        {
+          "tag": "flail",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "talisman",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "additional_intelligence",
+          "max": 33,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "attribute"
+      ],
+      "text": "+(31-33) to [Intelligence|Intelligence]"
+    },
+    "LightningDamagePrefixOnWeapon1_": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnWeapon1_",
+      "name": "Charged",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 34,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(25-34)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnWeapon2",
+      "name": "Hissing",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 44,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(35-44)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnWeapon3",
+      "name": "Bolting",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 54,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(45-54)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnWeapon4",
+      "name": "Coursing",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 64,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(55-64)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnWeapon5",
+      "name": "Striking",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 74,
+          "min": 65
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(65-74)% increased [Lightning] Damage"
+    },
+    "LightningDamagePrefixOnWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "LightningDamagePrefixOnWeapon6",
+      "name": "Smiting",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_lightning_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "lightning_damage_+%",
+          "max": 89,
+          "min": 75
+        }
+      ],
+      "tags": [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ],
+      "text": "(75-89)% increased [Lightning] Damage"
+    },
+    "LightningResist1": {
+      "affix": "suffix",
+      "group": "LightningResistance",
+      "id": "LightningResist1",
+      "name": "of the Cloud",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 10,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(6-10)% to [Resistances|Lightning Resistance]"
+    },
+    "LightningResist2": {
+      "affix": "suffix",
+      "group": "LightningResistance",
+      "id": "LightningResist2",
+      "name": "of the Squall",
+      "required_level": 13,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 15,
+          "min": 11
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(11-15)% to [Resistances|Lightning Resistance]"
+    },
+    "LightningResist3": {
+      "affix": "suffix",
+      "group": "LightningResistance",
+      "id": "LightningResist3",
+      "name": "of the Storm",
+      "required_level": 25,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 20,
+          "min": 16
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(16-20)% to [Resistances|Lightning Resistance]"
+    },
+    "LightningResist4": {
+      "affix": "suffix",
+      "group": "LightningResistance",
+      "id": "LightningResist4",
+      "name": "of the Thunderhead",
+      "required_level": 37,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 25,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(21-25)% to [Resistances|Lightning Resistance]"
+    },
+    "LightningResist5": {
+      "affix": "suffix",
+      "group": "LightningResistance",
+      "id": "LightningResist5",
+      "name": "of the Tempest",
+      "required_level": 49,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 30,
+          "min": 26
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(26-30)% to [Resistances|Lightning Resistance]"
+    },
+    "LightningResist6": {
+      "affix": "suffix",
+      "group": "LightningResistance",
+      "id": "LightningResist6",
+      "name": "of the Maelstrom",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 35,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(31-35)% to [Resistances|Lightning Resistance]"
+    },
+    "LightningResist7": {
+      "affix": "suffix",
+      "group": "LightningResistance",
+      "id": "LightningResist7",
+      "name": "of the Lightning",
+      "required_level": 71,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 40,
+          "min": 36
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(36-40)% to [Resistances|Lightning Resistance]"
+    },
+    "LightningResist8": {
+      "affix": "suffix",
+      "group": "LightningResistance",
+      "id": "LightningResist8",
+      "name": "of Ephij",
+      "required_level": 82,
+      "spawn_weights": [
+        {
+          "tag": "armour",
+          "weight": 1
+        },
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "belt",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_lightning_damage_resistance_%",
+          "max": 45,
+          "min": 41
+        }
+      ],
+      "tags": [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      "text": "+(41-45)% to [Resistances|Lightning Resistance]"
+    },
+    "LocalIncreasedEnergyShield1": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield1",
+      "name": "Shining",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 17,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(10-17) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield10": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield10",
+      "name": "Incandescent",
+      "required_level": 70,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 90,
+          "min": 81
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(81-90) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield2": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield2",
+      "name": "Glimmering",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 24,
+          "min": 18
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(18-24) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield3": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield3",
+      "name": "Glittering",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 30,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(25-30) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield4": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield4",
+      "name": "Glowing",
+      "required_level": 25,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 35,
+          "min": 31
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(31-35) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield5": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield5",
+      "name": "Radiating",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 41,
+          "min": 36
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(36-41) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield6": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield6",
+      "name": "Pulsing",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 47,
+          "min": 42
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(42-47) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield7": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield7",
+      "name": "Blazing",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 60,
+          "min": 48
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(48-60) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield8": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield8",
+      "name": "Dazzling",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 73,
+          "min": 61
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(61-73) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShield9": {
+      "affix": "prefix",
+      "group": "BaseLocalDefences",
+      "id": "LocalIncreasedEnergyShield9",
+      "name": "Scintillating",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "helmet",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "str_dex_int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield",
+          "max": 80,
+          "min": 74
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "+(74-80) to maximum [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShieldAndMana1": {
+      "affix": "prefix",
+      "group": "BaseLocalDefencesAndMana",
+      "id": "LocalIncreasedEnergyShieldAndMana1",
+      "name": "Imbued",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 13,
+          "min": 6
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 8,
+          "min": 6
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "mana",
+        "energy_shield"
+      ],
+      "text": "(6-13)% increased [EnergyShield|Energy Shield]\n+(6-8) to maximum Mana"
+    },
+    "LocalIncreasedEnergyShieldAndMana2": {
+      "affix": "prefix",
+      "group": "BaseLocalDefencesAndMana",
+      "id": "LocalIncreasedEnergyShieldAndMana2",
+      "name": "Serene",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 20,
+          "min": 14
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 16,
+          "min": 9
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "mana",
+        "energy_shield"
+      ],
+      "text": "(14-20)% increased [EnergyShield|Energy Shield]\n+(9-16) to maximum Mana"
+    },
+    "LocalIncreasedEnergyShieldAndMana3": {
+      "affix": "prefix",
+      "group": "BaseLocalDefencesAndMana",
+      "id": "LocalIncreasedEnergyShieldAndMana3",
+      "name": "Sacred",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 26,
+          "min": 21
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 20,
+          "min": 17
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "mana",
+        "energy_shield"
+      ],
+      "text": "(21-26)% increased [EnergyShield|Energy Shield]\n+(17-20) to maximum Mana"
+    },
+    "LocalIncreasedEnergyShieldAndMana4": {
+      "affix": "prefix",
+      "group": "BaseLocalDefencesAndMana",
+      "id": "LocalIncreasedEnergyShieldAndMana4",
+      "name": "Celestial",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 32,
+          "min": 27
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 26,
+          "min": 21
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "mana",
+        "energy_shield"
+      ],
+      "text": "(27-32)% increased [EnergyShield|Energy Shield]\n+(21-26) to maximum Mana"
+    },
+    "LocalIncreasedEnergyShieldAndMana5": {
+      "affix": "prefix",
+      "group": "BaseLocalDefencesAndMana",
+      "id": "LocalIncreasedEnergyShieldAndMana5",
+      "name": "Heavenly",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 38,
+          "min": 33
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 32,
+          "min": 27
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "mana",
+        "energy_shield"
+      ],
+      "text": "(33-38)% increased [EnergyShield|Energy Shield]\n+(27-32) to maximum Mana"
+    },
+    "LocalIncreasedEnergyShieldAndMana6": {
+      "affix": "prefix",
+      "group": "BaseLocalDefencesAndMana",
+      "id": "LocalIncreasedEnergyShieldAndMana6",
+      "name": "Angel's",
+      "required_level": 78,
+      "spawn_weights": [
+        {
+          "tag": "body_armour",
+          "weight": 0
+        },
+        {
+          "tag": "shield",
+          "weight": 0
+        },
+        {
+          "tag": "gloves",
+          "weight": 0
+        },
+        {
+          "tag": "boots",
+          "weight": 0
+        },
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 42,
+          "min": 39
+        },
+        {
+          "id": "base_maximum_mana",
+          "max": 39,
+          "min": 33
+        }
+      ],
+      "tags": [
+        "defences",
+        "resource",
+        "mana",
+        "energy_shield"
+      ],
+      "text": "(39-42)% increased [EnergyShield|Energy Shield]\n+(33-39) to maximum Mana"
+    },
+    "LocalIncreasedEnergyShieldPercent1": {
+      "affix": "prefix",
+      "group": "DefencesPercent",
+      "id": "LocalIncreasedEnergyShieldPercent1",
+      "name": "Protective",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 26,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(15-26)% increased [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShieldPercent2": {
+      "affix": "prefix",
+      "group": "DefencesPercent",
+      "id": "LocalIncreasedEnergyShieldPercent2",
+      "name": "Strong-Willed",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 42,
+          "min": 27
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(27-42)% increased [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShieldPercent3": {
+      "affix": "prefix",
+      "group": "DefencesPercent",
+      "id": "LocalIncreasedEnergyShieldPercent3",
+      "name": "Resolute",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 55,
+          "min": 43
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(43-55)% increased [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShieldPercent4": {
+      "affix": "prefix",
+      "group": "DefencesPercent",
+      "id": "LocalIncreasedEnergyShieldPercent4",
+      "name": "Fearless",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 67,
+          "min": 56
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(56-67)% increased [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShieldPercent5": {
+      "affix": "prefix",
+      "group": "DefencesPercent",
+      "id": "LocalIncreasedEnergyShieldPercent5",
+      "name": "Dauntless",
+      "required_level": 54,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 79,
+          "min": 68
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(68-79)% increased [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShieldPercent6": {
+      "affix": "prefix",
+      "group": "DefencesPercent",
+      "id": "LocalIncreasedEnergyShieldPercent6",
+      "name": "Indomitable",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 91,
+          "min": 80
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(80-91)% increased [EnergyShield|Energy Shield]"
+    },
+    "LocalIncreasedEnergyShieldPercent7_": {
+      "affix": "prefix",
+      "group": "DefencesPercent",
+      "id": "LocalIncreasedEnergyShieldPercent7_",
+      "name": "Unassailable",
+      "required_level": 65,
+      "spawn_weights": [
+        {
+          "tag": "int_armour",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_energy_shield_+%",
+          "max": 100,
+          "min": 92
+        }
+      ],
+      "tags": [
+        "defences",
+        "energy_shield"
+      ],
+      "text": "(92-100)% increased [EnergyShield|Energy Shield]"
+    },
+    "ManaRegeneration1": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegeneration1",
+      "name": "of Excitement",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 19,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(10-19)% increased Mana Regeneration Rate"
+    },
+    "ManaRegeneration2": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegeneration2",
+      "name": "of Joy",
+      "required_level": 18,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 29,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(20-29)% increased Mana Regeneration Rate"
+    },
+    "ManaRegeneration3": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegeneration3",
+      "name": "of Elation",
+      "required_level": 29,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 39,
+          "min": 30
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(30-39)% increased Mana Regeneration Rate"
+    },
+    "ManaRegeneration4": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegeneration4",
+      "name": "of Bliss",
+      "required_level": 42,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 49,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(40-49)% increased Mana Regeneration Rate"
+    },
+    "ManaRegeneration5": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegeneration5",
+      "name": "of Euphoria",
+      "required_level": 55,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 59,
+          "min": 50
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(50-59)% increased Mana Regeneration Rate"
+    },
+    "ManaRegeneration6": {
+      "affix": "suffix",
+      "group": "ManaRegeneration",
+      "id": "ManaRegeneration6",
+      "name": "of Nirvana",
+      "required_level": 79,
+      "spawn_weights": [
+        {
+          "tag": "ring",
+          "weight": 1
+        },
+        {
+          "tag": "amulet",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "genesis_tree_caster",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "mana_regeneration_rate_+%",
+          "max": 69,
+          "min": 60
+        }
+      ],
+      "tags": [
+        "resource",
+        "mana"
+      ],
+      "text": "(60-69)% increased Mana Regeneration Rate"
+    },
+    "PhysicalDamagePrefixOnWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnWeapon1",
+      "name": "Punishing",
+      "required_level": 2,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 34,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(25-34)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnWeapon2",
+      "name": "Unforgiving",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 44,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(35-44)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnWeapon3",
+      "name": "Vengeful",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 54,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(45-54)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnWeapon4",
+      "name": "Sadistic",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 64,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(55-64)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnWeapon5",
+      "name": "Pitiless",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 74,
+          "min": 65
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(65-74)% increased [Spell] [Physical] Damage"
+    },
+    "PhysicalDamagePrefixOnWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponDamageTypePrefix",
+      "id": "PhysicalDamagePrefixOnWeapon6",
+      "name": "Agonising",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "no_physical_spell_mods",
+          "weight": 0
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "trap",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_physical_damage_+%",
+          "max": 89,
+          "min": 75
+        }
+      ],
+      "tags": [
+        "physical_damage",
+        "damage",
+        "physical"
+      ],
+      "text": "(75-89)% increased [Spell] [Physical] Damage"
+    },
+    "ReducedLocalAttributeRequirements1": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements1",
+      "name": "of the Worthy",
+      "required_level": 24,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -15,
+          "min": -15
+        }
+      ],
+      "tags": [],
+      "text": "15% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements2": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements2",
+      "name": "of the Apt",
+      "required_level": 32,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -20,
+          "min": -20
+        }
+      ],
+      "tags": [],
+      "text": "20% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements3": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements3",
+      "name": "of the Talented",
+      "required_level": 40,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -25,
+          "min": -25
+        }
+      ],
+      "tags": [],
+      "text": "25% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements4": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements4",
+      "name": "of the Skilled",
+      "required_level": 52,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -30,
+          "min": -30
+        }
+      ],
+      "tags": [],
+      "text": "30% reduced [Attributes|Attribute] Requirements"
+    },
+    "ReducedLocalAttributeRequirements5": {
+      "affix": "suffix",
+      "group": "LocalAttributeRequirements",
+      "id": "ReducedLocalAttributeRequirements5",
+      "name": "of the Proficient",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "weapon",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "staff",
+          "weight": 1
+        },
+        {
+          "tag": "sceptre",
+          "weight": 1
+        },
+        {
+          "tag": "body_armour",
+          "weight": 1
+        },
+        {
+          "tag": "helmet",
+          "weight": 1
+        },
+        {
+          "tag": "shield",
+          "weight": 1
+        },
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "gloves",
+          "weight": 1
+        },
+        {
+          "tag": "boots",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "local_attribute_requirements_+%",
+          "max": -35,
+          "min": -35
+        }
+      ],
+      "tags": [],
+      "text": "35% reduced [Attributes|Attribute] Requirements"
+    },
+    "SpellCriticalStrikeChance1": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChance1",
+      "name": "of Menace",
+      "required_level": 11,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 33,
+          "min": 27
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(27-33)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChance2": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChance2",
+      "name": "of Havoc",
+      "required_level": 21,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 39,
+          "min": 34
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(34-39)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChance3": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChance3",
+      "name": "of Disaster",
+      "required_level": 28,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 46,
+          "min": 40
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(40-46)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChance4": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChance4",
+      "name": "of Calamity",
+      "required_level": 41,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 53,
+          "min": 47
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(47-53)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeChance5": {
+      "affix": "suffix",
+      "group": "SpellCriticalStrikeChanceIncrease",
+      "id": "SpellCriticalStrikeChance5",
+      "name": "of Ruin",
+      "required_level": 59,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_critical_strike_chance_+%",
+          "max": 59,
+          "min": 54
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(54-59)% increased [Critical|Critical Hit Chance] for [Spell|Spells]"
+    },
+    "SpellCriticalStrikeMultiplier1": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplier1",
+      "name": "of Ire",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 14,
+          "min": 10
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(10-14)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplier2": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplier2",
+      "name": "of Anger",
+      "required_level": 21,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 19,
+          "min": 15
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(15-19)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplier3": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplier3",
+      "name": "of Rage",
+      "required_level": 30,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 24,
+          "min": 20
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(20-24)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplier4": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplier4",
+      "name": "of Fury",
+      "required_level": 44,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 29,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(25-29)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellCriticalStrikeMultiplier5": {
+      "affix": "suffix",
+      "group": "CriticalStrikeMultiplier",
+      "id": "SpellCriticalStrikeMultiplier5",
+      "name": "of Ferocity",
+      "required_level": 59,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "base_spell_critical_strike_multiplier_+",
+          "max": 34,
+          "min": 30
+        }
+      ],
+      "tags": [
+        "caster_critical",
+        "caster",
+        "critical"
+      ],
+      "text": "(30-34)% increased [CriticalDamageBonus|Critical Spell Damage Bonus]"
+    },
+    "SpellDamageOnWeapon1": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnWeapon1",
+      "name": "Apprentice's",
+      "required_level": 1,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 34,
+          "min": 25
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(25-34)% increased [Spell] Damage"
+    },
+    "SpellDamageOnWeapon2": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnWeapon2",
+      "name": "Adept's",
+      "required_level": 8,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 44,
+          "min": 35
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(35-44)% increased [Spell] Damage"
+    },
+    "SpellDamageOnWeapon3": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnWeapon3",
+      "name": "Scholar's",
+      "required_level": 16,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 54,
+          "min": 45
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(45-54)% increased [Spell] Damage"
+    },
+    "SpellDamageOnWeapon4": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnWeapon4",
+      "name": "Professor's",
+      "required_level": 33,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 64,
+          "min": 55
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(55-64)% increased [Spell] Damage"
+    },
+    "SpellDamageOnWeapon5": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnWeapon5",
+      "name": "Occultist's",
+      "required_level": 46,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 74,
+          "min": 65
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(65-74)% increased [Spell] Damage"
+    },
+    "SpellDamageOnWeapon6": {
+      "affix": "prefix",
+      "group": "WeaponCasterDamagePrefix",
+      "id": "SpellDamageOnWeapon6",
+      "name": "Incanter's",
+      "required_level": 60,
+      "spawn_weights": [
+        {
+          "tag": "focus",
+          "weight": 1
+        },
+        {
+          "tag": "wand",
+          "weight": 1
+        },
+        {
+          "tag": "default",
+          "weight": 0
+        }
+      ],
+      "stats": [
+        {
+          "id": "spell_damage_+%",
+          "max": 89,
+          "min": 75
+        }
+      ],
+      "tags": [
+        "caster_damage",
+        "damage",
+        "caster"
+      ],
+      "text": "(75-89)% increased [Spell] Damage"
+    }
+  }
+}

@@ -1,0 +1,653 @@
+{
+  "bases": {
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1",
+      "implicits": [],
+      "name": "Splitting Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 20,
+        "physical_damage_min": 8,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 1,
+        "strength": 0
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe10": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe10",
+      "implicits": [
+        "AxeImplicitFireDamage1"
+      ],
+      "name": "Ember Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 154,
+        "physical_damage_min": 58,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 28,
+        "intelligence": 0,
+        "level": 50,
+        "strength": 70
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe11": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe11",
+      "implicits": [
+        "AxeImplicitCannotBeThrown1"
+      ],
+      "name": "Ceremonial Halberd",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 123,
+        "physical_damage_min": 53,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 29,
+        "intelligence": 0,
+        "level": 52,
+        "strength": 72
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe12": {
+      "drop_level": 57,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe12",
+      "implicits": [],
+      "name": "Monument Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 143,
+        "physical_damage_min": 48,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 32,
+        "intelligence": 0,
+        "level": 57,
+        "strength": 79
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe13": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe13",
+      "implicits": [],
+      "name": "Vile Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 155,
+        "physical_damage_min": 59,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 65,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1Endgame": {
+      "drop_level": 67,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1Endgame",
+      "implicits": [],
+      "name": "[DNT] Dividing Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 159,
+        "physical_damage_min": 60,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 67,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2": {
+      "drop_level": 4,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2",
+      "implicits": [],
+      "name": "Light Halberd",
+      "properties": {
+        "attack_time": 800,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 25,
+        "physical_damage_min": 10,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 0,
+        "intelligence": 0,
+        "level": 4,
+        "strength": 9
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2Endgame": {
+      "drop_level": 72,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2Endgame",
+      "implicits": [],
+      "name": "[DNT] Feathersteel Halberd",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 170,
+        "physical_damage_min": 64,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 72,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3": {
+      "drop_level": 10,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3",
+      "implicits": [
+        "AxeImplicitCullingStrike1"
+      ],
+      "name": "Executioner Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 41,
+        "physical_damage_min": 10,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 9,
+        "intelligence": 0,
+        "level": 10,
+        "strength": 17
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "ezomyte_basetype",
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3Endgame",
+      "implicits": [],
+      "name": "[DNT] Grimhold Axe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 180,
+        "physical_damage_min": 68,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4": {
+      "drop_level": 16,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4",
+      "implicits": [],
+      "name": "Arched Greataxe",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 59,
+        "physical_damage_min": 17,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 12,
+        "intelligence": 0,
+        "level": 16,
+        "strength": 25
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4Endgame",
+      "implicits": [],
+      "name": "[DNT] Notched Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 180,
+        "physical_damage_min": 68,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe5": {
+      "drop_level": 20,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe5",
+      "implicits": [],
+      "name": "Elegant Glaive",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 64,
+        "physical_damage_min": 19,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 14,
+        "intelligence": 0,
+        "level": 20,
+        "strength": 30
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe5Endgame": {
+      "drop_level": 79,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe5Endgame",
+      "implicits": [],
+      "name": "[DNT] Intricate Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 180,
+        "physical_damage_min": 68,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 79,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe6": {
+      "drop_level": 27,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe6",
+      "implicits": [
+        "AxeImplicitLifeGainedFromEnemyDeath1"
+      ],
+      "name": "Savage Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 70,
+        "physical_damage_min": 23,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 17,
+        "intelligence": 0,
+        "level": 27,
+        "strength": 39
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "maraketh_basetype",
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe6Endgame": {
+      "drop_level": 77,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe6Endgame",
+      "implicits": [],
+      "name": "[DNT] Violent Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 180,
+        "physical_damage_min": 68,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 77,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe7": {
+      "drop_level": 33,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe7",
+      "implicits": [],
+      "name": "Rending Halberd",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 650,
+        "physical_damage_max": 91,
+        "physical_damage_min": 27,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 20,
+        "intelligence": 0,
+        "level": 33,
+        "strength": 47
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe7Endgame": {
+      "drop_level": 75,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe7Endgame",
+      "implicits": [],
+      "name": "[DNT] Severing Halberd",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 176,
+        "physical_damage_min": 67,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 75,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe8": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe8",
+      "implicits": [
+        "AxeImplicitLocalChanceToBleed1"
+      ],
+      "name": "Jagged Greataxe",
+      "properties": {
+        "attack_time": 870,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 99,
+        "physical_damage_min": 43,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 23,
+        "intelligence": 0,
+        "level": 40,
+        "strength": 56
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "vaal_basetype",
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe8Endgame": {
+      "drop_level": 78,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe8Endgame",
+      "implicits": [],
+      "name": "[DNT] Clawed Greataxe",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 180,
+        "physical_damage_min": 68,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 36,
+        "intelligence": 0,
+        "level": 78,
+        "strength": 89
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    },
+    "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe9": {
+      "drop_level": 45,
+      "id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe9",
+      "implicits": [],
+      "name": "Reaver Glaive",
+      "properties": {
+        "attack_time": 833,
+        "critical_strike_chance": 500,
+        "physical_damage_max": 113,
+        "physical_damage_min": 43,
+        "range": 15
+      },
+      "requirements": {
+        "dexterity": 26,
+        "intelligence": 0,
+        "level": 45,
+        "strength": 63
+      },
+      "size": [
+        2,
+        4
+      ],
+      "tags": [
+        "axe",
+        "two_hand_weapon",
+        "twohand",
+        "weapon",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Two Hand Axes"
+}

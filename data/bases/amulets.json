@@ -1,0 +1,460 @@
+{
+  "bases": {
+    "Metadata/Items/Amulets/FourAmulet1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Amulets/FourAmulet1",
+      "implicits": [
+        "AmuletImplicitLifeRegeneration1"
+      ],
+      "name": "Crimson Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet10": {
+      "drop_level": 35,
+      "id": "Metadata/Items/Amulets/FourAmulet10",
+      "implicits": [
+        "AmuletImplicitItemFoundRarityIncrease1"
+      ],
+      "name": "Gold Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet11": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Amulets/FourAmulet11",
+      "implicits": [
+        "AmuletImplicitAllElementalResistances"
+      ],
+      "name": "Pearlescent Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet2": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Amulets/FourAmulet2",
+      "implicits": [
+        "AmuletImplicitManaRegeneration1"
+      ],
+      "name": "Azure Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet3": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Amulets/FourAmulet3",
+      "implicits": [
+        "AmuletImplicitStrength1"
+      ],
+      "name": "Amber Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet4": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Amulets/FourAmulet4",
+      "implicits": [
+        "AmuletImplicitDexterity1"
+      ],
+      "name": "Jade Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet5": {
+      "drop_level": 8,
+      "id": "Metadata/Items/Amulets/FourAmulet5",
+      "implicits": [
+        "AmuletImplicitIntelligence1"
+      ],
+      "name": "Lapis Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet6": {
+      "drop_level": 14,
+      "id": "Metadata/Items/Amulets/FourAmulet6",
+      "implicits": [
+        "AmuletImplicitEnergyShield1"
+      ],
+      "name": "Lunar Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet7": {
+      "drop_level": 18,
+      "id": "Metadata/Items/Amulets/FourAmulet7",
+      "implicits": [
+        "AmuletImplicitIncreasedLife1"
+      ],
+      "name": "Bloodstone Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet8": {
+      "drop_level": 25,
+      "id": "Metadata/Items/Amulets/FourAmulet8",
+      "implicits": [
+        "AmuletImplicitAllAttributes1"
+      ],
+      "name": "Stellar Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmulet9": {
+      "drop_level": 30,
+      "id": "Metadata/Items/Amulets/FourAmulet9",
+      "implicits": [
+        "AmuletImplicitBaseSpirit1"
+      ],
+      "name": "Solar Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletB1a": {
+      "drop_level": 42,
+      "id": "Metadata/Items/Amulets/FourAmuletB1a",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed7"
+      ],
+      "name": "Lament Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletB1b": {
+      "drop_level": 42,
+      "id": "Metadata/Items/Amulets/FourAmuletB1b",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed8"
+      ],
+      "name": "Portent Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletB1c": {
+      "drop_level": 50,
+      "id": "Metadata/Items/Amulets/FourAmuletB1c",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed9"
+      ],
+      "name": "Absent Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletB2": {
+      "drop_level": 40,
+      "id": "Metadata/Items/Amulets/FourAmuletB2",
+      "implicits": [
+        "AmuletImplicitHelmetSocket1"
+      ],
+      "name": "Corona Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletDelirium1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Amulets/FourAmuletDelirium1",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed5"
+      ],
+      "name": "Twisted Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletDelirium2": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Amulets/FourAmuletDelirium2",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed6"
+      ],
+      "name": "Distorted Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletLake1": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Amulets/FourAmuletLake1",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed1"
+      ],
+      "name": "Dusk Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletLake2": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Amulets/FourAmuletLake2",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed2"
+      ],
+      "name": "Gloam Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletLake3": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Amulets/FourAmuletLake3",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed3"
+      ],
+      "name": "Penumbra Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletLake4": {
+      "drop_level": 1,
+      "id": "Metadata/Items/Amulets/FourAmuletLake4",
+      "implicits": [
+        "AmuletImplicitPrefixSuffixAllowed4"
+      ],
+      "name": "Tenebrous Amulet",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletUnique1": {
+      "drop_level": 52,
+      "id": "Metadata/Items/Amulets/FourAmuletUnique1",
+      "implicits": [
+        "AmuletImplicitRunicWard1"
+      ],
+      "name": "Veridical Chain",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique1": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique1",
+      "implicits": [
+        "AmuletImplicitRunicWard1",
+        "EventidePetalsVerisiumImplicitMaxColdRes1"
+      ],
+      "name": "Runemastered Veridical Chain",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "runeforged",
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique2": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique2",
+      "implicits": [
+        "AmuletImplicitRunicWard1",
+        "EventidePetalsVerisiumImplicitColdSkills1"
+      ],
+      "name": "Runemastered Veridical Chain",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "runeforged",
+        "amulet",
+        "default"
+      ]
+    },
+    "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique3": {
+      "drop_level": 65,
+      "id": "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique3",
+      "implicits": [
+        "EventidePetalsVerisiumImplicitRunicWardPercent1"
+      ],
+      "name": "Runemastered Veridical Chain",
+      "properties": {},
+      "requirements": {},
+      "size": [
+        1,
+        1
+      ],
+      "tags": [
+        "runeforged",
+        "amulet",
+        "default"
+      ]
+    }
+  },
+  "item_class": "Amulets"
+}
